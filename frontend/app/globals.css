@@ -4827,6 +4827,16 @@ a.authTelegramBtn {
   letter-spacing: 0.02em;
 }
 
+.adminSaveSpinner {
+  animation: adminSaveSpin 0.8s linear infinite;
+}
+
+@keyframes adminSaveSpin {
+  to {
+    transform: rotate(360deg);
+  }
+}
+
 .adminSaveFloating {
   position: fixed;
   right: 22px;

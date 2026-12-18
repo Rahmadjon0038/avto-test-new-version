@@ -2,7 +2,7 @@
 
 import { useEffect, useRef, useState } from "react";
 import { useParams, useRouter } from "next/navigation";
-import { ArrowLeft, ChevronRight, Mic, Pencil, Plus, Save, Trash2, Upload, UploadCloud } from "lucide-react";
+import { ArrowLeft, ChevronRight, Mic, Pencil, Plus, Save, Trash2, Upload, UploadCloud, Loader2 } from "lucide-react";
 import { useMutation, useQuery, useQueryClient } from "@tanstack/react-query";
 import AdminLoadError from "../../ui/admin-load-error";
 import toast from "react-hot-toast";
@@ -226,11 +226,12 @@ export default function AdminTopicDetailPage() {
         title: String(data.topic.title || ""),
         questions: Array.isArray(data.topic.questions) ? data.topic.questions.map(cloneQuestion) : []
       });
-      await qc.invalidateQueries({ queryKey: ["admin-topics"] });
-      await qc.invalidateQueries({ queryKey: ["admin-topic", topicId] });
+      // Javob kelishi bilan xabar beramiz; ro'yxat orqada yangilanadi, tugma kutib qolmaydi.
       toast.success("Saqlandi");
+      qc.setQueryData(["admin-topic", topicId], data.topic);
+      void qc.invalidateQueries({ queryKey: ["admin-topics"] });
     },
-    onError: (error: any) => toast.error(error?.message || "Xatolik")
+    onError: (error: any) => toast.error(error?.message || "Saqlanmadi")
   });
 
   const deleteMutation = useMutation({
@@ -1209,7 +1210,15 @@ export default function AdminTopicDetailPage() {
       </div>
 
       <button className="btn btn-primary adminSaveFloating" type="button" onClick={() => topic && saveMutation.mutate(topic)} disabled={saveMutation.isPending || !topic}>
-        <Save className="lucide" aria-hidden="true" /> Saqlash
+        {saveMutation.isPending ? (
+          <>
+            <Loader2 className="lucide adminSaveSpinner" aria-hidden="true" /> Saqlanmoqda...
+          </>
+        ) : (
+          <>
+            <Save className="lucide" aria-hidden="true" /> Saqlash
+          </>
+        )}
       </button>
 
       {zoomedImage ? (

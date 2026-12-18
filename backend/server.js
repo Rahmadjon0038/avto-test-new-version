@@ -2067,96 +2067,80 @@ function normalizeTopicQuestionBankRow(row) {
   };
 }
 
-async function syncTopicQuestionBankFromTopics() {
-  const topics = await getTopicsFromDb();
-  const existingRows = await dbApi.all(
-    "SELECT question_key, sort_order FROM topic_question_bank ORDER BY sort_order ASC, question_key ASC"
-  );
-  const sortOrderByKey = new Map(
-    existingRows.map((row) => [String(row.question_key || ""), Number(row.sort_order || 0)])
-  );
-  let maxSortOrder = existingRows.reduce((max, row) => Math.max(max, Number(row.sort_order || 0)), 0);
+// Savollar banki (topic_question_bank) mavzular jadvalidan yig'iladi. Avval har bir savol uchun alohida
+// so'rov yuborilardi (hamma mavzu, 1000+ savol), shuning uchun mavzuni saqlash daqiqalab "qotib" qolardi.
+// Endi: faqat kerakli mavzu (topicId berilsa) va bor-yo'g'i ikkita so'rov; o'zgarmagan qatorlar qayta yozilmaydi.
+let topicBankSyncChain = Promise.resolve();
 
+function syncTopicQuestionBankFromTopics(topicId = null) {
+  // Navbat bilan: parallel ikki sinxronlash bir xil sort_order bermasligi uchun.
+  const task = topicBankSyncChain.then(() => runTopicQuestionBankSync(topicId));
+  topicBankSyncChain = task.catch(() => {});
+  return task;
+}
+
+async function runTopicQuestionBankSync(topicId) {
+  const allTopics = await getTopicsFromDb();
+  const topics = topicId === null ? allTopics : allTopics.filter((topic) => String(topic.id) === String(topicId));
+
+  const rowsByKey = new Map();
   for (const topic of topics) {
     for (const [questionIndex, question] of (Array.isArray(topic.questions) ? topic.questions : []).entries()) {
       const questionId = String(question?.id || `${questionIndex + 1}`);
-      const questionKey = buildTopicQuestionKey(topic.id, questionId);
       const snapshot = normalizeTopicQuestionSnapshot(topic, question, questionIndex);
       if (!snapshot) continue;
-
-      const payload = {
+      const questionKey = buildTopicQuestionKey(topic.id, questionId);
+      rowsByKey.set(questionKey, {
+        question_key: questionKey,
         topic_id: topic.id,
         topic_slug: topic.slug,
         topic_title: topic.title,
         question_id: questionId,
         question_index: questionIndex,
-        question: snapshot
-      };
-
-      if (sortOrderByKey.has(questionKey)) {
-        await dbApi.run(
-          `
-            UPDATE topic_question_bank
-            SET topic_id = ?,
-                topic_slug = ?,
-                topic_title = ?,
-                question_id = ?,
-                question_index = ?,
-                question = ?::jsonb,
-                updated_at = NOW()
-            WHERE question_key = ?
-          `,
-          [
-            payload.topic_id,
-            payload.topic_slug,
-            payload.topic_title,
-            payload.question_id,
-            payload.question_index,
-            JSON.stringify(payload.question),
-            questionKey
-          ]
-        );
-      } else {
-        maxSortOrder += 1;
-        sortOrderByKey.set(questionKey, maxSortOrder);
-        await dbApi.run(
-          `
-            INSERT INTO topic_question_bank (
-              question_key,
-              topic_id,
-              topic_slug,
-              topic_title,
-              question_id,
-              question_index,
-              question,
-              sort_order,
-              created_at,
-              updated_at
-            )
-            VALUES (?, ?, ?, ?, ?, ?, ?::jsonb, ?, NOW(), NOW())
-            ON CONFLICT (question_key) DO UPDATE SET
-              topic_id = EXCLUDED.topic_id,
-              topic_slug = EXCLUDED.topic_slug,
-              topic_title = EXCLUDED.topic_title,
-              question_id = EXCLUDED.question_id,
-              question_index = EXCLUDED.question_index,
-              question = EXCLUDED.question,
-              updated_at = EXCLUDED.updated_at
-          `,
-          [
-            questionKey,
-            payload.topic_id,
-            payload.topic_slug,
-            payload.topic_title,
-            payload.question_id,
-            payload.question_index,
-            JSON.stringify(payload.question),
-            maxSortOrder
-          ]
-        );
-      }
+        question: snapshot,
+        position: rowsByKey.get(questionKey)?.position ?? rowsByKey.size
+      });
     }
   }
+  if (!rowsByKey.size) return;
+
+  const payload = JSON.stringify([...rowsByKey.values()]);
+  const columns =
+    "question_key text, topic_id bigint, topic_slug text, topic_title text, question_id text, question_index int, question jsonb, position int";
+
+  await dbApi.run(
+    `
+      UPDATE topic_question_bank AS bank
+      SET topic_id = input.topic_id,
+          topic_slug = input.topic_slug,
+          topic_title = input.topic_title,
+          question_id = input.question_id,
+          question_index = input.question_index,
+          question = input.question,
+          updated_at = NOW()
+      FROM jsonb_to_recordset(?::jsonb) AS input(${columns})
+      WHERE bank.question_key = input.question_key
+        AND (bank.topic_id, bank.topic_slug, bank.topic_title, bank.question_id, bank.question_index, bank.question)
+          IS DISTINCT FROM
+            (input.topic_id, input.topic_slug, input.topic_title, input.question_id, input.question_index, input.question)
+    `,
+    [payload]
+  );
+
+  await dbApi.run(
+    `
+      INSERT INTO topic_question_bank (
+        question_key, topic_id, topic_slug, topic_title, question_id, question_index, question, sort_order, created_at, updated_at
+      )
+      SELECT input.question_key, input.topic_id, input.topic_slug, input.topic_title, input.question_id, input.question_index, input.question,
+             (SELECT COALESCE(MAX(sort_order), 0) FROM topic_question_bank) + ROW_NUMBER() OVER (ORDER BY input.position),
+             NOW(), NOW()
+      FROM jsonb_to_recordset(?::jsonb) AS input(${columns})
+      WHERE NOT EXISTS (SELECT 1 FROM topic_question_bank AS bank WHERE bank.question_key = input.question_key)
+      ON CONFLICT (question_key) DO NOTHING
+    `,
+    [payload]
+  );
 }
 
 async function getTopicQuestionBankFromDb() {
@@ -2268,7 +2252,7 @@ async function createTopic(input) {
     `,
     [slug, next.title, JSON.stringify(next.titleI18n), JSON.stringify(next.questions), next.adminMarked]
   );
-  await syncTopicQuestionBankFromTopics();
+  await syncTopicQuestionBankFromTopics(result.id);
   return normalizeTopicRow(result);
 }
 
@@ -2290,7 +2274,7 @@ async function updateTopic(topicId, input) {
     `,
     [slug, next.title, JSON.stringify(next.titleI18n), JSON.stringify(questions), next.adminMarked, current.id]
   );
-  await syncTopicQuestionBankFromTopics();
+  await syncTopicQuestionBankFromTopics(current.id);
   return normalizeTopicRow(result);
 }
 
@@ -2320,7 +2304,7 @@ async function importTopicQuestions(topicId, questionItems, replace = false) {
     `,
     [JSON.stringify(nextQuestions), current.adminMarked, String(current.id)]
   );
-  await syncTopicQuestionBankFromTopics();
+  await syncTopicQuestionBankFromTopics(current.id);
   return normalizeTopicRow(updated);
 }
 
