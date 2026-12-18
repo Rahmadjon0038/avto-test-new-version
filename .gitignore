@@ -15,3 +15,6 @@ build/
 frontend/.next/
 
 avto-test-mobil/
+
+# Lokal ishga tushirish (frontend -> lokal backend)
+frontend/.env.development.local

@@ -1,4 +1,4 @@
-import { BarChart3, BookOpen, Ticket, Users, LayoutGrid, Shield, Video } from "lucide-react";
+import { BarChart3, BookOpen, Ticket, Users, LayoutGrid, Shield, TriangleAlert, Video } from "lucide-react";
 
 export type AdminSection = {
   key: string;
@@ -41,6 +41,11 @@ export const adminSections: AdminSection[] = [
     key: "videos",
     title: "Video darslar",
     icon: Video
+  },
+  {
+    key: "road-signs",
+    title: "Yo‘l belgilari",
+    icon: TriangleAlert
   },
   {
     key: "subscriptions",

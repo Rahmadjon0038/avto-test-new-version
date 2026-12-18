@@ -1354,6 +1354,10 @@ body {
   color: #34d399;
   background: color-mix(in srgb, #34d399 18%, transparent);
 }
+.menuItem[data-page="road-signs"] .miIcon {
+  color: #f43f5e;
+  background: color-mix(in srgb, #f43f5e 18%, transparent);
+}
 
 .menuItemSoon .miChevron {
   color: color-mix(in srgb, var(--primary) 70%, var(--text));
@@ -7432,5 +7436,386 @@ a.authTelegramBtn {
 @media (prefers-reduced-motion: reduce) {
   .celebrateLayer {
     display: none;
+  }
+}
+
+/* ===================== Yo'l belgilari ===================== */
+.roadSignsToolbar {
+  position: sticky;
+  top: 0;
+  z-index: 5;
+  display: grid;
+  gap: 10px;
+  padding: 10px 0;
+  background: var(--bg);
+}
+
+.roadSignsSearch {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  padding: 0 12px;
+  height: 46px;
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  background: var(--panel);
+}
+
+.roadSignsSearch input {
+  flex: 1;
+  min-width: 0;
+  height: 100%;
+  border: 0;
+  outline: none;
+  background: transparent;
+  color: var(--text);
+  font-size: 15px;
+}
+
+.roadSignsSearch input::-webkit-search-cancel-button {
+  display: none;
+}
+
+.roadSignsSearch .lucide {
+  color: var(--muted);
+}
+
+.roadSignsSearchClear {
+  border: 0;
+  background: transparent;
+  color: var(--muted);
+  display: inline-grid;
+  place-items: center;
+  cursor: pointer;
+}
+
+.roadSignsTabs {
+  display: flex;
+  gap: 6px;
+  overflow-x: auto;
+  scrollbar-width: none;
+}
+
+.roadSignsTabs::-webkit-scrollbar {
+  display: none;
+}
+
+.roadSignsTab {
+  flex: 0 0 auto;
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  padding: 7px 12px;
+  border: 1px solid var(--border);
+  border-radius: 999px;
+  background: var(--panel);
+  color: var(--muted);
+  font-weight: 700;
+  font-size: 13px;
+  cursor: pointer;
+  white-space: nowrap;
+}
+
+.roadSignsTab.active {
+  color: var(--text);
+  border-color: color-mix(in srgb, var(--primary) 70%, var(--border));
+  background: color-mix(in srgb, var(--primary) 22%, var(--panel));
+}
+
+.roadSignsTabCount {
+  font-size: 11px;
+  opacity: 0.7;
+}
+
+.roadSignsEmpty {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  padding: 18px;
+  color: var(--muted);
+}
+
+.roadSignsSection {
+  scroll-margin-top: 130px;
+  margin-top: 14px;
+}
+
+.roadSignsSectionTitle {
+  margin: 0 0 10px;
+  font-size: 18px;
+  font-weight: 800;
+}
+
+.roadSignsGrid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(140px, 1fr));
+  gap: 10px;
+}
+
+.roadSignCard {
+  display: grid;
+  grid-template-rows: auto auto auto;
+  align-content: start;
+  gap: 4px;
+  padding: 8px;
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  background: var(--panel);
+  color: var(--text);
+  text-align: left;
+  cursor: pointer;
+  transition: border-color 0.15s ease, transform 0.15s ease;
+}
+
+.roadSignCard:hover {
+  border-color: color-mix(in srgb, var(--primary) 60%, var(--border));
+  transform: translateY(-1px);
+}
+
+.roadSignImage {
+  display: grid;
+  place-items: center;
+  aspect-ratio: 1 / 1;
+  border-radius: var(--radius);
+  background: #fff;
+  overflow: hidden;
+}
+
+.roadSignImage img {
+  width: 88%;
+  height: 88%;
+  object-fit: contain;
+}
+
+.roadSignCode {
+  font-size: 12px;
+  font-weight: 800;
+  color: var(--muted);
+}
+
+.roadSignName {
+  font-size: 13px;
+  font-weight: 650;
+  line-height: 1.3;
+  display: -webkit-box;
+  -webkit-line-clamp: 3;
+  -webkit-box-orient: vertical;
+  overflow: hidden;
+}
+
+.roadSignModal {
+  width: min(92vw, 460px);
+  padding: 14px;
+  display: grid;
+  gap: 12px;
+}
+
+.roadSignModalHead {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.roadSignModalCode {
+  flex: 0 0 auto;
+  padding: 3px 8px;
+  border-radius: var(--radius);
+  background: color-mix(in srgb, var(--ok) 25%, transparent);
+  color: var(--ok);
+  font-weight: 800;
+  font-size: 13px;
+}
+
+.roadSignModalTitle {
+  flex: 1;
+  font-weight: 800;
+  font-size: 17px;
+  line-height: 1.3;
+}
+
+.roadSignModalImage {
+  display: grid;
+  place-items: center;
+  aspect-ratio: 1 / 1;
+  max-height: 60vh;
+  border-radius: var(--radius);
+  background: #fff;
+  overflow: hidden;
+}
+
+.roadSignModalImage img {
+  width: 90%;
+  height: 90%;
+  object-fit: contain;
+}
+
+.roadSignModalDesc {
+  margin: 0;
+  color: var(--muted);
+  line-height: 1.5;
+}
+
+.roadSignModalNav {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+@media (max-width: 600px) {
+  .roadSignsGrid {
+    grid-template-columns: repeat(auto-fill, minmax(104px, 1fr));
+    gap: 8px;
+  }
+  .roadSignName {
+    font-size: 12px;
+  }
+}
+
+/* Admin: yo'l belgilari */
+.roadSignsAdminHeadActions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin-left: auto;
+}
+
+.roadSignsAdminFilters {
+  display: grid;
+  grid-template-columns: 1fr 260px;
+  gap: 10px;
+  padding: 10px;
+  margin: 10px 0;
+}
+
+.roadSignsAdminLayout {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(0, 1.1fr);
+  gap: 12px;
+  align-items: start;
+}
+
+.roadSignsAdminList {
+  display: grid;
+  gap: 6px;
+  max-height: calc(100vh - 220px);
+  overflow-y: auto;
+  padding-right: 4px;
+}
+
+.roadSignsAdminRow {
+  display: grid;
+  grid-template-columns: 48px 56px 1fr;
+  align-items: center;
+  gap: 10px;
+  padding: 6px 8px;
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  background: var(--panel);
+  color: var(--text);
+  text-align: left;
+  cursor: pointer;
+}
+
+.roadSignsAdminRow.active {
+  border-color: var(--primary);
+  background: color-mix(in srgb, var(--primary) 16%, var(--panel));
+}
+
+.roadSignsAdminThumb,
+.roadSignsAdminEditorImage {
+  display: grid;
+  place-items: center;
+  width: 48px;
+  height: 48px;
+  border-radius: var(--radius);
+  background: #fff;
+  color: #64748b;
+  overflow: hidden;
+}
+
+.roadSignsAdminThumb img,
+.roadSignsAdminEditorImage img {
+  width: 90%;
+  height: 90%;
+  object-fit: contain;
+}
+
+.roadSignsAdminCode {
+  font-weight: 800;
+  color: var(--muted);
+}
+
+.roadSignsAdminName {
+  display: grid;
+  font-weight: 650;
+  line-height: 1.3;
+}
+
+.roadSignsAdminName small {
+  color: var(--muted);
+  font-weight: 500;
+}
+
+.roadSignsAdminEditor {
+  position: sticky;
+  top: 10px;
+  display: grid;
+  gap: 12px;
+  padding: 14px;
+}
+
+.roadSignsAdminEditorHead {
+  display: flex;
+  gap: 12px;
+  align-items: center;
+}
+
+.roadSignsAdminEditorImage {
+  width: 96px;
+  height: 96px;
+}
+
+.roadSignsAdminEditorHeadText {
+  display: grid;
+  gap: 8px;
+  justify-items: start;
+}
+
+.roadSignsAdminFields {
+  display: grid;
+  grid-template-columns: 1fr 1.4fr 1fr;
+  gap: 8px;
+}
+
+.roadSignsAdminFields label {
+  display: grid;
+  gap: 4px;
+  font-size: 13px;
+  color: var(--muted);
+}
+
+.roadSignsAdminLang {
+  display: grid;
+  gap: 6px;
+}
+
+.roadSignsAdminLangLabel {
+  font-size: 13px;
+  font-weight: 800;
+  color: var(--muted);
+}
+
+.roadSignsAdminDesc {
+  min-height: 70px;
+}
+
+@media (max-width: 900px) {
+  .roadSignsAdminLayout,
+  .roadSignsAdminFilters,
+  .roadSignsAdminFields {
+    grid-template-columns: 1fr;
+  }
+  .roadSignsAdminEditor {
+    position: static;
   }
 }

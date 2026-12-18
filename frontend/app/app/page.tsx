@@ -1,6 +1,6 @@
 "use client";
 
-import { BookOpen, CheckCheck, Flame, LayoutGrid, SlidersHorizontal, Tickets, X, Video } from "lucide-react";
+import { BookOpen, CheckCheck, Flame, LayoutGrid, SlidersHorizontal, Tickets, TriangleAlert, X, Video } from "lucide-react";
 import { useRouter } from "next/navigation";
 import { useSiteLanguage } from "@/app/site-language-provider";
 
@@ -52,6 +52,7 @@ export default function AppHome() {
         <MenuItem page="mistakes" icon={<X className="lucide" />} title={t("home.mistakesTitle")} desc={t("home.mistakesDesc")} href="/app/page/mistakes" />
         <MenuItem page="answers" icon={<BookOpen className="lucide" />} title={t("home.answersTitle")} desc={t("home.answersDesc")} href="/app/page/answers" />
         <MenuItem page="exam" icon={<CheckCheck className="lucide" />} title={t("home.examTitle")} desc={t("home.examDesc")} href="/app/page/exam" />
+        <MenuItem page="road-signs" icon={<TriangleAlert className="lucide" />} title={t("home.roadSignsTitle")} desc={t("home.roadSignsDesc")} href="/app/page/road-signs" />
       </div>
 
       <div className="homeSoonBlock">

@@ -1,0 +1,248 @@
+"use client";
+
+import { useCallback, useEffect, useMemo, useRef, useState } from "react";
+import { useRouter } from "next/navigation";
+import { useQuery } from "@tanstack/react-query";
+import { ArrowLeft, ChevronLeft, ChevronRight, Search, TriangleAlert, X } from "lucide-react";
+import toast from "react-hot-toast";
+import { useAuth } from "@/app/auth-provider";
+import { useSiteLanguage } from "@/app/site-language-provider";
+import { jsonOrError } from "@/lib/api-authed";
+import { appendLanguageQuery } from "@/lib/site-language";
+import { getImageVariants, resolveQuestionImage } from "@/lib/question-image";
+
+type SignGroup = { key: string; title: string };
+type RoadSign = { id: number; code: string; group: string; name: string; description: string; image: string };
+
+// Kartochkada belgi ~150 px, oynada ~320 px: kichik (480 px) variant yetarli, katta ekranda m.
+const CARD_SIZES = "(max-width: 600px) 45vw, 160px";
+const MODAL_SIZES = "(max-width: 600px) 80vw, 360px";
+
+function SignImage({ url, alt, sizes, eager = false }: { url: string; alt: string; sizes: string; eager?: boolean }) {
+  const variants = getImageVariants(url);
+  if (!url) return null;
+  return (
+    // eslint-disable-next-line @next/next/no-img-element
+    <img
+      src={variants ? variants.s : resolveQuestionImage(url)}
+      srcSet={variants ? variants.srcSet : undefined}
+      sizes={variants ? sizes : undefined}
+      alt={alt}
+      loading={eager ? "eager" : "lazy"}
+      decoding="async"
+    />
+  );
+}
+
+function normalize(value: string) {
+  return value
+    .toLowerCase()
+    .replace(/[‘’ʻʼ`´']/g, "")
+    .replace(/\s+/g, " ")
+    .trim();
+}
+
+export default function RoadSignsPage() {
+  const router = useRouter();
+  const { authFetch, authReady } = useAuth();
+  const { t, language } = useSiteLanguage();
+  const [query, setQuery] = useState("");
+  const [activeGroup, setActiveGroup] = useState<string>("");
+  const [openIndex, setOpenIndex] = useState<number | null>(null);
+  const sectionRefs = useRef<Record<string, HTMLElement | null>>({});
+
+  const signsQuery = useQuery({
+    queryKey: ["road-signs", language],
+    enabled: authReady,
+    staleTime: 5 * 60 * 1000,
+    queryFn: async () => {
+      const res = await authFetch(appendLanguageQuery("/api/road-signs", language));
+      const data = await jsonOrError(res);
+      return {
+        groups: (Array.isArray(data.groups) ? data.groups : []) as SignGroup[],
+        signs: (Array.isArray(data.signs) ? data.signs : []) as RoadSign[]
+      };
+    }
+  });
+
+  useEffect(() => {
+    if (signsQuery.error) toast.error((signsQuery.error as any)?.message || t("common.error"));
+  }, [signsQuery.error, t]);
+
+  const groups = signsQuery.data?.groups || [];
+  const allSigns = signsQuery.data?.signs || [];
+
+  // Qidiruv: raqam boshidan (1.1 -> 1.1, 1.10, 1.11...) yoki nom ichidan.
+  const filtered = useMemo(() => {
+    const q = normalize(query);
+    if (!q) return allSigns;
+    return allSigns.filter((sign) => sign.code.startsWith(q) || normalize(sign.name).includes(q));
+  }, [allSigns, query]);
+
+  const visibleGroups = useMemo(
+    () =>
+      groups
+        .map((group) => ({ ...group, signs: filtered.filter((sign) => sign.group === group.key) }))
+        .filter((group) => group.signs.length > 0),
+    [groups, filtered]
+  );
+
+  // Oynadagi oldingi/keyingi tugmalari ko'rinib turgan (filtrlangan) ro'yxat bo'yicha yuradi.
+  const flat = useMemo(() => visibleGroups.flatMap((group) => group.signs), [visibleGroups]);
+  const opened = openIndex !== null ? flat[openIndex] : null;
+
+  const close = useCallback(() => setOpenIndex(null), []);
+  const step = useCallback(
+    (delta: number) => setOpenIndex((current) => (current === null || !flat.length ? current : (current + delta + flat.length) % flat.length)),
+    [flat.length]
+  );
+
+  useEffect(() => {
+    if (openIndex === null) return undefined;
+    const onKey = (event: KeyboardEvent) => {
+      if (event.key === "Escape") close();
+      if (event.key === "ArrowRight") step(1);
+      if (event.key === "ArrowLeft") step(-1);
+    };
+    window.addEventListener("keydown", onKey);
+    return () => window.removeEventListener("keydown", onKey);
+  }, [openIndex, close, step]);
+
+  // Qaysi guruh ekranda ekanini kuzatib, yuqoridagi tablarni belgilaymiz.
+  useEffect(() => {
+    if (!visibleGroups.length) return undefined;
+    const observer = new IntersectionObserver(
+      (entries) => {
+        const visible = entries.filter((entry) => entry.isIntersecting).sort((a, b) => a.boundingClientRect.top - b.boundingClientRect.top);
+        if (visible[0]) setActiveGroup(String((visible[0].target as HTMLElement).dataset.group || ""));
+      },
+      { rootMargin: "-120px 0px -60% 0px" }
+    );
+    visibleGroups.forEach((group) => {
+      const element = sectionRefs.current[group.key];
+      if (element) observer.observe(element);
+    });
+    return () => observer.disconnect();
+  }, [visibleGroups]);
+
+  function jumpTo(groupKey: string) {
+    setActiveGroup(groupKey);
+    sectionRefs.current[groupKey]?.scrollIntoView({ behavior: "smooth", block: "start" });
+  }
+
+  return (
+    <section className="view roadSignsPage">
+      <div className="ticketHeader">
+        <button className="btn btn-ghost" type="button" onClick={() => router.push("/app")}>
+          <ArrowLeft className="lucide" aria-hidden="true" /> {t("common.back")}
+        </button>
+        <div>
+          <div className="h2" style={{ margin: 0 }}>
+            {t("roadSigns.title")}
+          </div>
+          {allSigns.length ? <div className="muted">{t("roadSigns.count", { n: filtered.length })}</div> : null}
+        </div>
+      </div>
+
+      <div className="roadSignsToolbar">
+        <label className="roadSignsSearch">
+          <Search className="lucide" aria-hidden="true" />
+          <input
+            type="search"
+            value={query}
+            onChange={(event) => setQuery(event.target.value)}
+            placeholder={t("roadSigns.search")}
+            aria-label={t("roadSigns.search")}
+          />
+          {query ? (
+            <button type="button" className="roadSignsSearchClear" onClick={() => setQuery("")} aria-label={t("roadSigns.close")}>
+              <X className="lucide" aria-hidden="true" />
+            </button>
+          ) : null}
+        </label>
+        {visibleGroups.length > 1 ? (
+          <nav className="roadSignsTabs" aria-label={t("roadSigns.title")}>
+            {visibleGroups.map((group) => (
+              <button
+                key={group.key}
+                type="button"
+                className={`roadSignsTab ${activeGroup === group.key ? "active" : ""}`}
+                onClick={() => jumpTo(group.key)}
+              >
+                {group.title}
+                <span className="roadSignsTabCount">{group.signs.length}</span>
+              </button>
+            ))}
+          </nav>
+        ) : null}
+      </div>
+
+      {signsQuery.isLoading ? <div className="card roadSignsEmpty">{t("roadSigns.loading")}</div> : null}
+      {!signsQuery.isLoading && !allSigns.length ? (
+        <div className="card roadSignsEmpty">
+          <TriangleAlert className="lucide" aria-hidden="true" /> {t("roadSigns.noData")}
+        </div>
+      ) : null}
+      {allSigns.length && !filtered.length ? <div className="card roadSignsEmpty">{t("roadSigns.empty")}</div> : null}
+
+      {visibleGroups.map((group) => (
+        <section
+          key={group.key}
+          className="roadSignsSection"
+          data-group={group.key}
+          ref={(element) => {
+            sectionRefs.current[group.key] = element;
+          }}
+        >
+          <h2 className="roadSignsSectionTitle">{group.title}</h2>
+          <div className="roadSignsGrid">
+            {group.signs.map((sign) => (
+              <button
+                key={sign.id}
+                type="button"
+                className="roadSignCard"
+                title={sign.name}
+                onClick={() => setOpenIndex(flat.findIndex((item) => item.id === sign.id))}
+              >
+                <span className="roadSignImage">
+                  {sign.image ? <SignImage url={sign.image} alt={sign.name} sizes={CARD_SIZES} /> : <span className="muted">{t("roadSigns.noImage")}</span>}
+                </span>
+                <span className="roadSignCode">{sign.code}</span>
+                <span className="roadSignName">{sign.name}</span>
+              </button>
+            ))}
+          </div>
+        </section>
+      ))}
+
+      {opened ? (
+        <div className="modalOverlay roadSignModalOverlay" role="presentation" onClick={close}>
+          <div className="modal roadSignModal" role="dialog" aria-modal="true" aria-label={opened.name} onClick={(event) => event.stopPropagation()}>
+            <div className="roadSignModalHead">
+              <span className="roadSignModalCode">{opened.code}</span>
+              <span className="roadSignModalTitle">{opened.name}</span>
+              <button type="button" className="iconBtn" onClick={close} aria-label={t("roadSigns.close")}>
+                <X className="lucide" aria-hidden="true" />
+              </button>
+            </div>
+            <div className="roadSignModalImage">
+              {opened.image ? <SignImage key={opened.id} url={opened.image} alt={opened.name} sizes={MODAL_SIZES} eager /> : <span className="muted">{t("roadSigns.noImage")}</span>}
+            </div>
+            {opened.description ? <p className="roadSignModalDesc">{opened.description}</p> : null}
+            <div className="roadSignModalNav">
+              <button type="button" className="btn btn-ghost" onClick={() => step(-1)} aria-label={t("roadSigns.prev")}>
+                <ChevronLeft className="lucide" aria-hidden="true" />
+              </button>
+              <span className="muted">
+                {(openIndex ?? 0) + 1} / {flat.length}
+              </span>
+              <button type="button" className="btn btn-ghost" onClick={() => step(1)} aria-label={t("roadSigns.next")}>
+                <ChevronRight className="lucide" aria-hidden="true" />
+              </button>
+            </div>
+          </div>
+        </div>
+      ) : null}
+    </section>
+  );
+}

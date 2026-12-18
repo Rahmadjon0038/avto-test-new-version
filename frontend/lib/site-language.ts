@@ -82,6 +82,19 @@ const translations: Record<LanguageCode, TranslationTree> = {
       telegramFailed: "Telegram orqali kirib bo‘lmadi",
       loginRegisterHint: "Kirishdan oldin ro‘yxatdan o‘tgan bo‘lishingiz kerak."
     },
+    roadSigns: {
+      title: "Yo‘l belgilari",
+      search: "Belgi nomi yoki raqamini kiriting...",
+      all: "Barchasi",
+      empty: "Hech narsa topilmadi",
+      loading: "Yuklanmoqda...",
+      count: "{n} ta belgi",
+      prev: "Oldingi",
+      next: "Keyingi",
+      close: "Yopish",
+      noImage: "Rasm yo‘q",
+      noData: "Hozircha belgilar qo‘shilmagan"
+    },
     home: {
       hero: "Prava olish endi biz bilan oson!",
       topicsTitle: "Mavzu bo‘yicha testlar",
@@ -90,6 +103,8 @@ const translations: Record<LanguageCode, TranslationTree> = {
       ticketsDesc: "Rasmiy biletlar formatida yechib mashq qiling.",
       videosTitle: "Video darsliklar",
       videosDesc: "Mavzulashtirilgan video darsliklar.",
+      roadSignsTitle: "Yo‘l belgilari",
+      roadSignsDesc: "Barcha belgilar rasmi, raqami va nomi bilan.",
       marathonTitle: "Marafon rejimi",
       marathonDesc: "Uzluksiz savollar: tezlik va aniqlikni oshiring.",
       customTitle: "Random",
@@ -368,6 +383,19 @@ const translations: Record<LanguageCode, TranslationTree> = {
       telegramFailed: "Telegram орқали кириб бўлмади",
       loginRegisterHint: "Киришдан олдин рўйхатдан ўтган бўлишингиз керак."
     },
+    roadSigns: {
+      title: "Йўл белгилари",
+      search: "Белги номи ёки рақамини киритинг...",
+      all: "Барчаси",
+      empty: "Ҳеч нарса топилмади",
+      loading: "Юкланмоқда...",
+      count: "{n} та белги",
+      prev: "Олдинги",
+      next: "Кейинги",
+      close: "Ёпиш",
+      noImage: "Расм йўқ",
+      noData: "Ҳозирча белгилар қўшилмаган"
+    },
     home: {
       hero: "Права олиш энди биз билан осон!",
       topicsTitle: "Мавзу бўйича тестлар",
@@ -376,6 +404,8 @@ const translations: Record<LanguageCode, TranslationTree> = {
       ticketsDesc: "Расмий билетлар форматида ечиб машқ қилинг.",
       videosTitle: "Видео дарсликлар",
       videosDesc: "Мавзуллаштирилган видео дарсликлар.",
+      roadSignsTitle: "Йўл белгилари",
+      roadSignsDesc: "Барча белгилар расми, рақами ва номи билан.",
       marathonTitle: "Марафон режими",
       marathonDesc: "Узлуксиз саволлар: тезлик ва аниқликни оширинг.",
       customTitle: "Рандом",
@@ -650,6 +680,19 @@ const translations: Record<LanguageCode, TranslationTree> = {
       telegramFailed: "Не удалось войти через Telegram",
       loginRegisterHint: "Перед входом нужно зарегистрироваться."
     },
+    roadSigns: {
+      title: "Дорожные знаки",
+      search: "Введите название или номер знака...",
+      all: "Все",
+      empty: "Ничего не найдено",
+      loading: "Загрузка...",
+      count: "Знаков: {n}",
+      prev: "Предыдущий",
+      next: "Следующий",
+      close: "Закрыть",
+      noImage: "Нет изображения",
+      noData: "Знаки пока не добавлены"
+    },
     home: {
       hero: "Получить права теперь легко вместе с нами!",
       topicsTitle: "Тесты по темам",
@@ -658,6 +701,8 @@ const translations: Record<LanguageCode, TranslationTree> = {
       ticketsDesc: "Практикуйтесь в формате официальных билетов.",
       videosTitle: "Видео уроки",
       videosDesc: "Тематические видеоуроки.",
+      roadSignsTitle: "Дорожные знаки",
+      roadSignsDesc: "Все знаки с изображением, номером и названием.",
       marathonTitle: "Режим марафона",
       marathonDesc: "Непрерывные вопросы: повышайте скорость и точность.",
       customTitle: "Рандом",

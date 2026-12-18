@@ -351,6 +351,23 @@ async function initDb(dbApi) {
   await dbApi.run(`UPDATE video_lessons SET title_i18n = '{}'::jsonb WHERE title_i18n IS NULL;`);
   await dbApi.run(`CREATE INDEX IF NOT EXISTS video_lessons_topic_id_idx ON video_lessons (topic_id);`);
 
+  // Yo'l belgilari (backend/road-signs.js). Nom va izoh 3 tilda JSONB da saqlanadi.
+  await dbApi.run(`
+    CREATE TABLE IF NOT EXISTS road_signs (
+      id BIGSERIAL PRIMARY KEY,
+      code TEXT NOT NULL UNIQUE,
+      group_key TEXT NOT NULL DEFAULT '',
+      sort_order INTEGER NOT NULL DEFAULT 0,
+      name_i18n JSONB NOT NULL DEFAULT '{}'::jsonb,
+      description_i18n JSONB NOT NULL DEFAULT '{}'::jsonb,
+      image TEXT NOT NULL DEFAULT '',
+      source_image TEXT NOT NULL DEFAULT '',
+      created_at TIMESTAMPTZ NOT NULL DEFAULT NOW(),
+      updated_at TIMESTAMPTZ NOT NULL DEFAULT NOW()
+    );
+  `);
+  await dbApi.run(`CREATE INDEX IF NOT EXISTS road_signs_group_idx ON road_signs (group_key, sort_order);`);
+
   await dbApi.run(`
     CREATE TABLE IF NOT EXISTS app_settings (
       id BIGINT PRIMARY KEY DEFAULT 1,

@@ -14,6 +14,7 @@ try {
   console.warn("[backend] nodemailer module not installed; phone-based temporary password reset is active.");
 }
 const { createTelegramAuth } = require("./telegram-auth");
+const { registerRoadSignRoutes } = require("./road-signs");
 const { DeleteObjectCommand, GetObjectCommand, PutObjectCommand, S3Client } = require("@aws-sdk/client-s3");
 // Rasmlarni siqish va 3 o'lchamga (s/m/l) bo'lish. sharp o'rnatilmagan bo'lsa yuklash eskicha
 // (siqmasdan) ishlashda davom etadi.
@@ -5027,6 +5028,23 @@ async function readVideoLessonPayload(req) {
     contentType: String(headers["content-type"] || "application/octet-stream")
   };
 }
+
+// Yo'l belgilari bo'limi (backend/road-signs.js)
+registerRoadSignRoutes(app, {
+  dbApi,
+  requireUser,
+  getAdminFromAccess,
+  normalizeLanguageCode,
+  getR2: () => r2,
+  getR2BucketName,
+  buildR2PublicUrl,
+  createFileKey,
+  deriveR2KeyFromPublicUrl,
+  removeR2ImageWithVariants,
+  getImageVariants: () => imageVariants,
+  adminDeniedMessage: ADMIN_ACCESS_DENIED_MESSAGE,
+  maxImageSize: MAX_IMAGE_SIZE
+});
 
 app.get("/api/video-lessons", requireUser, async (req, res) => {
   await handleListVideoLessons(req, res, req.user, false);

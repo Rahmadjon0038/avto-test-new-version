@@ -1,0 +1,3635 @@
+{
+ "source": "ptest.uz/signs",
+ "fetchedAt": "2026-12-18T17:00:09.364Z",
+ "groups": [
+  {
+   "key": "warning",
+   "order": 1,
+   "title": {
+    "uz_latn": "Ogohlantiruvchi belgilar",
+    "uz_cyrl": "Огоҳлантирувчи белгилар",
+    "ru": "Предупреждающие знаки"
+   }
+  },
+  {
+   "key": "priority",
+   "order": 2,
+   "title": {
+    "uz_latn": "Imtiyoz belgilari",
+    "uz_cyrl": "Имтиёз белгилари",
+    "ru": "Знаки приоритета"
+   }
+  },
+  {
+   "key": "prohibitory",
+   "order": 3,
+   "title": {
+    "uz_latn": "Taqiqlovchi belgilar",
+    "uz_cyrl": "Тақиқловчи белгилар",
+    "ru": "Запрещающие знаки"
+   }
+  },
+  {
+   "key": "mandatory",
+   "order": 4,
+   "title": {
+    "uz_latn": "Buyuruvchi belgilar",
+    "uz_cyrl": "Буюрувчи белгилар",
+    "ru": "Предписывающие знаки"
+   }
+  },
+  {
+   "key": "information",
+   "order": 5,
+   "title": {
+    "uz_latn": "Axborot-koʻrsatgich belgilari",
+    "uz_cyrl": "Ахборот-кўрсатгич белгилари",
+    "ru": "Информационно-указательные знаки"
+   }
+  },
+  {
+   "key": "service",
+   "order": 6,
+   "title": {
+    "uz_latn": "Servis belgilari",
+    "uz_cyrl": "Сервис белгилари",
+    "ru": "Знаки сервиса"
+   }
+  },
+  {
+   "key": "additional",
+   "order": 7,
+   "title": {
+    "uz_latn": "Qoʻshimcha axborot belgilari",
+    "uz_cyrl": "Қўшимча ахборот белгилари",
+    "ru": "Знаки дополнительной информации"
+   }
+  }
+ ],
+ "signs": [
+  {
+   "code": "1.1",
+   "group": "warning",
+   "order": 1,
+   "name": {
+    "uz_latn": "Shlagbaumli temir yoʻl kesishmasi",
+    "uz_cyrl": "Шлагбаумли темир йўл кесишмаси",
+    "ru": "Железнодорожный переезд со шлагбаумом"
+   },
+   "sourceImage": "https://ptest.uz/images/road-signs/1.1.webp",
+   "image": "https://pub-d085e4f7392c4a4f81a94c22e67dd72f.r2.dev/images/1797614637371-cijz57v3.webp"
+  },
+  {
+   "code": "1.2",
+   "group": "warning",
+   "order": 2,
+   "name": {
+    "uz_latn": "Shlagbaumsiz temir yoʻl kesishmasi",
+    "uz_cyrl": "Шлагбаумсиз темир йўл кесишмаси",
+    "ru": "Железнодорожный переезд без шлагбаума"
+   },
+   "sourceImage": "https://ptest.uz/images/road-signs/1.2.webp",
+   "image": "https://pub-d085e4f7392c4a4f81a94c22e67dd72f.r2.dev/images/1797614642403-0pgduplm.webp"
+  },
+  {
+   "code": "1.3.1",
+   "group": "warning",
+   "order": 3,
+   "name": {
+    "uz_latn": "Bir izli temir yoʻl",
+    "uz_cyrl": "Бир изли темир йўл",
+    "ru": "Однопутная железная дорога"
+   },
+   "sourceImage": "https://ptest.uz/images/road-signs/1.3.1.webp",
+   "image": "https://pub-d085e4f7392c4a4f81a94c22e67dd72f.r2.dev/images/1797614645542-5pz7rxjv.webp"
+  },
+  {
+   "code": "1.3.2",
+   "group": "warning",
+   "order": 4,
+   "name": {
+    "uz_latn": "Koʻp izli temir yoʻl",
+    "uz_cyrl": "Кўп изли темир йўл",
+    "ru": "Многопутная железная дорога"
+   },
+   "sourceImage": "https://ptest.uz/images/road-signs/1.3.2.webp",
+   "image": "https://pub-d085e4f7392c4a4f81a94c22e67dd72f.r2.dev/images/1797614648864-xv7pqe8b.webp"
+  },
+  {
+   "code": "1.4.1",
+   "group": "warning",
+   "order": 5,
+   "name": {
+    "uz_latn": "Temir yoʻl kesishmasiga yaqinlashuv",
+    "uz_cyrl": "Темир йўл кесишмасига яқинлашув",
+    "ru": "Приближение к железнодорожному переезду"
+   },
+   "sourceImage": "https://ptest.uz/images/road-signs/1.4.1.webp",
+   "image": "https://pub-d085e4f7392c4a4f81a94c22e67dd72f.r2.dev/images/1797614652264-w7lngxlf.webp"
+  },
+  {
+   "code": "1.4.2",
+   "group": "warning",
+   "order": 6,
+   "name": {
+    "uz_latn": "Temir yoʻl kesishmasiga yaqinlashuv",
+    "uz_cyrl": "Темир йўл кесишмасига яқинлашув",
+    "ru": "Приближение к железнодорожному переезду"
+   },
+   "sourceImage": "https://ptest.uz/images/road-signs/1.4.2.webp",
+   "image": "https://pub-d085e4f7392c4a4f81a94c22e67dd72f.r2.dev/images/1797614654950-mngp4lr9.webp"
+  },
+  {
+   "code": "1.4.3",
+   "group": "warning",
+   "order": 7,
+   "name": {
+    "uz_latn": "Temir yoʻl kesishmasiga yaqinlashuv",
+    "uz_cyrl": "Темир йўл кесишмасига яқинлашув",
+    "ru": "Приближение к железнодорожному переезду"
+   },
+   "sourceImage": "https://ptest.uz/images/road-signs/1.4.3.webp",
+   "image": "https://pub-d085e4f7392c4a4f81a94c22e67dd72f.r2.dev/images/1797614657866-1nhm0p7t.webp"
+  },
+  {
+   "code": "1.4.4",
+   "group": "warning",
+   "order": 8,
+   "name": {
+    "uz_latn": "Temir yoʻl kesishmasiga yaqinlashuv",
+    "uz_cyrl": "Темир йўл кесишмасига яқинлашув",
+    "ru": "Приближение к железнодорожному переезду"
+   },
+   "sourceImage": "https://ptest.uz/images/road-signs/1.4.4.webp",
+   "image": "https://pub-d085e4f7392c4a4f81a94c22e67dd72f.r2.dev/images/1797614660756-8xdj2x4x.webp"
+  },
+  {
+   "code": "1.4.5",
+   "group": "warning",
+   "order": 9,
+   "name": {
+    "uz_latn": "Temir yoʻl kesishmasiga yaqinlashuv",
+    "uz_cyrl": "Темир йўл кесишмасига яқинлашув",
+    "ru": "Приближение к железнодорожному переезду"
+   },
+   "sourceImage": "https://ptest.uz/images/road-signs/1.4.5.webp",
+   "image": "https://pub-d085e4f7392c4a4f81a94c22e67dd72f.r2.dev/images/1797614663515-slerx28q.webp"
+  },
+  {
+   "code": "1.4.6",
+   "group": "warning",
+   "order": 10,
+   "name": {
+    "uz_latn": "Temir yoʻl kesishmasiga yaqinlashuv",
+    "uz_cyrl": "Темир йўл кесишмасига яқинлашув",
+    "ru": "Приближение к железнодорожному переезду"
+   },
+   "sourceImage": "https://ptest.uz/images/road-signs/1.4.6.webp",
+   "image": "https://pub-d085e4f7392c4a4f81a94c22e67dd72f.r2.dev/images/1797614666255-odtt7ryd.webp"
+  },
+  {
+   "code": "1.5",
+   "group": "warning",
+   "order": 11,
+   "name": {
+    "uz_latn": "Tramvay yoʻli bilan kesishuv",
+    "uz_cyrl": "Трамвай йўли билан кесишув",
+    "ru": "Пересечение с трамвайной линией"
+   },
+   "sourceImage": "https://ptest.uz/images/road-signs/1.5.webp",
+   "image": "https://pub-d085e4f7392c4a4f81a94c22e67dd72f.r2.dev/images/1797614684825-bep2rprl.webp"
+  },
+  {
+   "code": "1.6",
+   "group": "warning",
+   "order": 12,
+   "name": {
+    "uz_latn": "Teng ahamiyatli yoʻllar kesishuvi",
+    "uz_cyrl": "Тенг аҳамиятли йўллар кесишуви",
+    "ru": "Пересечение равнозначных дорог"
+   },
+   "sourceImage": "https://ptest.uz/images/road-signs/1.6.webp",
+   "image": "https://pub-d085e4f7392c4a4f81a94c22e67dd72f.r2.dev/images/1797614688093-vpyo9h8h.webp"
+  },
+  {
+   "code": "1.7",
+   "group": "warning",
+   "order": 13,
+   "name": {
+    "uz_latn": "Aylanma harakatlanish bilan kesishuv",
+    "uz_cyrl": "Айланма ҳаракатланиш билан кесишув",
+    "ru": "Пересечение с круговым движением"
+   },
+   "sourceImage": "https://ptest.uz/images/road-signs/1.7.webp",
+   "image": "https://pub-d085e4f7392c4a4f81a94c22e67dd72f.r2.dev/images/1797614691152-q914sc9k.webp"
+  },
+  {
+   "code": "1.8",
+   "group": "warning",
+   "order": 14,
+   "name": {
+    "uz_latn": "Svetofor bilan tartibga solish",
+    "uz_cyrl": "Светофор билан тартибга солиш",
+    "ru": "Светофорное регулирование"
+   },
+   "sourceImage": "https://ptest.uz/images/road-signs/1.8.webp",
+   "image": "https://pub-d085e4f7392c4a4f81a94c22e67dd72f.r2.dev/images/1797614840919-4nk3lm8r.webp"
+  },
+  {
+   "code": "1.9",
+   "group": "warning",
+   "order": 15,
+   "name": {
+    "uz_latn": "Koʻtarma koʻprik",
+    "uz_cyrl": "Кўтарма кўприк",
+    "ru": "Разводной мост"
+   },
+   "sourceImage": "https://ptest.uz/images/road-signs/1.9.webp",
+   "image": "https://pub-d085e4f7392c4a4f81a94c22e67dd72f.r2.dev/images/1797614840927-r9vhu7h0.webp"
+  },
+  {
+   "code": "1.10",
+   "group": "warning",
+   "order": 16,
+   "name": {
+    "uz_latn": "Sohilga chiqish",
+    "uz_cyrl": "Соҳилга чиқиш",
+    "ru": "Выезд на набережную"
+   },
+   "sourceImage": "https://ptest.uz/images/road-signs/1.10.webp",
+   "image": "https://pub-d085e4f7392c4a4f81a94c22e67dd72f.r2.dev/images/1797614840897-wgugbmkx.webp"
+  },
+  {
+   "code": "1.11.1",
+   "group": "warning",
+   "order": 17,
+   "name": {
+    "uz_latn": "Xavfli burilish",
+    "uz_cyrl": "Хавфли бурилиш",
+    "ru": "Опасный поворот"
+   },
+   "sourceImage": "https://ptest.uz/images/road-signs/1.11.1.webp",
+   "image": "https://pub-d085e4f7392c4a4f81a94c22e67dd72f.r2.dev/images/1797614840857-nhwi0z8b.webp"
+  },
+  {
+   "code": "1.11.2",
+   "group": "warning",
+   "order": 18,
+   "name": {
+    "uz_latn": "Xavfli burilish",
+    "uz_cyrl": "Хавфли бурилиш",
+    "ru": "Опасный поворот"
+   },
+   "sourceImage": "https://ptest.uz/images/road-signs/1.11.2.webp",
+   "image": "https://pub-d085e4f7392c4a4f81a94c22e67dd72f.r2.dev/images/1797614844777-6s9c7chf.webp"
+  },
+  {
+   "code": "1.12.1",
+   "group": "warning",
+   "order": 19,
+   "name": {
+    "uz_latn": "Xavfli burilishlar",
+    "uz_cyrl": "Хавфли бурилишлар",
+    "ru": "Опасные повороты"
+   },
+   "sourceImage": "https://ptest.uz/images/road-signs/1.12.1.webp",
+   "image": "https://pub-d085e4f7392c4a4f81a94c22e67dd72f.r2.dev/images/1797614845049-okexnczl.webp"
+  },
+  {
+   "code": "1.12.2",
+   "group": "warning",
+   "order": 20,
+   "name": {
+    "uz_latn": "Xavfli burilishlar",
+    "uz_cyrl": "Хавфли бурилишлар",
+    "ru": "Опасные повороты"
+   },
+   "sourceImage": "https://ptest.uz/images/road-signs/1.12.2.webp",
+   "image": "https://pub-d085e4f7392c4a4f81a94c22e67dd72f.r2.dev/images/1797614845641-kzfuggws.webp"
+  },
+  {
+   "code": "1.13",
+   "group": "warning",
+   "order": 21,
+   "name": {
+    "uz_latn": "Tik nishablik",
+    "uz_cyrl": "Тик нишаблик",
+    "ru": "Крутой спуск"
+   },
+   "sourceImage": "https://ptest.uz/images/road-signs/1.13.webp",
+   "image": "https://pub-d085e4f7392c4a4f81a94c22e67dd72f.r2.dev/images/1797614846157-1ha2x3cm.webp"
+  },
+  {
+   "code": "1.14",
+   "group": "warning",
+   "order": 22,
+   "name": {
+    "uz_latn": "Tik balandlik",
+    "uz_cyrl": "Тик баландлик",
+    "ru": "Крутой подъем"
+   },
+   "sourceImage": "https://ptest.uz/images/road-signs/1.14.webp",
+   "image": "https://pub-d085e4f7392c4a4f81a94c22e67dd72f.r2.dev/images/1797614849583-wa6ctn6y.webp"
+  },
+  {
+   "code": "1.15",
+   "group": "warning",
+   "order": 23,
+   "name": {
+    "uz_latn": "Sirpanchiq yoʻl",
+    "uz_cyrl": "Сирпанчиқ йўл",
+    "ru": "Скользкая дорога"
+   },
+   "sourceImage": "https://ptest.uz/images/road-signs/1.15.webp",
+   "image": "https://pub-d085e4f7392c4a4f81a94c22e67dd72f.r2.dev/images/1797614850058-b9jea2do.webp"
+  },
+  {
+   "code": "1.16",
+   "group": "warning",
+   "order": 24,
+   "name": {
+    "uz_latn": "Notekis yoʻl",
+    "uz_cyrl": "Нотекис йўл",
+    "ru": "Неровная дорога"
+   },
+   "sourceImage": "https://ptest.uz/images/road-signs/1.16.webp",
+   "image": "https://pub-d085e4f7392c4a4f81a94c22e67dd72f.r2.dev/images/1797614849470-r1ch1jyj.webp"
+  },
+  {
+   "code": "1.17",
+   "group": "warning",
+   "order": 25,
+   "name": {
+    "uz_latn": "Tosh otilishi xavfi",
+    "uz_cyrl": "Тош отилиши хавфи",
+    "ru": "Выброс гравия"
+   },
+   "sourceImage": "https://ptest.uz/images/road-signs/1.17.webp",
+   "image": "https://pub-d085e4f7392c4a4f81a94c22e67dd72f.r2.dev/images/1797614850425-frjy5x0u.webp"
+  },
+  {
+   "code": "1.18.1",
+   "group": "warning",
+   "order": 26,
+   "name": {
+    "uz_latn": "Yoʻlning torayishi",
+    "uz_cyrl": "Йўлнинг торайиши",
+    "ru": "Сужение дороги"
+   },
+   "sourceImage": "https://ptest.uz/images/road-signs/1.18.1.webp",
+   "image": "https://pub-d085e4f7392c4a4f81a94c22e67dd72f.r2.dev/images/1797614853537-pxeh3kt9.webp"
+  },
+  {
+   "code": "1.18.2",
+   "group": "warning",
+   "order": 27,
+   "name": {
+    "uz_latn": "Yoʻlning torayishi",
+    "uz_cyrl": "Йўлнинг торайиши",
+    "ru": "Сужение дороги"
+   },
+   "sourceImage": "https://ptest.uz/images/road-signs/1.18.2.webp",
+   "image": "https://pub-d085e4f7392c4a4f81a94c22e67dd72f.r2.dev/images/1797614853573-rqt802bn.webp"
+  },
+  {
+   "code": "1.18.3",
+   "group": "warning",
+   "order": 28,
+   "name": {
+    "uz_latn": "Yoʻlning torayishi",
+    "uz_cyrl": "Йўлнинг торайиши",
+    "ru": "Сужение дороги"
+   },
+   "sourceImage": "https://ptest.uz/images/road-signs/1.18.3.webp",
+   "image": "https://pub-d085e4f7392c4a4f81a94c22e67dd72f.r2.dev/images/1797614854049-0yduk2ze.webp"
+  },
+  {
+   "code": "1.19",
+   "group": "warning",
+   "order": 29,
+   "name": {
+    "uz_latn": "Ikki tomonlama harakatlanish",
+    "uz_cyrl": "Икки томонлама ҳаракатланиш",
+    "ru": "Двустороннее движение"
+   },
+   "sourceImage": "https://ptest.uz/images/road-signs/1.19.webp",
+   "image": "https://pub-d085e4f7392c4a4f81a94c22e67dd72f.r2.dev/images/1797614854541-1ghevhi6.webp"
+  },
+  {
+   "code": "1.20",
+   "group": "warning",
+   "order": 30,
+   "name": {
+    "uz_latn": "Piyodalar oʻtish joyi",
+    "uz_cyrl": "Пиёдалар ўтиш жойи",
+    "ru": "Пешеходный переход"
+   },
+   "sourceImage": "https://ptest.uz/images/road-signs/1.20.webp",
+   "image": "https://pub-d085e4f7392c4a4f81a94c22e67dd72f.r2.dev/images/1797614859383-xctv5kjh.webp"
+  },
+  {
+   "code": "1.21",
+   "group": "warning",
+   "order": 31,
+   "name": {
+    "uz_latn": "Bolalar",
+    "uz_cyrl": "Болалар",
+    "ru": "Дети"
+   },
+   "sourceImage": "https://ptest.uz/images/road-signs/1.21.webp",
+   "image": "https://pub-d085e4f7392c4a4f81a94c22e67dd72f.r2.dev/images/1797614859390-fb37du6n.webp"
+  },
+  {
+   "code": "1.22",
+   "group": "warning",
+   "order": 32,
+   "name": {
+    "uz_latn": "Velosiped yoʻlkasi bilan kesishuv",
+    "uz_cyrl": "Велосипед йўлкаси билан кесишув",
+    "ru": "Пересечение с велосипедной дорожкой"
+   },
+   "sourceImage": "https://ptest.uz/images/road-signs/1.22.webp",
+   "image": "https://pub-d085e4f7392c4a4f81a94c22e67dd72f.r2.dev/images/1797614859377-pctbfa8x.webp"
+  },
+  {
+   "code": "1.23",
+   "group": "warning",
+   "order": 33,
+   "name": {
+    "uz_latn": "Taʼmirlash ishlari",
+    "uz_cyrl": "Таъмирлаш ишлари",
+    "ru": "Дорожные работы"
+   },
+   "sourceImage": "https://ptest.uz/images/road-signs/1.23.webp",
+   "image": "https://pub-d085e4f7392c4a4f81a94c22e67dd72f.r2.dev/images/1797614859157-211gd8d3.webp"
+  },
+  {
+   "code": "1.24",
+   "group": "warning",
+   "order": 34,
+   "name": {
+    "uz_latn": "Mol haydab oʻtish",
+    "uz_cyrl": "Мол ҳайдаб ўтиш",
+    "ru": "Перегон скота"
+   },
+   "sourceImage": "https://ptest.uz/images/road-signs/1.24.webp",
+   "image": "https://pub-d085e4f7392c4a4f81a94c22e67dd72f.r2.dev/images/1797614863092-l64987nn.webp"
+  },
+  {
+   "code": "1.25.1",
+   "group": "warning",
+   "order": 35,
+   "name": {
+    "uz_latn": "Yovvoyi hayvonlar",
+    "uz_cyrl": "Ёввойи ҳайвонлар",
+    "ru": "Дикие животные"
+   },
+   "sourceImage": "https://ptest.uz/images/road-signs/1.25.1.webp",
+   "image": "https://pub-d085e4f7392c4a4f81a94c22e67dd72f.r2.dev/images/1797614863335-bf61jsc9.webp"
+  },
+  {
+   "code": "1.25.2",
+   "group": "warning",
+   "order": 36,
+   "name": {
+    "uz_latn": "Pastlab uchuvchi qushlar",
+    "uz_cyrl": "Пастлаб учувчи қушлар",
+    "ru": "Низколетящие птицы"
+   },
+   "sourceImage": "https://ptest.uz/images/road-signs/1.25.2.webp",
+   "image": "https://pub-d085e4f7392c4a4f81a94c22e67dd72f.r2.dev/images/1797614863851-m5e81n1q.webp"
+  },
+  {
+   "code": "1.25.3",
+   "group": "warning",
+   "order": 37,
+   "name": {
+    "uz_latn": "Kemiruvchi va sudralib yuruvchi hayvonlar",
+    "uz_cyrl": "Кемирувчи ва судралиб юрувчи ҳайвонлар",
+    "ru": "Грызуны и пресмыкающиеся животные"
+   },
+   "sourceImage": "https://ptest.uz/images/road-signs/1.25.3.webp",
+   "image": "https://pub-d085e4f7392c4a4f81a94c22e67dd72f.r2.dev/images/1797614864247-fpqzasha.webp"
+  },
+  {
+   "code": "1.26",
+   "group": "warning",
+   "order": 38,
+   "name": {
+    "uz_latn": "Toshlar tushishi",
+    "uz_cyrl": "Тошлар тушиши",
+    "ru": "Падение камней"
+   },
+   "sourceImage": "https://ptest.uz/images/road-signs/1.26.webp",
+   "image": "https://pub-d085e4f7392c4a4f81a94c22e67dd72f.r2.dev/images/1797614869854-ffm8poo3.webp"
+  },
+  {
+   "code": "1.27",
+   "group": "warning",
+   "order": 39,
+   "name": {
+    "uz_latn": "Yonlama shamol",
+    "uz_cyrl": "Ёнлама шамол",
+    "ru": "Боковой ветер"
+   },
+   "sourceImage": "https://ptest.uz/images/road-signs/1.27.webp",
+   "image": "https://pub-d085e4f7392c4a4f81a94c22e67dd72f.r2.dev/images/1797614869860-muxru5m9.webp"
+  },
+  {
+   "code": "1.28",
+   "group": "warning",
+   "order": 40,
+   "name": {
+    "uz_latn": "Pastlab uchuvchi samolyotlar",
+    "uz_cyrl": "Пастлаб учувчи самолётлар",
+    "ru": "Низколетящие самолеты"
+   },
+   "sourceImage": "https://ptest.uz/images/road-signs/1.28.webp",
+   "image": "https://pub-d085e4f7392c4a4f81a94c22e67dd72f.r2.dev/images/1797614869829-foli8o01.webp"
+  },
+  {
+   "code": "1.29",
+   "group": "warning",
+   "order": 41,
+   "name": {
+    "uz_latn": "Tunnel",
+    "uz_cyrl": "Туннел",
+    "ru": "Тоннель"
+   },
+   "sourceImage": "https://ptest.uz/images/road-signs/1.29.webp",
+   "image": "https://pub-d085e4f7392c4a4f81a94c22e67dd72f.r2.dev/images/1797614869611-rg1vavlv.webp"
+  },
+  {
+   "code": "1.30",
+   "group": "warning",
+   "order": 42,
+   "name": {
+    "uz_latn": "Boshqa xavf-xatarlar",
+    "uz_cyrl": "Бошқа хавф-хатарлар",
+    "ru": "Прочие опасности"
+   },
+   "sourceImage": "https://ptest.uz/images/road-signs/1.30.webp",
+   "image": "https://pub-d085e4f7392c4a4f81a94c22e67dd72f.r2.dev/images/1797614873131-t6whqgax.webp"
+  },
+  {
+   "code": "1.31",
+   "group": "warning",
+   "order": 43,
+   "name": {
+    "uz_latn": "Sunʼiy yoʻl notekisligi",
+    "uz_cyrl": "Сунъий йўл нотекислиги",
+    "ru": "Искусственная неровность дороги"
+   },
+   "sourceImage": "https://ptest.uz/images/road-signs/1.31.webp",
+   "image": "https://pub-d085e4f7392c4a4f81a94c22e67dd72f.r2.dev/images/1797614873562-sgl7egng.webp"
+  },
+  {
+   "code": "1.31.1",
+   "group": "warning",
+   "order": 44,
+   "name": {
+    "uz_latn": "Burilishning yoʻnalishi",
+    "uz_cyrl": "Бурилишнинг йўналиши",
+    "ru": "Направление поворота"
+   },
+   "sourceImage": "https://ptest.uz/images/road-signs/1.31.1.webp",
+   "image": "https://pub-d085e4f7392c4a4f81a94c22e67dd72f.r2.dev/images/1797614873875-zmr7muuk.webp"
+  },
+  {
+   "code": "1.31.2",
+   "group": "warning",
+   "order": 45,
+   "name": {
+    "uz_latn": "Burilishning yoʻnalishi",
+    "uz_cyrl": "Бурилишнинг йўналиши",
+    "ru": "Направление поворота"
+   },
+   "sourceImage": "https://ptest.uz/images/road-signs/1.31.2.webp",
+   "image": "https://pub-d085e4f7392c4a4f81a94c22e67dd72f.r2.dev/images/1797614874228-jldrtp1o.webp"
+  },
+  {
+   "code": "1.31.3",
+   "group": "warning",
+   "order": 46,
+   "name": {
+    "uz_latn": "Burilishning yoʻnalishi",
+    "uz_cyrl": "Бурилишнинг йўналиши",
+    "ru": "Направление поворота"
+   },
+   "sourceImage": "https://ptest.uz/images/road-signs/1.31.3.webp",
+   "image": "https://pub-d085e4f7392c4a4f81a94c22e67dd72f.r2.dev/images/1797614877868-s5s4tlbe.webp"
+  },
+  {
+   "code": "1.32",
+   "group": "warning",
+   "order": 47,
+   "name": {
+    "uz_latn": "Tirbandlik",
+    "uz_cyrl": "Тирбандлик",
+    "ru": "Затор"
+   },
+   "sourceImage": "https://ptest.uz/images/road-signs/1.32.webp",
+   "image": "https://pub-d085e4f7392c4a4f81a94c22e67dd72f.r2.dev/images/1797614878426-qtfdzjzv.webp"
+  },
+  {
+   "code": "1.33",
+   "group": "warning",
+   "order": 48,
+   "name": {
+    "uz_latn": "Qatnov qismi kesishmasi hududi",
+    "uz_cyrl": "Қатнов қисми кесишмаси ҳудуди",
+    "ru": "Территория пересечения проезжей части"
+   },
+   "sourceImage": "https://ptest.uz/images/road-signs/1.33.webp",
+   "image": "https://pub-d085e4f7392c4a4f81a94c22e67dd72f.r2.dev/images/1797614878428-dw0qrcy5.webp"
+  },
+  {
+   "code": "1.34",
+   "group": "warning",
+   "order": 49,
+   "name": {
+    "uz_latn": "Diqqat, boshqariladigan toʻsiq",
+    "uz_cyrl": "Диққат, бошқариладиган тўсиқ",
+    "ru": "Внимание, управляемое заградительное устройство"
+   },
+   "sourceImage": "https://ptest.uz/images/road-signs/1.34.webp",
+   "image": "https://pub-d085e4f7392c4a4f81a94c22e67dd72f.r2.dev/images/1797614878421-k6q013dn.webp"
+  },
+  {
+   "code": "1.35",
+   "group": "warning",
+   "order": 50,
+   "name": {
+    "uz_latn": "Piyodalarning yoʻl yoqasidan yurishi mumkin boʻlgan hudud",
+    "uz_cyrl": "Пиёдаларнинг йўл ёқасидан юриши мумкин бўлган ҳудуд",
+    "ru": "Территория, где пешеходы могут передвигаться по обочине дороги"
+   },
+   "sourceImage": "https://ptest.uz/images/road-signs/1.35.webp",
+   "image": "https://pub-d085e4f7392c4a4f81a94c22e67dd72f.r2.dev/images/1797614881561-ld6kbi5f.webp"
+  },
+  {
+   "code": "2.1",
+   "group": "priority",
+   "order": 1,
+   "name": {
+    "uz_latn": "Asosiy yoʻl",
+    "uz_cyrl": "Асосий йўл",
+    "ru": "Главная дорога"
+   },
+   "sourceImage": "https://ptest.uz/images/road-signs/2.1.webp",
+   "image": "https://pub-d085e4f7392c4a4f81a94c22e67dd72f.r2.dev/images/1797614881534-4a6lix8j.webp"
+  },
+  {
+   "code": "2.2",
+   "group": "priority",
+   "order": 2,
+   "name": {
+    "uz_latn": "Asosiy yoʻlning oxiri",
+    "uz_cyrl": "Асосий йўлнинг охири",
+    "ru": "Конец главной дороги"
+   },
+   "sourceImage": "https://ptest.uz/images/road-signs/2.2.webp",
+   "image": "https://pub-d085e4f7392c4a4f81a94c22e67dd72f.r2.dev/images/1797614882361-d0yy2ogc.webp"
+  },
+  {
+   "code": "2.3.1",
+   "group": "priority",
+   "order": 3,
+   "name": {
+    "uz_latn": "Ikkinchi darajali yoʻl bilan kesishuv",
+    "uz_cyrl": "Иккинчи даражали йўл билан кесишув",
+    "ru": "Пересечение с второстепенной дорогой"
+   },
+   "sourceImage": "https://ptest.uz/images/road-signs/2.3.1.webp",
+   "image": "https://pub-d085e4f7392c4a4f81a94c22e67dd72f.r2.dev/images/1797614882824-ii8hpntk.webp"
+  },
+  {
+   "code": "2.3.2",
+   "group": "priority",
+   "order": 4,
+   "name": {
+    "uz_latn": "Ikkinchi darajali yoʻl bilan tutashuv",
+    "uz_cyrl": "Иккинчи даражали йўл билан туташув",
+    "ru": "Примыкание второстепенной дороги"
+   },
+   "sourceImage": "https://ptest.uz/images/road-signs/2.3.2.webp",
+   "image": "https://pub-d085e4f7392c4a4f81a94c22e67dd72f.r2.dev/images/1797614887632-8nclhi12.webp"
+  },
+  {
+   "code": "2.3.3",
+   "group": "priority",
+   "order": 5,
+   "name": {
+    "uz_latn": "Ikkinchi darajali yoʻl bilan tutashuv",
+    "uz_cyrl": "Иккинчи даражали йўл билан туташув",
+    "ru": "Примыкание второстепенной дороги"
+   },
+   "sourceImage": "https://ptest.uz/images/road-signs/2.3.3.webp",
+   "image": "https://pub-d085e4f7392c4a4f81a94c22e67dd72f.r2.dev/images/1797614887644-p5le559r.webp"
+  },
+  {
+   "code": "2.4",
+   "group": "priority",
+   "order": 6,
+   "name": {
+    "uz_latn": "Yoʻl bering!",
+    "uz_cyrl": "Йўл беринг!",
+    "ru": "Уступите дорогу"
+   },
+   "sourceImage": "https://ptest.uz/images/road-signs/2.4.webp",
+   "image": "https://pub-d085e4f7392c4a4f81a94c22e67dd72f.r2.dev/images/1797614887689-j5kn7ljj.webp"
+  },
+  {
+   "code": "2.5",
+   "group": "priority",
+   "order": 7,
+   "name": {
+    "uz_latn": "Toʻxtamasdan harakatlanish taqiqlangan",
+    "uz_cyrl": "Тўхтамасдан ҳаракатланиш тақиқланган",
+    "ru": "Движение без остановки запрещено"
+   },
+   "sourceImage": "https://ptest.uz/images/road-signs/2.5.webp",
+   "image": "https://pub-d085e4f7392c4a4f81a94c22e67dd72f.r2.dev/images/1797614887663-25z1oc8w.webp"
+  },
+  {
+   "code": "2.6",
+   "group": "priority",
+   "order": 8,
+   "name": {
+    "uz_latn": "Roʻpara harakatlanishning ustunligi",
+    "uz_cyrl": "Рўпара ҳаракатланишнинг устунлиги",
+    "ru": "Преимущество встречного движения"
+   },
+   "sourceImage": "https://ptest.uz/images/road-signs/2.6.webp",
+   "image": "https://pub-d085e4f7392c4a4f81a94c22e67dd72f.r2.dev/images/1797614890575-myk6t38b.webp"
+  },
+  {
+   "code": "2.7",
+   "group": "priority",
+   "order": 9,
+   "name": {
+    "uz_latn": "Roʻparadagi harakatlanishga nisbatan imtiyoz",
+    "uz_cyrl": "Рўпарадаги ҳаракатланишга нисбатан имтиёз",
+    "ru": "Преимущество перед встречным движением"
+   },
+   "sourceImage": "https://ptest.uz/images/road-signs/2.7.webp",
+   "image": "https://pub-d085e4f7392c4a4f81a94c22e67dd72f.r2.dev/images/1797614890570-64uvrp08.webp"
+  },
+  {
+   "code": "3.1",
+   "group": "prohibitory",
+   "order": 1,
+   "name": {
+    "uz_latn": "Kirish taqiqlangan",
+    "uz_cyrl": "Кириш тақиқланган",
+    "ru": "Въезд запрещен"
+   },
+   "sourceImage": "https://ptest.uz/images/road-signs/3.1.webp",
+   "image": "https://pub-d085e4f7392c4a4f81a94c22e67dd72f.r2.dev/images/1797614891109-s6b7wcqu.webp"
+  },
+  {
+   "code": "3.2",
+   "group": "prohibitory",
+   "order": 2,
+   "name": {
+    "uz_latn": "Harakatlanish taqiqlangan",
+    "uz_cyrl": "Ҳаракатланиш тақиқланган",
+    "ru": "Движение запрещено"
+   },
+   "sourceImage": "https://ptest.uz/images/road-signs/3.2.webp",
+   "image": "https://pub-d085e4f7392c4a4f81a94c22e67dd72f.r2.dev/images/1797614891281-6wn6iq6j.webp"
+  },
+  {
+   "code": "3.3",
+   "group": "prohibitory",
+   "order": 3,
+   "name": {
+    "uz_latn": "Mexanik transport vositalarining harakatlanishi taqiqlangan",
+    "uz_cyrl": "Механик транспорт воситаларининг ҳаракатланиши тақиқланган",
+    "ru": "Движение механических транспортных средств запрещено"
+   },
+   "sourceImage": "https://ptest.uz/images/road-signs/3.3.webp",
+   "image": "https://pub-d085e4f7392c4a4f81a94c22e67dd72f.r2.dev/images/1797614895009-l19j77uq.webp"
+  },
+  {
+   "code": "3.4",
+   "group": "prohibitory",
+   "order": 4,
+   "name": {
+    "uz_latn": "Yuk avtomobillarining harakatlanishi taqiqlangan",
+    "uz_cyrl": "Юк автомобилларининг ҳаракатланиши тақиқланган",
+    "ru": "Движение грузовых автомобилей запрещено"
+   },
+   "sourceImage": "https://ptest.uz/images/road-signs/3.4.webp",
+   "image": "https://pub-d085e4f7392c4a4f81a94c22e67dd72f.r2.dev/images/1797614895593-ggg5rgyf.webp"
+  },
+  {
+   "code": "3.5",
+   "group": "prohibitory",
+   "order": 5,
+   "name": {
+    "uz_latn": "Mototsikl va elektromototsikllar harakatlanishi taqiqlangan",
+    "uz_cyrl": "Мотоцикл ва электромотоцикллар ҳаракатланиши тақиқланган",
+    "ru": "Движение мотоциклов и электромотоциклов запрещено"
+   },
+   "sourceImage": "https://ptest.uz/images/road-signs/3.5.webp",
+   "image": "https://pub-d085e4f7392c4a4f81a94c22e67dd72f.r2.dev/images/1797614895630-3jc3q4xu.webp"
+  },
+  {
+   "code": "3.5.1",
+   "group": "prohibitory",
+   "order": 6,
+   "name": {
+    "uz_latn": "Skuter va mopedlar, shuningdek, kichik hajmdagi mototransport vositalarining harakatlanishi taqiqlangan",
+    "uz_cyrl": "Скутер ва мопедлар, шунингдек, кичик ҳажмдаги мототранспорт воситаларининг ҳаракатланиши тақиқланган",
+    "ru": "Движение скутеров и мопедов запрещено"
+   },
+   "sourceImage": "https://ptest.uz/images/road-signs/3.5.1.webp",
+   "image": "https://pub-d085e4f7392c4a4f81a94c22e67dd72f.r2.dev/images/1797614895655-tkzcgo27.webp"
+  },
+  {
+   "code": "3.6",
+   "group": "prohibitory",
+   "order": 7,
+   "name": {
+    "uz_latn": "Traktorlar harakatlanishi taqiqlangan",
+    "uz_cyrl": "Тракторлар ҳаракатланиши тақиқланган",
+    "ru": "Движение тракторов запрещено"
+   },
+   "sourceImage": "https://ptest.uz/images/road-signs/3.6.webp",
+   "image": "https://pub-d085e4f7392c4a4f81a94c22e67dd72f.r2.dev/images/1797614899196-57uuzdba.webp"
+  },
+  {
+   "code": "3.7",
+   "group": "prohibitory",
+   "order": 8,
+   "name": {
+    "uz_latn": "Tirkama bilan harakatlanish taqiqlangan",
+    "uz_cyrl": "Тиркама билан ҳаракатланиш тақиқланган",
+    "ru": "Движение с прицепом запрещено"
+   },
+   "sourceImage": "https://ptest.uz/images/road-signs/3.7.webp",
+   "image": "https://pub-d085e4f7392c4a4f81a94c22e67dd72f.r2.dev/images/1797614899201-fwtqf5ir.webp"
+  },
+  {
+   "code": "3.8",
+   "group": "prohibitory",
+   "order": 9,
+   "name": {
+    "uz_latn": "Ot-arava harakatlanishi taqiqlangan",
+    "uz_cyrl": "От-арава ҳаракатланиши тақиқланган",
+    "ru": "Движение гужевых повозок запрещено"
+   },
+   "sourceImage": "https://ptest.uz/images/road-signs/3.8.webp",
+   "image": "https://pub-d085e4f7392c4a4f81a94c22e67dd72f.r2.dev/images/1797614899349-q306yf7k.webp"
+  },
+  {
+   "code": "3.9",
+   "group": "prohibitory",
+   "order": 10,
+   "name": {
+    "uz_latn": "Velosipedda harakatlanish taqiqlangan",
+    "uz_cyrl": "Велосипедда ҳаракатланиш тақиқланган",
+    "ru": "Движение на велосипедах запрещено"
+   },
+   "sourceImage": "https://ptest.uz/images/road-signs/3.9.webp",
+   "image": "https://pub-d085e4f7392c4a4f81a94c22e67dd72f.r2.dev/images/1797614900094-joxsxgt1.webp"
+  },
+  {
+   "code": "3.10",
+   "group": "prohibitory",
+   "order": 11,
+   "name": {
+    "uz_latn": "Piyodaning harakatlanishi taqiqlangan",
+    "uz_cyrl": "Пиёданинг ҳаракатланиши тақиқланган",
+    "ru": "Движение пешеходов запрещено"
+   },
+   "sourceImage": "https://ptest.uz/images/road-signs/3.10.webp",
+   "image": "https://pub-d085e4f7392c4a4f81a94c22e67dd72f.r2.dev/images/1797614905200-l959yof8.webp"
+  },
+  {
+   "code": "3.11",
+   "group": "prohibitory",
+   "order": 12,
+   "name": {
+    "uz_latn": "Vazn cheklangan",
+    "uz_cyrl": "Вазн чекланган",
+    "ru": "Ограничение массы"
+   },
+   "sourceImage": "https://ptest.uz/images/road-signs/3.11.webp",
+   "image": "https://pub-d085e4f7392c4a4f81a94c22e67dd72f.r2.dev/images/1797614905283-t6jk98xr.webp"
+  },
+  {
+   "code": "3.12",
+   "group": "prohibitory",
+   "order": 13,
+   "name": {
+    "uz_latn": "Oʻqqa tushadigan ogʻirlik cheklangan",
+    "uz_cyrl": "Ўққа тушадиган оғирлик чекланган",
+    "ru": "Ограничение нагрузки на ось"
+   },
+   "sourceImage": "https://ptest.uz/images/road-signs/3.12.webp",
+   "image": "https://pub-d085e4f7392c4a4f81a94c22e67dd72f.r2.dev/images/1797614905311-y0r4q8s1.webp"
+  },
+  {
+   "code": "3.13",
+   "group": "prohibitory",
+   "order": 14,
+   "name": {
+    "uz_latn": "Cheklangan balandlik",
+    "uz_cyrl": "Чекланган баландлик",
+    "ru": "Ограничение высоты"
+   },
+   "sourceImage": "https://ptest.uz/images/road-signs/3.13.webp",
+   "image": "https://pub-d085e4f7392c4a4f81a94c22e67dd72f.r2.dev/images/1797614905252-e9xepzx0.webp"
+  },
+  {
+   "code": "3.14",
+   "group": "prohibitory",
+   "order": 15,
+   "name": {
+    "uz_latn": "Cheklangan kenglik",
+    "uz_cyrl": "Чекланган кенглик",
+    "ru": "Ограничение ширины"
+   },
+   "sourceImage": "https://ptest.uz/images/road-signs/3.14.webp",
+   "image": "https://pub-d085e4f7392c4a4f81a94c22e67dd72f.r2.dev/images/1797614908580-92335ave.webp"
+  },
+  {
+   "code": "3.15",
+   "group": "prohibitory",
+   "order": 16,
+   "name": {
+    "uz_latn": "Cheklangan uzunlik",
+    "uz_cyrl": "Чекланган узунлик",
+    "ru": "Ограничение длины"
+   },
+   "sourceImage": "https://ptest.uz/images/road-signs/3.15.webp",
+   "image": "https://pub-d085e4f7392c4a4f81a94c22e67dd72f.r2.dev/images/1797614908946-c3s6rzdz.webp"
+  },
+  {
+   "code": "3.16",
+   "group": "prohibitory",
+   "order": 17,
+   "name": {
+    "uz_latn": "Eng kam oraliq",
+    "uz_cyrl": "Энг кам оралиқ",
+    "ru": "Ограничение минимальной дистанции"
+   },
+   "sourceImage": "https://ptest.uz/images/road-signs/3.16.webp",
+   "image": "https://pub-d085e4f7392c4a4f81a94c22e67dd72f.r2.dev/images/1797614909336-7zrv30o1.webp"
+  },
+  {
+   "code": "3.17.1",
+   "group": "prohibitory",
+   "order": 18,
+   "name": {
+    "uz_latn": "Bojxona",
+    "uz_cyrl": "Божхона",
+    "ru": "Таможня"
+   },
+   "sourceImage": "https://ptest.uz/images/road-signs/3.17.1.webp",
+   "image": "https://pub-d085e4f7392c4a4f81a94c22e67dd72f.r2.dev/images/1797614909998-vdd2relh.webp"
+  },
+  {
+   "code": "3.17.2",
+   "group": "prohibitory",
+   "order": 19,
+   "name": {
+    "uz_latn": "Xavf-xatar",
+    "uz_cyrl": "Хавф-хатар",
+    "ru": "Опасность"
+   },
+   "sourceImage": "https://ptest.uz/images/road-signs/3.17.2.webp",
+   "image": "https://pub-d085e4f7392c4a4f81a94c22e67dd72f.r2.dev/images/1797614914576-okqe9wxp.webp"
+  },
+  {
+   "code": "3.17.3",
+   "group": "prohibitory",
+   "order": 20,
+   "name": {
+    "uz_latn": "Nazorat joyi",
+    "uz_cyrl": "Назорат жойи",
+    "ru": "Контроль"
+   },
+   "sourceImage": "https://ptest.uz/images/road-signs/3.17.3.webp",
+   "image": "https://pub-d085e4f7392c4a4f81a94c22e67dd72f.r2.dev/images/1797614914596-imqi3aoq.webp"
+  },
+  {
+   "code": "3.18.1",
+   "group": "prohibitory",
+   "order": 21,
+   "name": {
+    "uz_latn": "Oʻngga burilish taqiqlangan",
+    "uz_cyrl": "Ўнгга бурилиш тақиқланган",
+    "ru": "Поворот направо запрещен"
+   },
+   "sourceImage": "https://ptest.uz/images/road-signs/3.18.1.webp",
+   "image": "https://pub-d085e4f7392c4a4f81a94c22e67dd72f.r2.dev/images/1797614914565-dy8okep3.webp"
+  },
+  {
+   "code": "3.18.2",
+   "group": "prohibitory",
+   "order": 22,
+   "name": {
+    "uz_latn": "Chapga burilish taqiqlanadi",
+    "uz_cyrl": "Чапга бурилиш тақиқланади",
+    "ru": "Поворот налево запрещен"
+   },
+   "sourceImage": "https://ptest.uz/images/road-signs/3.18.2.webp",
+   "image": "https://pub-d085e4f7392c4a4f81a94c22e67dd72f.r2.dev/images/1797614914527-vjjtj0yj.webp"
+  },
+  {
+   "code": "3.19",
+   "group": "prohibitory",
+   "order": 23,
+   "name": {
+    "uz_latn": "Qayrilish taqiqlangan",
+    "uz_cyrl": "Қайрилиш тақиқланган",
+    "ru": "Разворот запрещен"
+   },
+   "sourceImage": "https://ptest.uz/images/road-signs/3.19.webp",
+   "image": "https://pub-d085e4f7392c4a4f81a94c22e67dd72f.r2.dev/images/1797614919567-04ubb6th.webp"
+  },
+  {
+   "code": "3.20",
+   "group": "prohibitory",
+   "order": 24,
+   "name": {
+    "uz_latn": "Quvib oʻtish taqiqlangan",
+    "uz_cyrl": "Қувиб ўтиш тақиқланган",
+    "ru": "Обгон запрещен"
+   },
+   "sourceImage": "https://ptest.uz/images/road-signs/3.20.webp",
+   "image": "https://pub-d085e4f7392c4a4f81a94c22e67dd72f.r2.dev/images/1797614920469-uqis3vkh.webp"
+  },
+  {
+   "code": "3.21",
+   "group": "prohibitory",
+   "order": 25,
+   "name": {
+    "uz_latn": "Quvib oʻtish taqiqlangan hududning oxiri",
+    "uz_cyrl": "Қувиб ўтиш тақиқланган ҳудуднинг охири",
+    "ru": "Конец зоны запрещения обгона"
+   },
+   "sourceImage": "https://ptest.uz/images/road-signs/3.21.webp",
+   "image": "https://pub-d085e4f7392c4a4f81a94c22e67dd72f.r2.dev/images/1797614920471-rt5r8y6f.webp"
+  },
+  {
+   "code": "3.22",
+   "group": "prohibitory",
+   "order": 26,
+   "name": {
+    "uz_latn": "Yuk avtomobillarida quvib oʻtish taqiqlangan",
+    "uz_cyrl": "Юк автомобилларида қувиб ўтиш тақиқланган",
+    "ru": "Обгон грузовым автомобилям запрещен"
+   },
+   "sourceImage": "https://ptest.uz/images/road-signs/3.22.webp",
+   "image": "https://pub-d085e4f7392c4a4f81a94c22e67dd72f.r2.dev/images/1797614920483-sbl0isbk.webp"
+  },
+  {
+   "code": "3.23",
+   "group": "prohibitory",
+   "order": 27,
+   "name": {
+    "uz_latn": "Yuk avtomobillarida quvib oʻtish taqiqlangan hududning oxiri",
+    "uz_cyrl": "Юк автомобилларида қувиб ўтиш тақиқланган ҳудуднинг охири",
+    "ru": "Конец зоны запрещения обгона грузовым автомобилям"
+   },
+   "sourceImage": "https://ptest.uz/images/road-signs/3.23.webp",
+   "image": "https://pub-d085e4f7392c4a4f81a94c22e67dd72f.r2.dev/images/1797614926784-idw0hlge.webp"
+  },
+  {
+   "code": "3.24",
+   "group": "prohibitory",
+   "order": 28,
+   "name": {
+    "uz_latn": "Yuqori tezlik cheklangan",
+    "uz_cyrl": "Юқори тезлик чекланган",
+    "ru": "Ограничение максимальной скорости"
+   },
+   "sourceImage": "https://ptest.uz/images/road-signs/3.24.webp",
+   "image": "https://pub-d085e4f7392c4a4f81a94c22e67dd72f.r2.dev/images/1797614926772-h3u3ocwp.webp"
+  },
+  {
+   "code": "3.25",
+   "group": "prohibitory",
+   "order": 29,
+   "name": {
+    "uz_latn": "Yuqori tezlik cheklangan hududning oxiri",
+    "uz_cyrl": "Юқори тезлик чекланган ҳудуднинг охири",
+    "ru": "Конец зоны ограничения максимальной скорости"
+   },
+   "sourceImage": "https://ptest.uz/images/road-signs/3.25.webp",
+   "image": "https://pub-d085e4f7392c4a4f81a94c22e67dd72f.r2.dev/images/1797614926781-135x2buv.webp"
+  },
+  {
+   "code": "3.26",
+   "group": "prohibitory",
+   "order": 30,
+   "name": {
+    "uz_latn": "Tovush moslamalaridan foydalanish taqiqlangan",
+    "uz_cyrl": "Товуш мосламаларидан фойдаланиш тақиқланган",
+    "ru": "Подача звукового сигнала запрещена"
+   },
+   "sourceImage": "https://ptest.uz/images/road-signs/3.26.webp",
+   "image": "https://pub-d085e4f7392c4a4f81a94c22e67dd72f.r2.dev/images/1797614926779-f5037t8i.webp"
+  },
+  {
+   "code": "3.27",
+   "group": "prohibitory",
+   "order": 31,
+   "name": {
+    "uz_latn": "Toʻxtash taqiqlangan",
+    "uz_cyrl": "Тўхташ тақиқланган",
+    "ru": "Остановка запрещена"
+   },
+   "sourceImage": "https://ptest.uz/images/road-signs/3.27.webp",
+   "image": "https://pub-d085e4f7392c4a4f81a94c22e67dd72f.r2.dev/images/1797614931659-c63tyhfm.webp"
+  },
+  {
+   "code": "3.28",
+   "group": "prohibitory",
+   "order": 32,
+   "name": {
+    "uz_latn": "Toʻxtab turish taqiqlangan",
+    "uz_cyrl": "Тўхтаб туриш тақиқланган",
+    "ru": "Стоянка запрещена"
+   },
+   "sourceImage": "https://ptest.uz/images/road-signs/3.28.webp",
+   "image": "https://pub-d085e4f7392c4a4f81a94c22e67dd72f.r2.dev/images/1797614932302-ystvbodg.webp"
+  },
+  {
+   "code": "3.29",
+   "group": "prohibitory",
+   "order": 33,
+   "name": {
+    "uz_latn": "Oyning toq kunlarida toʻxtab turish taqiqlangan",
+    "uz_cyrl": "Ойнинг тоқ кунларида тўхтаб туриш тақиқланган",
+    "ru": "Стоянка запрещена по нечетным числам месяца"
+   },
+   "sourceImage": "https://ptest.uz/images/road-signs/3.29.webp",
+   "image": "https://pub-d085e4f7392c4a4f81a94c22e67dd72f.r2.dev/images/1797614932917-gsfoadb6.webp"
+  },
+  {
+   "code": "3.30",
+   "group": "prohibitory",
+   "order": 34,
+   "name": {
+    "uz_latn": "Oyning juft kunlarida toʻxtab turish taqiqlangan",
+    "uz_cyrl": "Ойнинг жуфт кунларида тўхтаб туриш тақиқланган",
+    "ru": "Стоянка запрещена по четным числам месяца"
+   },
+   "sourceImage": "https://ptest.uz/images/road-signs/3.30.webp",
+   "image": "https://pub-d085e4f7392c4a4f81a94c22e67dd72f.r2.dev/images/1797614932923-autr1ix6.webp"
+  },
+  {
+   "code": "3.31",
+   "group": "prohibitory",
+   "order": 35,
+   "name": {
+    "uz_latn": "Barcha cheklovlarning oxiri",
+    "uz_cyrl": "Барча чекловларнинг охири",
+    "ru": "Конец зоны всех ограничений"
+   },
+   "sourceImage": "https://ptest.uz/images/road-signs/3.31.webp",
+   "image": "https://pub-d085e4f7392c4a4f81a94c22e67dd72f.r2.dev/images/1797614939251-9v3l8pwx.webp"
+  },
+  {
+   "code": "3.32",
+   "group": "prohibitory",
+   "order": 36,
+   "name": {
+    "uz_latn": "Xavfli yuk tashiyotgan transport vositasining harakati taqiqlangan",
+    "uz_cyrl": "Хавфли юк ташиётган транспорт воситасининг ҳаракати тақиқланган",
+    "ru": "Движение транспортных средств с опасными грузами запрещено"
+   },
+   "sourceImage": "https://ptest.uz/images/road-signs/3.32.webp",
+   "image": "https://pub-d085e4f7392c4a4f81a94c22e67dd72f.r2.dev/images/1797614939245-g6wjwkyz.webp"
+  },
+  {
+   "code": "3.33",
+   "group": "prohibitory",
+   "order": 37,
+   "name": {
+    "uz_latn": "Portlovchi va tez alangalanuvchi yukni tashiyotgan transport vositasining harakati taqiqlangan",
+    "uz_cyrl": "Портловчи ва тез алангаланувчи юкни ташиётган транспорт воситасининг ҳаракати тақиқланган",
+    "ru": "Движение транспортных средств с взрывчатыми и легковоспламеняющимися грузами запрещено"
+   },
+   "sourceImage": "https://ptest.uz/images/road-signs/3.33.webp",
+   "image": "https://pub-d085e4f7392c4a4f81a94c22e67dd72f.r2.dev/images/1797614939249-vdb3in0s.webp"
+  },
+  {
+   "code": "3.34",
+   "group": "prohibitory",
+   "order": 38,
+   "name": {
+    "uz_latn": "Individual harakatlanish vositalarini boshqarish taqiqlangan",
+    "uz_cyrl": "Индивидуал ҳаракатланиш воситаларини бошқариш тақиқланган",
+    "ru": "Управление средствами индивидуальной мобильности запрещено"
+   },
+   "sourceImage": "https://ptest.uz/images/road-signs/3.34.webp",
+   "image": "https://pub-d085e4f7392c4a4f81a94c22e67dd72f.r2.dev/images/1797614939273-modmkfu7.webp"
+  },
+  {
+   "code": "3.35",
+   "group": "prohibitory",
+   "order": 39,
+   "name": {
+    "uz_latn": "Ekologik zona hududida “oʻrta” va “zararli” ekologik toifalarga ega avtotransport vositalari harakatlanishi taqiqlangan",
+    "uz_cyrl": "Экологик зона ҳудудида «ўрта» ва «зарарли» экологик тоифаларга эга автотранспорт воситалари ҳаракатланиши тақиқланган",
+    "ru": "На территории экологической зоны запрещено движение автотранспортных средств, имеющих «среднюю» и «вредную» экологические категории"
+   },
+   "sourceImage": "https://ptest.uz/images/road-signs/3.35.webp",
+   "image": "https://pub-d085e4f7392c4a4f81a94c22e67dd72f.r2.dev/images/1797614943703-x5417rmc.webp"
+  },
+  {
+   "code": "4.1.1",
+   "group": "mandatory",
+   "order": 1,
+   "name": {
+    "uz_latn": "Harakatlanish toʻgʻriga",
+    "uz_cyrl": "Ҳаракатланиш тўғрига",
+    "ru": "Движение прямо"
+   },
+   "sourceImage": "https://ptest.uz/images/road-signs/4.1.1.webp",
+   "image": "https://pub-d085e4f7392c4a4f81a94c22e67dd72f.r2.dev/images/1797614944081-yoshxvv3.webp"
+  },
+  {
+   "code": "4.1.2",
+   "group": "mandatory",
+   "order": 2,
+   "name": {
+    "uz_latn": "Harakatlanish oʻngga",
+    "uz_cyrl": "Ҳаракатланиш ўнгга",
+    "ru": "Движение направо"
+   },
+   "sourceImage": "https://ptest.uz/images/road-signs/4.1.2.webp",
+   "image": "https://pub-d085e4f7392c4a4f81a94c22e67dd72f.r2.dev/images/1797614944178-2ct7s5qw.webp"
+  },
+  {
+   "code": "4.1.3",
+   "group": "mandatory",
+   "order": 3,
+   "name": {
+    "uz_latn": "Harakatlanish chapga",
+    "uz_cyrl": "Ҳаракатланиш чапга",
+    "ru": "Движение налево"
+   },
+   "sourceImage": "https://ptest.uz/images/road-signs/4.1.3.webp",
+   "image": "https://pub-d085e4f7392c4a4f81a94c22e67dd72f.r2.dev/images/1797614944669-ro72snjn.webp"
+  },
+  {
+   "code": "4.1.4",
+   "group": "mandatory",
+   "order": 4,
+   "name": {
+    "uz_latn": "Harakatlanish toʻgʻriga yoki oʻngga",
+    "uz_cyrl": "Ҳаракатланиш тўғрига ёки ўнгга",
+    "ru": "Движение прямо или направо"
+   },
+   "sourceImage": "https://ptest.uz/images/road-signs/4.1.4.webp",
+   "image": "https://pub-d085e4f7392c4a4f81a94c22e67dd72f.r2.dev/images/1797614948236-nmbnw9io.webp"
+  },
+  {
+   "code": "4.1.5",
+   "group": "mandatory",
+   "order": 5,
+   "name": {
+    "uz_latn": "Harakatlanish toʻgʻriga yoki chapga",
+    "uz_cyrl": "Ҳаракатланиш тўғрига ёки чапга",
+    "ru": "Движение прямо или налево"
+   },
+   "sourceImage": "https://ptest.uz/images/road-signs/4.1.5.webp",
+   "image": "https://pub-d085e4f7392c4a4f81a94c22e67dd72f.r2.dev/images/1797614948649-f0wkqlxw.webp"
+  },
+  {
+   "code": "4.1.6",
+   "group": "mandatory",
+   "order": 6,
+   "name": {
+    "uz_latn": "Harakatlanish oʻngga yoki chapga",
+    "uz_cyrl": "Ҳаракатланиш ўнгга ёки чапга",
+    "ru": "Движение направо или налево"
+   },
+   "sourceImage": "https://ptest.uz/images/road-signs/4.1.6.webp",
+   "image": "https://pub-d085e4f7392c4a4f81a94c22e67dd72f.r2.dev/images/1797614948140-niz1qh1q.webp"
+  },
+  {
+   "code": "4.2.1",
+   "group": "mandatory",
+   "order": 7,
+   "name": {
+    "uz_latn": "Toʻsiqni chapdan aylanib oʻtish",
+    "uz_cyrl": "Тўсиқни чапдан айланиб ўтиш",
+    "ru": "Объезд препятствия слева"
+   },
+   "sourceImage": "https://ptest.uz/images/road-signs/4.2.1.webp",
+   "image": "https://pub-d085e4f7392c4a4f81a94c22e67dd72f.r2.dev/images/1797614948758-apcmz9gq.webp"
+  },
+  {
+   "code": "4.2.2",
+   "group": "mandatory",
+   "order": 8,
+   "name": {
+    "uz_latn": "Toʻsiqni oʻngdan aylanib oʻtish",
+    "uz_cyrl": "Тўсиқни ўнгдан айланиб ўтиш",
+    "ru": "Объезд препятствия справа"
+   },
+   "sourceImage": "https://ptest.uz/images/road-signs/4.2.2.webp",
+   "image": "https://pub-d085e4f7392c4a4f81a94c22e67dd72f.r2.dev/images/1797614951965-htfc25bq.webp"
+  },
+  {
+   "code": "4.2.3",
+   "group": "mandatory",
+   "order": 9,
+   "name": {
+    "uz_latn": "Toʻsiqni oʻngdan yoki chapdan aylanib oʻtish",
+    "uz_cyrl": "Тўсиқни ўнгдан ёки чапдан айланиб ўтиш",
+    "ru": "Объезд препятствия справа или слева"
+   },
+   "sourceImage": "https://ptest.uz/images/road-signs/4.2.3.webp",
+   "image": "https://pub-d085e4f7392c4a4f81a94c22e67dd72f.r2.dev/images/1797614952499-d1brbb1m.webp"
+  },
+  {
+   "code": "4.3",
+   "group": "mandatory",
+   "order": 10,
+   "name": {
+    "uz_latn": "Aylanma harakatlanish",
+    "uz_cyrl": "Айланма ҳаракатланиш",
+    "ru": "Круговое движение"
+   },
+   "sourceImage": "https://ptest.uz/images/road-signs/4.3.webp",
+   "image": "https://pub-d085e4f7392c4a4f81a94c22e67dd72f.r2.dev/images/1797614952710-920000ex.webp"
+  },
+  {
+   "code": "4.4",
+   "group": "mandatory",
+   "order": 11,
+   "name": {
+    "uz_latn": "Yengil avtomobillar harakati",
+    "uz_cyrl": "Енгил автомобиллар ҳаракати",
+    "ru": "Движение легковых автомобилей"
+   },
+   "sourceImage": "https://ptest.uz/images/road-signs/4.4.webp",
+   "image": "https://pub-d085e4f7392c4a4f81a94c22e67dd72f.r2.dev/images/1797614953182-t85eblpb.webp"
+  },
+  {
+   "code": "4.5",
+   "group": "mandatory",
+   "order": 12,
+   "name": {
+    "uz_latn": "Velosiped yoʻlkasi",
+    "uz_cyrl": "Велосипед йўлкаси",
+    "ru": "Велосипедная дорожка"
+   },
+   "sourceImage": "https://ptest.uz/images/road-signs/4.5.webp",
+   "image": "https://pub-d085e4f7392c4a4f81a94c22e67dd72f.r2.dev/images/1797614956847-xe5wiinc.webp"
+  },
+  {
+   "code": "4.6",
+   "group": "mandatory",
+   "order": 13,
+   "name": {
+    "uz_latn": "Piyodalar yoʻlkasi",
+    "uz_cyrl": "Пиёдалар йўлкаси",
+    "ru": "Пешеходная дорожка"
+   },
+   "sourceImage": "https://ptest.uz/images/road-signs/4.6.webp",
+   "image": "https://pub-d085e4f7392c4a4f81a94c22e67dd72f.r2.dev/images/1797614957350-uskrpguo.webp"
+  },
+  {
+   "code": "4.6.1",
+   "group": "mandatory",
+   "order": 14,
+   "name": {
+    "uz_latn": "Piyodalar, velosipedchilar va individual harakatlanish vositalarining birgalikdagi harakati tashkil etilgan yoʻlak",
+    "uz_cyrl": "Пиёдалар, велосипедчилар ва индивидуал ҳаракатланиш воситаларининг биргаликдаги ҳаракати ташкил этилган йўлак",
+    "ru": "Дорожка для пешеходов, велосипедистов и средств индивидуальной мобильности с совмещенным движением"
+   },
+   "sourceImage": "https://ptest.uz/images/road-signs/4.6.1.webp",
+   "image": "https://pub-d085e4f7392c4a4f81a94c22e67dd72f.r2.dev/images/1797614957248-an4c3lqt.webp"
+  },
+  {
+   "code": "4.6.2",
+   "group": "mandatory",
+   "order": 15,
+   "name": {
+    "uz_latn": "Piyodalar, velosipedchilar va individual harakatlanish vositalarining birgalikdagi harakati tashkil etilgan yoʻlakning oxiri",
+    "uz_cyrl": "Пиёдалар, велосипедчилар ва индивидуал ҳаракатланиш воситаларининг биргаликдаги ҳаракати ташкил этилган йўлакнинг охири",
+    "ru": "Конец дорожки для пешеходов, велосипедистов и средств индивидуальной мобильности с совмещенным движением"
+   },
+   "sourceImage": "https://ptest.uz/images/road-signs/4.6.2.webp",
+   "image": "https://pub-d085e4f7392c4a4f81a94c22e67dd72f.r2.dev/images/1797614957260-sajf45mp.webp"
+  },
+  {
+   "code": "4.6.3",
+   "group": "mandatory",
+   "order": 16,
+   "name": {
+    "uz_latn": "Piyodalar, velosipedchilar va individual harakatlanish vositalarining harakati alohida tashkil etilgan yoʻlak",
+    "uz_cyrl": "Пиёдалар, велосипедчилар ва индивидуал ҳаракатланиш воситаларининг ҳаракати алоҳида ташкил этилган йўлак",
+    "ru": "Дорожка для пешеходов, велосипедистов и средств индивидуальной мобильности с разделением движения"
+   },
+   "sourceImage": "https://ptest.uz/images/road-signs/4.6.3.webp",
+   "image": "https://pub-d085e4f7392c4a4f81a94c22e67dd72f.r2.dev/images/1797614959945-z2380ju6.webp"
+  },
+  {
+   "code": "4.6.4",
+   "group": "mandatory",
+   "order": 17,
+   "name": {
+    "uz_latn": "Piyodalar, velosipedchilar va individual harakatlanish vositalarining harakati alohida tashkil etilgan yoʻlakning oxiri",
+    "uz_cyrl": "Пиёдалар, велосипедчилар ва индивидуал ҳаракатланиш воситаларининг ҳаракати алоҳида ташкил этилган йўлакнинг охири",
+    "ru": "Конец дорожки для пешеходов, велосипедистов и средств индивидуальной мобильности с разделением движения"
+   },
+   "sourceImage": "https://ptest.uz/images/road-signs/4.6.4.webp",
+   "image": "https://pub-d085e4f7392c4a4f81a94c22e67dd72f.r2.dev/images/1797614960465-9ct4m7ga.webp"
+  },
+  {
+   "code": "4.6.5",
+   "group": "mandatory",
+   "order": 18,
+   "name": {
+    "uz_latn": "Piyodalar, velosipedchilar va individual harakatlanish vositalarining harakati alohida tashkil etilgan yoʻlak",
+    "uz_cyrl": "Пиёдалар, велосипедчилар ва индивидуал ҳаракатланиш воситаларининг ҳаракати алоҳида ташкил этилган йўлак",
+    "ru": "Дорожка для пешеходов, велосипедистов и средств индивидуальной мобильности с разделением движения"
+   },
+   "sourceImage": "https://ptest.uz/images/road-signs/4.6.5.webp",
+   "image": "https://pub-d085e4f7392c4a4f81a94c22e67dd72f.r2.dev/images/1797614960419-sqj7e75n.webp"
+  },
+  {
+   "code": "4.6.6",
+   "group": "mandatory",
+   "order": 19,
+   "name": {
+    "uz_latn": "Piyodalar, velosipedchilar va individual harakatlanish vositalarining harakati alohida tashkil etilgan yoʻlakning oxiri",
+    "uz_cyrl": "Пиёдалар, велосипедчилар ва индивидуал ҳаракатланиш воситаларининг ҳаракати алоҳида ташкил этилган йўлакнинг охири",
+    "ru": "Конец дорожки для пешеходов, велосипедистов и средств индивидуальной мобильности с разделением движения"
+   },
+   "sourceImage": "https://ptest.uz/images/road-signs/4.6.6.webp",
+   "image": "https://pub-d085e4f7392c4a4f81a94c22e67dd72f.r2.dev/images/1797614960973-baveplac.webp"
+  },
+  {
+   "code": "4.7",
+   "group": "mandatory",
+   "order": 20,
+   "name": {
+    "uz_latn": "Eng kam tezlik",
+    "uz_cyrl": "Энг кам тезлик",
+    "ru": "Ограничение минимальной скорости"
+   },
+   "sourceImage": "https://ptest.uz/images/road-signs/4.7.webp",
+   "image": "https://pub-d085e4f7392c4a4f81a94c22e67dd72f.r2.dev/images/1797614963858-tirk9taa.webp"
+  },
+  {
+   "code": "4.8",
+   "group": "mandatory",
+   "order": 21,
+   "name": {
+    "uz_latn": "Eng kam tezlik belgilangan yoʻlning oxiri",
+    "uz_cyrl": "Энг кам тезлик белгиланган йўлнинг охири",
+    "ru": "Конец зоны ограничения минимальной скорости"
+   },
+   "sourceImage": "https://ptest.uz/images/road-signs/4.8.webp",
+   "image": "https://pub-d085e4f7392c4a4f81a94c22e67dd72f.r2.dev/images/1797614964368-e1qymniw.webp"
+  },
+  {
+   "code": "4.9.1",
+   "group": "mandatory",
+   "order": 22,
+   "name": {
+    "uz_latn": "Xavfli yuk tashiyotgan transport vositalarining harakat yoʻnalishi",
+    "uz_cyrl": "Хавфли юк ташиётган транспорт воситаларининг ҳаракат йўналиши",
+    "ru": "Направление движения транспортных средств с опасными грузами"
+   },
+   "sourceImage": "https://ptest.uz/images/road-signs/4.9.1.webp",
+   "image": "https://pub-d085e4f7392c4a4f81a94c22e67dd72f.r2.dev/images/1797614964387-qjz4dz8w.webp"
+  },
+  {
+   "code": "4.9.2",
+   "group": "mandatory",
+   "order": 23,
+   "name": {
+    "uz_latn": "Xavfli yuk tashiyotgan transport vositalarining harakat yoʻnalishi",
+    "uz_cyrl": "Хавфли юк ташиётган транспорт воситаларининг ҳаракат йўналиши",
+    "ru": "Направление движения транспортных средств с опасными грузами"
+   },
+   "sourceImage": "https://ptest.uz/images/road-signs/4.9.2.webp",
+   "image": "https://pub-d085e4f7392c4a4f81a94c22e67dd72f.r2.dev/images/1797614963838-hkozwvqq.webp"
+  },
+  {
+   "code": "4.9.3",
+   "group": "mandatory",
+   "order": 24,
+   "name": {
+    "uz_latn": "Xavfli yuk tashiyotgan transport vositalarining harakat yoʻnalishi",
+    "uz_cyrl": "Хавфли юк ташиётган транспорт воситаларининг ҳаракат йўналиши",
+    "ru": "Направление движения транспортных средств с опасными грузами"
+   },
+   "sourceImage": "https://ptest.uz/images/road-signs/4.9.3.webp",
+   "image": "https://pub-d085e4f7392c4a4f81a94c22e67dd72f.r2.dev/images/1797614966718-b856ntys.webp"
+  },
+  {
+   "code": "5.1",
+   "group": "information",
+   "order": 1,
+   "name": {
+    "uz_latn": "Avtomagistral",
+    "uz_cyrl": "Автомагистраль",
+    "ru": "Автомагистраль"
+   },
+   "sourceImage": "https://ptest.uz/images/road-signs/5.1.webp",
+   "image": "https://pub-d085e4f7392c4a4f81a94c22e67dd72f.r2.dev/images/1797614967130-15a5xtzu.webp"
+  },
+  {
+   "code": "5.2",
+   "group": "information",
+   "order": 2,
+   "name": {
+    "uz_latn": "Avtomagistralning oxiri",
+    "uz_cyrl": "Автомагистралнинг охири",
+    "ru": "Конец автомагистрали"
+   },
+   "sourceImage": "https://ptest.uz/images/road-signs/5.2.webp",
+   "image": "https://pub-d085e4f7392c4a4f81a94c22e67dd72f.r2.dev/images/1797614967357-jbj4u81j.webp"
+  },
+  {
+   "code": "5.3",
+   "group": "information",
+   "order": 3,
+   "name": {
+    "uz_latn": "Avtomobillar uchun moʻljallangan yoʻl",
+    "uz_cyrl": "Автомобиллар учун мўлжалланган йўл",
+    "ru": "Дорога для автомобилей"
+   },
+   "sourceImage": "https://ptest.uz/images/road-signs/5.3.webp",
+   "image": "https://pub-d085e4f7392c4a4f81a94c22e67dd72f.r2.dev/images/1797614967828-h7hkbhpy.webp"
+  },
+  {
+   "code": "5.4",
+   "group": "information",
+   "order": 4,
+   "name": {
+    "uz_latn": "Avtomobillar uchun moʻljallangan yoʻlning oxiri",
+    "uz_cyrl": "Автомобиллар учун мўлжалланган йўлнинг охири",
+    "ru": "Конец дороги для автомобилей"
+   },
+   "sourceImage": "https://ptest.uz/images/road-signs/5.4.webp",
+   "image": "https://pub-d085e4f7392c4a4f81a94c22e67dd72f.r2.dev/images/1797614970897-iao9agod.webp"
+  },
+  {
+   "code": "5.5",
+   "group": "information",
+   "order": 5,
+   "name": {
+    "uz_latn": "Bir tomonlama harakatli yoʻl",
+    "uz_cyrl": "Бир томонлама ҳаракатли йўл",
+    "ru": "Дорога с односторонним движением"
+   },
+   "sourceImage": "https://ptest.uz/images/road-signs/5.5.webp",
+   "image": "https://pub-d085e4f7392c4a4f81a94c22e67dd72f.r2.dev/images/1797614971308-ptx3d5sm.webp"
+  },
+  {
+   "code": "5.6",
+   "group": "information",
+   "order": 6,
+   "name": {
+    "uz_latn": "Bir tomonlama harakatli yoʻlning oxiri",
+    "uz_cyrl": "Бир томонлама ҳаракатли йўлнинг охири",
+    "ru": "Конец дороги с односторонним движением"
+   },
+   "sourceImage": "https://ptest.uz/images/road-signs/5.6.webp",
+   "image": "https://pub-d085e4f7392c4a4f81a94c22e67dd72f.r2.dev/images/1797614971305-eew2jk24.webp"
+  },
+  {
+   "code": "5.7.1",
+   "group": "information",
+   "order": 7,
+   "name": {
+    "uz_latn": "Bir tomonlama harakatli yoʻlga chiqish",
+    "uz_cyrl": "Бир томонлама ҳаракатли йўлга чиқиш",
+    "ru": "Выезд на дорогу с односторонним движением"
+   },
+   "sourceImage": "https://ptest.uz/images/road-signs/5.7.1.webp",
+   "image": "https://pub-d085e4f7392c4a4f81a94c22e67dd72f.r2.dev/images/1797614971279-osg5rvch.webp"
+  },
+  {
+   "code": "5.7.2",
+   "group": "information",
+   "order": 8,
+   "name": {
+    "uz_latn": "Bir tomonlama harakatli yoʻlga chiqish",
+    "uz_cyrl": "Бир томонлама ҳаракатли йўлга чиқиш",
+    "ru": "Выезд на дорогу с односторонним движением"
+   },
+   "sourceImage": "https://ptest.uz/images/road-signs/5.7.2.webp",
+   "image": "https://pub-d085e4f7392c4a4f81a94c22e67dd72f.r2.dev/images/1797614974052-qmh94d2n.webp"
+  },
+  {
+   "code": "5.8.1",
+   "group": "information",
+   "order": 9,
+   "name": {
+    "uz_latn": "Tasmalar boʻyicha harakat yoʻnalishi",
+    "uz_cyrl": "Тасмалар бўйича ҳаракат йўналиши",
+    "ru": "Направления движения по полосам"
+   },
+   "sourceImage": "https://ptest.uz/images/road-signs/5.8.1.webp",
+   "image": "https://pub-d085e4f7392c4a4f81a94c22e67dd72f.r2.dev/images/1797614974226-1p9cy8ep.webp"
+  },
+  {
+   "code": "5.8.2",
+   "group": "information",
+   "order": 10,
+   "name": {
+    "uz_latn": "Tasma boʻyicha harakatlanish yoʻnalishi",
+    "uz_cyrl": "Тасма бўйича ҳаракатланиш йўналиши",
+    "ru": "Направления движения по полосе"
+   },
+   "sourceImage": "https://ptest.uz/images/road-signs/5.8.2.webp",
+   "image": "https://pub-d085e4f7392c4a4f81a94c22e67dd72f.r2.dev/images/1797614974507-kvv28yfq.webp"
+  },
+  {
+   "code": "5.8.3",
+   "group": "information",
+   "order": 11,
+   "name": {
+    "uz_latn": "Tasmaning boshlanishi",
+    "uz_cyrl": "Тасманинг бошланиши",
+    "ru": "Начало полосы"
+   },
+   "sourceImage": "https://ptest.uz/images/road-signs/5.8.3.webp",
+   "image": "https://pub-d085e4f7392c4a4f81a94c22e67dd72f.r2.dev/images/1797614975329-i8od3p64.webp"
+  },
+  {
+   "code": "5.8.4",
+   "group": "information",
+   "order": 12,
+   "name": {
+    "uz_latn": "Tasmaning boshlanishi",
+    "uz_cyrl": "Тасманинг бошланиши",
+    "ru": "Начало полосы"
+   },
+   "sourceImage": "https://ptest.uz/images/road-signs/5.8.4.webp",
+   "image": "https://pub-d085e4f7392c4a4f81a94c22e67dd72f.r2.dev/images/1797614978404-chsj1yhs.webp"
+  },
+  {
+   "code": "5.8.5",
+   "group": "information",
+   "order": 13,
+   "name": {
+    "uz_latn": "Tasma oxiri",
+    "uz_cyrl": "Тасма охири",
+    "ru": "Конец полосы"
+   },
+   "sourceImage": "https://ptest.uz/images/road-signs/5.8.5.webp",
+   "image": "https://pub-d085e4f7392c4a4f81a94c22e67dd72f.r2.dev/images/1797614978391-8w222i1a.webp"
+  },
+  {
+   "code": "5.8.6",
+   "group": "information",
+   "order": 14,
+   "name": {
+    "uz_latn": "Tasma oxiri",
+    "uz_cyrl": "Тасма охири",
+    "ru": "Конец полосы"
+   },
+   "sourceImage": "https://ptest.uz/images/road-signs/5.8.6.webp",
+   "image": "https://pub-d085e4f7392c4a4f81a94c22e67dd72f.r2.dev/images/1797614978950-p959vhw6.webp"
+  },
+  {
+   "code": "5.8.7",
+   "group": "information",
+   "order": 15,
+   "name": {
+    "uz_latn": "Tasmalar boʻyicha harakatlanish yoʻnalishi",
+    "uz_cyrl": "Тасмалар бўйича ҳаракатланиш йўналиши",
+    "ru": "Направление движения по полосам"
+   },
+   "sourceImage": "https://ptest.uz/images/road-signs/5.8.7.webp",
+   "image": "https://pub-d085e4f7392c4a4f81a94c22e67dd72f.r2.dev/images/1797614978856-bx2omp0i.webp"
+  },
+  {
+   "code": "5.8.8",
+   "group": "information",
+   "order": 16,
+   "name": {
+    "uz_latn": "Tasmalar boʻyicha harakatlanish yoʻnalishi",
+    "uz_cyrl": "Тасмалар бўйича ҳаракатланиш йўналиши",
+    "ru": "Направление движения по полосам"
+   },
+   "sourceImage": "https://ptest.uz/images/road-signs/5.8.8.webp",
+   "image": "https://pub-d085e4f7392c4a4f81a94c22e67dd72f.r2.dev/images/1797614981577-5u7ru8uw.webp"
+  },
+  {
+   "code": "5.9",
+   "group": "information",
+   "order": 17,
+   "name": {
+    "uz_latn": "Yoʻnalishli transport vositalari uchun moʻljallangan tasma",
+    "uz_cyrl": "Йўналишли транспорт воситалари учун мўлжалланган тасма",
+    "ru": "Полоса для маршрутных транспортных средств"
+   },
+   "sourceImage": "https://ptest.uz/images/road-signs/5.9.webp",
+   "image": "https://pub-d085e4f7392c4a4f81a94c22e67dd72f.r2.dev/images/1797614981803-gb1agwr2.webp"
+  },
+  {
+   "code": "5.10.1",
+   "group": "information",
+   "order": 18,
+   "name": {
+    "uz_latn": "Yoʻnalishli transport vositalari uchun alohida ajratilgan tasmasi bor yoʻl",
+    "uz_cyrl": "Йўналишли транспорт воситалари учун алоҳида ажратилган тасмаси бор йўл",
+    "ru": "Дорога с полосой для маршрутных транспортных средств"
+   },
+   "sourceImage": "https://ptest.uz/images/road-signs/5.10.1.webp",
+   "image": "https://pub-d085e4f7392c4a4f81a94c22e67dd72f.r2.dev/images/1797614981882-nzl7x65p.webp"
+  },
+  {
+   "code": "5.10.2",
+   "group": "information",
+   "order": 19,
+   "name": {
+    "uz_latn": "Yoʻnalishli transport vositalari uchun alohida ajratilgan tasmasi bor yoʻlga chiqish",
+    "uz_cyrl": "Йўналишли транспорт воситалари учун алоҳида ажратилган тасмаси бор йўлга чиқиш",
+    "ru": "Выезд на дорогу с полосой для маршрутных транспортных средств"
+   },
+   "sourceImage": "https://ptest.uz/images/road-signs/5.10.2.webp",
+   "image": "https://pub-d085e4f7392c4a4f81a94c22e67dd72f.r2.dev/images/1797614982005-ozn5ikio.webp"
+  },
+  {
+   "code": "5.10.3",
+   "group": "information",
+   "order": 20,
+   "name": {
+    "uz_latn": "Yoʻnalishli transport vositalari uchun alohida ajratilgan tasmasi bor yoʻlga chiqish",
+    "uz_cyrl": "Йўналишли транспорт воситалари учун алоҳида ажратилган тасмаси бор йўлга чиқиш",
+    "ru": "Выезд на дорогу с полосой для маршрутных транспортных средств"
+   },
+   "sourceImage": "https://ptest.uz/images/road-signs/5.10.3.webp",
+   "image": "https://pub-d085e4f7392c4a4f81a94c22e67dd72f.r2.dev/images/1797614985333-s5lzanfb.webp"
+  },
+  {
+   "code": "5.10.4",
+   "group": "information",
+   "order": 21,
+   "name": {
+    "uz_latn": "Yoʻnalishli transport vositalari uchun alohida ajratilgan tasmasi bor yoʻlning oxiri",
+    "uz_cyrl": "Йўналишли транспорт воситалари учун алоҳида ажратилган тасмаси бор йўлнинг охири",
+    "ru": "Конец дороги с полосой для маршрутных транспортных средств"
+   },
+   "sourceImage": "https://ptest.uz/images/road-signs/5.10.4.webp",
+   "image": "https://pub-d085e4f7392c4a4f81a94c22e67dd72f.r2.dev/images/1797614985764-iesro4vc.webp"
+  },
+  {
+   "code": "5.11.1",
+   "group": "information",
+   "order": 22,
+   "name": {
+    "uz_latn": "Qayrilib olish joyi",
+    "uz_cyrl": "Қайрилиб олиш жойи",
+    "ru": "Место для разворота"
+   },
+   "sourceImage": "https://ptest.uz/images/road-signs/5.11.1.webp",
+   "image": "https://pub-d085e4f7392c4a4f81a94c22e67dd72f.r2.dev/images/1797614985335-h68a0dbo.webp"
+  },
+  {
+   "code": "5.11.2",
+   "group": "information",
+   "order": 23,
+   "name": {
+    "uz_latn": "Qayrilib olish oraligʻi",
+    "uz_cyrl": "Қайрилиб олиш оралиғи",
+    "ru": "Зона для разворота"
+   },
+   "sourceImage": "https://ptest.uz/images/road-signs/5.11.2.webp",
+   "image": "https://pub-d085e4f7392c4a4f81a94c22e67dd72f.r2.dev/images/1797614985791-dke80q34.webp"
+  },
+  {
+   "code": "5.12",
+   "group": "information",
+   "order": 24,
+   "name": {
+    "uz_latn": "Avtobus va (yoki) trolleybus toʻxtash joyi",
+    "uz_cyrl": "Автобус ва (ёки) троллейбус тўхташ жойи",
+    "ru": "Место остановки автобуса и (или) троллейбуса"
+   },
+   "sourceImage": "https://ptest.uz/images/road-signs/5.12.webp",
+   "image": "https://pub-d085e4f7392c4a4f81a94c22e67dd72f.r2.dev/images/1797614988272-498t76u1.webp"
+  },
+  {
+   "code": "5.13",
+   "group": "information",
+   "order": 25,
+   "name": {
+    "uz_latn": "Tramvay toʻxtash joyi",
+    "uz_cyrl": "Трамвай тўхташ жойи",
+    "ru": "Место остановки трамвая"
+   },
+   "sourceImage": "https://ptest.uz/images/road-signs/5.13.webp",
+   "image": "https://pub-d085e4f7392c4a4f81a94c22e67dd72f.r2.dev/images/1797614988496-bs1uomg0.webp"
+  },
+  {
+   "code": "5.14",
+   "group": "information",
+   "order": 26,
+   "name": {
+    "uz_latn": "Yoʻnalishsiz taksilar toʻxtab turish joyi",
+    "uz_cyrl": "Йўналишсиз таксилар тўхтаб туриш жойи",
+    "ru": "Место стоянки линейных такси"
+   },
+   "sourceImage": "https://ptest.uz/images/road-signs/5.14.webp",
+   "image": "https://pub-d085e4f7392c4a4f81a94c22e67dd72f.r2.dev/images/1797614988661-8xyowupv.webp"
+  },
+  {
+   "code": "5.15",
+   "group": "information",
+   "order": 27,
+   "name": {
+    "uz_latn": "Toʻxtab turish joyi",
+    "uz_cyrl": "Тўхтаб туриш жойи",
+    "ru": "Место стоянки"
+   },
+   "sourceImage": "https://ptest.uz/images/road-signs/5.15.webp",
+   "image": "https://pub-d085e4f7392c4a4f81a94c22e67dd72f.r2.dev/images/1797614988964-vl7qeqhq.webp"
+  },
+  {
+   "code": "5.15.1",
+   "group": "information",
+   "order": 28,
+   "name": {
+    "uz_latn": "Pullik toʻxtab turish joyi",
+    "uz_cyrl": "Пуллик тўхтаб туриш жойи",
+    "ru": "Платная стоянка"
+   },
+   "sourceImage": "https://ptest.uz/images/road-signs/5.15.1.webp",
+   "image": "https://pub-d085e4f7392c4a4f81a94c22e67dd72f.r2.dev/images/1797614992371-x46swawc.webp"
+  },
+  {
+   "code": "5.15.2",
+   "group": "information",
+   "order": 29,
+   "name": {
+    "uz_latn": "Yer usti avtomobil qoʻyish joyi",
+    "uz_cyrl": "Ер усти автомобиль қўйиш жойи",
+    "ru": "Надземная автомобильная стоянка"
+   },
+   "sourceImage": "https://ptest.uz/images/road-signs/5.15.2.webp",
+   "image": "https://pub-d085e4f7392c4a4f81a94c22e67dd72f.r2.dev/images/1797614992694-vfjl6c7a.webp"
+  },
+  {
+   "code": "5.15.3",
+   "group": "information",
+   "order": 30,
+   "name": {
+    "uz_latn": "Yer osti avtomobil qoʻyish joyi",
+    "uz_cyrl": "Ер ости автомобиль қўйиш жойи",
+    "ru": "Подземная автомобильная стоянка"
+   },
+   "sourceImage": "https://ptest.uz/images/road-signs/5.15.3.webp",
+   "image": "https://pub-d085e4f7392c4a4f81a94c22e67dd72f.r2.dev/images/1797614992855-z33y8jr6.webp"
+  },
+  {
+   "code": "5.15.4",
+   "group": "information",
+   "order": 31,
+   "name": {
+    "uz_latn": "Elektr quvvatlashli avtomobil qoʻyish joyi",
+    "uz_cyrl": "Электр қувватлашли автомобиль қўйиш жойи",
+    "ru": "Автомобильная стоянка с электрической зарядкой"
+   },
+   "sourceImage": "https://ptest.uz/images/road-signs/5.15.4.webp",
+   "image": "https://pub-d085e4f7392c4a4f81a94c22e67dd72f.r2.dev/images/1797614992841-pbe7pndk.webp"
+  },
+  {
+   "code": "5.16.1",
+   "group": "information",
+   "order": 32,
+   "name": {
+    "uz_latn": "Piyodalar oʻtish joyi",
+    "uz_cyrl": "Пиёдалар ўтиш жойи",
+    "ru": "Пешеходный переход"
+   },
+   "sourceImage": "https://ptest.uz/images/road-signs/5.16.1.webp",
+   "image": "https://pub-d085e4f7392c4a4f81a94c22e67dd72f.r2.dev/images/1797614995452-ojxiuety.webp"
+  },
+  {
+   "code": "5.16.2",
+   "group": "information",
+   "order": 33,
+   "name": {
+    "uz_latn": "Piyodalar oʻtish joyi",
+    "uz_cyrl": "Пиёдалар ўтиш жойи",
+    "ru": "Пешеходный переход"
+   },
+   "sourceImage": "https://ptest.uz/images/road-signs/5.16.2.webp",
+   "image": "https://pub-d085e4f7392c4a4f81a94c22e67dd72f.r2.dev/images/1797614995809-dzbm5txs.webp"
+  },
+  {
+   "code": "5.17.1",
+   "group": "information",
+   "order": 34,
+   "name": {
+    "uz_latn": "Piyodalarning yer ostidan oʻtish joyi",
+    "uz_cyrl": "Пиёдаларнинг ер остидан ўтиш жойи",
+    "ru": "Подземный пешеходный переход"
+   },
+   "sourceImage": "https://ptest.uz/images/road-signs/5.17.1.webp",
+   "image": "https://pub-d085e4f7392c4a4f81a94c22e67dd72f.r2.dev/images/1797614996247-52c43xk0.webp"
+  },
+  {
+   "code": "5.17.2",
+   "group": "information",
+   "order": 35,
+   "name": {
+    "uz_latn": "Piyodalarning yer ostidan oʻtish joyi",
+    "uz_cyrl": "Пиёдаларнинг ер остидан ўтиш жойи",
+    "ru": "Подземный пешеходный переход"
+   },
+   "sourceImage": "https://ptest.uz/images/road-signs/5.17.2.webp",
+   "image": "https://pub-d085e4f7392c4a4f81a94c22e67dd72f.r2.dev/images/1797614996657-uks1d2pq.webp"
+  },
+  {
+   "code": "5.17.3",
+   "group": "information",
+   "order": 36,
+   "name": {
+    "uz_latn": "Piyodalarning yer ustidan oʻtish joyi",
+    "uz_cyrl": "Пиёдаларнинг ер устидан ўтиш жойи",
+    "ru": "Наземный пешеходный переход"
+   },
+   "sourceImage": "https://ptest.uz/images/road-signs/5.17.3.webp",
+   "image": "https://pub-d085e4f7392c4a4f81a94c22e67dd72f.r2.dev/images/1797615000014-ddof0cf3.webp"
+  },
+  {
+   "code": "5.17.4",
+   "group": "information",
+   "order": 37,
+   "name": {
+    "uz_latn": "Piyodalarning yer ustidan oʻtish joyi",
+    "uz_cyrl": "Пиёдаларнинг ер устидан ўтиш жойи",
+    "ru": "Наземный пешеходный переход"
+   },
+   "sourceImage": "https://ptest.uz/images/road-signs/5.17.4.webp",
+   "image": "https://pub-d085e4f7392c4a4f81a94c22e67dd72f.r2.dev/images/1797615000436-cpf1kltu.webp"
+  },
+  {
+   "code": "5.18",
+   "group": "information",
+   "order": 38,
+   "name": {
+    "uz_latn": "Tavsiya etilgan tezlik",
+    "uz_cyrl": "Тавсия этилган тезлик",
+    "ru": "Рекомендуемая скорость"
+   },
+   "sourceImage": "https://ptest.uz/images/road-signs/5.18.webp",
+   "image": "https://pub-d085e4f7392c4a4f81a94c22e67dd72f.r2.dev/images/1797615000408-s13kvolr.webp"
+  },
+  {
+   "code": "5.19.1",
+   "group": "information",
+   "order": 39,
+   "name": {
+    "uz_latn": "Oxiri berk yoʻl",
+    "uz_cyrl": "Охири берк йўл",
+    "ru": "Тупик"
+   },
+   "sourceImage": "https://ptest.uz/images/road-signs/5.19.1.webp",
+   "image": "https://pub-d085e4f7392c4a4f81a94c22e67dd72f.r2.dev/images/1797615000473-zq6tqjfx.webp"
+  },
+  {
+   "code": "5.19.2",
+   "group": "information",
+   "order": 40,
+   "name": {
+    "uz_latn": "Oxiri berk yoʻl",
+    "uz_cyrl": "Охири берк йўл",
+    "ru": "Тупик"
+   },
+   "sourceImage": "https://ptest.uz/images/road-signs/5.19.2.webp",
+   "image": "https://pub-d085e4f7392c4a4f81a94c22e67dd72f.r2.dev/images/1797615003066-w9jz4mq6.webp"
+  },
+  {
+   "code": "5.19.3",
+   "group": "information",
+   "order": 41,
+   "name": {
+    "uz_latn": "Oxiri berk yoʻl",
+    "uz_cyrl": "Охири берк йўл",
+    "ru": "Тупик"
+   },
+   "sourceImage": "https://ptest.uz/images/road-signs/5.19.3.webp",
+   "image": "https://pub-d085e4f7392c4a4f81a94c22e67dd72f.r2.dev/images/1797615003353-qa9r481c.webp"
+  },
+  {
+   "code": "5.19.4",
+   "group": "information",
+   "order": 42,
+   "name": {
+    "uz_latn": "Oxiri berk yoʻl",
+    "uz_cyrl": "Охири берк йўл",
+    "ru": "Тупик"
+   },
+   "sourceImage": "https://ptest.uz/images/road-signs/5.19.4.webp",
+   "image": "https://pub-d085e4f7392c4a4f81a94c22e67dd72f.r2.dev/images/1797615003523-bgt50y19.webp"
+  },
+  {
+   "code": "5.20.1",
+   "group": "information",
+   "order": 43,
+   "name": {
+    "uz_latn": "Yoʻnalishlarning dastlabki koʻrsatkichi",
+    "uz_cyrl": "Йўналишларнинг дастлабки кўрсаткичи",
+    "ru": "Предварительный указатель направлений"
+   },
+   "sourceImage": "https://ptest.uz/images/road-signs/5.20.1.webp",
+   "image": "https://pub-d085e4f7392c4a4f81a94c22e67dd72f.r2.dev/images/1797615003704-4uzijgjk.webp"
+  },
+  {
+   "code": "5.20.2",
+   "group": "information",
+   "order": 44,
+   "name": {
+    "uz_latn": "Yoʻnalishlarning dastlabki koʻrsatkichi",
+    "uz_cyrl": "Йўналишларнинг дастлабки кўрсаткичи",
+    "ru": "Предварительный указатель направлений"
+   },
+   "sourceImage": "https://ptest.uz/images/road-signs/5.20.2.webp",
+   "image": "https://pub-d085e4f7392c4a4f81a94c22e67dd72f.r2.dev/images/1797615007614-hixbfgyc.webp"
+  },
+  {
+   "code": "5.20.3",
+   "group": "information",
+   "order": 45,
+   "name": {
+    "uz_latn": "Harakatlanish chizmasi",
+    "uz_cyrl": "Ҳаракатланиш чизмаси",
+    "ru": "Схема движения"
+   },
+   "sourceImage": "https://ptest.uz/images/road-signs/5.20.3.webp",
+   "image": "https://pub-d085e4f7392c4a4f81a94c22e67dd72f.r2.dev/images/1797615007563-ojhmzu6g.webp"
+  },
+  {
+   "code": "5.20.4",
+   "group": "information",
+   "order": 46,
+   "name": {
+    "uz_latn": "Yoʻllarining bir sathda kesishmaydigan qismlarida burilish yoki qayrilib olish yoʻnalish koʻrsatkichi",
+    "uz_cyrl": "Йўлларининг бир сатҳда кесишмайдиган қисмларида бурилиш ёки қайрилиб олиш йўналиш кўрсаткичи",
+    "ru": "Указатель направления поворота или разворота на участках дорог, которые не пересекаются на одном уровне"
+   },
+   "sourceImage": "https://ptest.uz/images/road-signs/5.20.4.webp",
+   "image": "https://pub-d085e4f7392c4a4f81a94c22e67dd72f.r2.dev/images/1797615008141-mwv9sv8k.webp"
+  },
+  {
+   "code": "5.20.5",
+   "group": "information",
+   "order": 47,
+   "name": {
+    "uz_latn": "Xizmat koʻrsatish maydoni",
+    "uz_cyrl": "Хизмат кўрсатиш майдони",
+    "ru": "Площадка обслуживания"
+   },
+   "sourceImage": "https://ptest.uz/images/road-signs/5.20.5.webp",
+   "image": "https://pub-d085e4f7392c4a4f81a94c22e67dd72f.r2.dev/images/1797615008115-j7o3ax0e.webp"
+  },
+  {
+   "code": "5.21.1",
+   "group": "information",
+   "order": 48,
+   "name": {
+    "uz_latn": "Yoʻnalish koʻrsatkichi",
+    "uz_cyrl": "Йўналиш кўрсаткичи",
+    "ru": "Указатель направления"
+   },
+   "sourceImage": "https://ptest.uz/images/road-signs/5.21.1.webp",
+   "image": "https://pub-d085e4f7392c4a4f81a94c22e67dd72f.r2.dev/images/1797615010702-96xd7ind.webp"
+  },
+  {
+   "code": "5.21.2",
+   "group": "information",
+   "order": 49,
+   "name": {
+    "uz_latn": "Yoʻnalishlar koʻrsatkichi",
+    "uz_cyrl": "Йўналишлар кўрсаткичи",
+    "ru": "Указатель направлений"
+   },
+   "sourceImage": "https://ptest.uz/images/road-signs/5.21.2.webp",
+   "image": "https://pub-d085e4f7392c4a4f81a94c22e67dd72f.r2.dev/images/1797615011287-73nanf3v.webp"
+  },
+  {
+   "code": "5.22",
+   "group": "information",
+   "order": 50,
+   "name": {
+    "uz_latn": "Aholi punktining boshlanishi",
+    "uz_cyrl": "Аҳоли пунктининг бошланиши",
+    "ru": "Начало населенного пункта"
+   },
+   "sourceImage": "https://ptest.uz/images/road-signs/5.22.webp",
+   "image": "https://pub-d085e4f7392c4a4f81a94c22e67dd72f.r2.dev/images/1797615011519-azo107sz.webp"
+  },
+  {
+   "code": "5.23",
+   "group": "information",
+   "order": 51,
+   "name": {
+    "uz_latn": "Aholi punktining oxiri",
+    "uz_cyrl": "Аҳоли пунктининг охири",
+    "ru": "Конец населенного пункта"
+   },
+   "sourceImage": "https://ptest.uz/images/road-signs/5.23.webp",
+   "image": "https://pub-d085e4f7392c4a4f81a94c22e67dd72f.r2.dev/images/1797615011842-tb1sbwdg.webp"
+  },
+  {
+   "code": "5.24",
+   "group": "information",
+   "order": 52,
+   "name": {
+    "uz_latn": "Aholi punktining boshlanishi",
+    "uz_cyrl": "Аҳоли пунктининг бошланиши",
+    "ru": "Начало населенного пункта"
+   },
+   "sourceImage": "https://ptest.uz/images/road-signs/5.24.webp",
+   "image": "https://pub-d085e4f7392c4a4f81a94c22e67dd72f.r2.dev/images/1797615015374-sk89tph3.webp"
+  },
+  {
+   "code": "5.25",
+   "group": "information",
+   "order": 53,
+   "name": {
+    "uz_latn": "Aholi punktining oxiri",
+    "uz_cyrl": "Аҳоли пунктининг охири",
+    "ru": "Конец населенного пункта"
+   },
+   "sourceImage": "https://ptest.uz/images/road-signs/5.25.webp",
+   "image": "https://pub-d085e4f7392c4a4f81a94c22e67dd72f.r2.dev/images/1797615014876-ek5s8dwa.webp"
+  },
+  {
+   "code": "5.26",
+   "group": "information",
+   "order": 54,
+   "name": {
+    "uz_latn": "Manzil nomi",
+    "uz_cyrl": "Манзил номи",
+    "ru": "Наименование объекта"
+   },
+   "sourceImage": "https://ptest.uz/images/road-signs/5.26.webp",
+   "image": "https://pub-d085e4f7392c4a4f81a94c22e67dd72f.r2.dev/images/1797615015355-ipm1gel3.webp"
+  },
+  {
+   "code": "5.27",
+   "group": "information",
+   "order": 55,
+   "name": {
+    "uz_latn": "Masofalar koʻrsatkichi",
+    "uz_cyrl": "Масофалар кўрсаткичи",
+    "ru": "Указатель расстояний"
+   },
+   "sourceImage": "https://ptest.uz/images/road-signs/5.27.webp",
+   "image": "https://pub-d085e4f7392c4a4f81a94c22e67dd72f.r2.dev/images/1797615014866-yg72wwnq.webp"
+  },
+  {
+   "code": "5.28",
+   "group": "information",
+   "order": 56,
+   "name": {
+    "uz_latn": "Kilometr belgisi",
+    "uz_cyrl": "Километр белгиси",
+    "ru": "Километровый знак"
+   },
+   "sourceImage": "https://ptest.uz/images/road-signs/5.28.webp",
+   "image": "https://pub-d085e4f7392c4a4f81a94c22e67dd72f.r2.dev/images/1797615018508-x7xhngy6.webp"
+  },
+  {
+   "code": "5.29.1",
+   "group": "information",
+   "order": 57,
+   "name": {
+    "uz_latn": "Yoʻl raqami",
+    "uz_cyrl": "Йўл рақами",
+    "ru": "Номер дороги"
+   },
+   "sourceImage": "https://ptest.uz/images/road-signs/5.29.1.webp",
+   "image": "https://pub-d085e4f7392c4a4f81a94c22e67dd72f.r2.dev/images/1797615018878-r7hu4wo0.webp"
+  },
+  {
+   "code": "5.29.2",
+   "group": "information",
+   "order": 58,
+   "name": {
+    "uz_latn": "Yoʻl raqami",
+    "uz_cyrl": "Йўл рақами",
+    "ru": "Номер дороги"
+   },
+   "sourceImage": "https://ptest.uz/images/road-signs/5.29.2.webp",
+   "image": "https://pub-d085e4f7392c4a4f81a94c22e67dd72f.r2.dev/images/1797615019056-z1i2qmal.webp"
+  },
+  {
+   "code": "5.30.1",
+   "group": "information",
+   "order": 59,
+   "name": {
+    "uz_latn": "Yuk avtomobillari uchun harakatlanish yoʻnalishi",
+    "uz_cyrl": "Юк автомобиллари учун ҳаракатланиш йўналиши",
+    "ru": "Направление движения для грузовых автомобилей"
+   },
+   "sourceImage": "https://ptest.uz/images/road-signs/5.30.1.webp",
+   "image": "https://pub-d085e4f7392c4a4f81a94c22e67dd72f.r2.dev/images/1797615019509-camohpb2.webp"
+  },
+  {
+   "code": "5.30.2",
+   "group": "information",
+   "order": 60,
+   "name": {
+    "uz_latn": "Yuk avtomobillari uchun harakatlanish yoʻnalishi",
+    "uz_cyrl": "Юк автомобиллари учун ҳаракатланиш йўналиши",
+    "ru": "Направление движения для грузовых автомобилей"
+   },
+   "sourceImage": "https://ptest.uz/images/road-signs/5.30.2.webp",
+   "image": "https://pub-d085e4f7392c4a4f81a94c22e67dd72f.r2.dev/images/1797615022315-ks4ellbv.webp"
+  },
+  {
+   "code": "5.30.3",
+   "group": "information",
+   "order": 61,
+   "name": {
+    "uz_latn": "Yuk avtomobillari uchun harakatlanish yoʻnalishi",
+    "uz_cyrl": "Юк автомобиллари учун ҳаракатланиш йўналиши",
+    "ru": "Направление движения для грузовых автомобилей"
+   },
+   "sourceImage": "https://ptest.uz/images/road-signs/5.30.3.webp",
+   "image": "https://pub-d085e4f7392c4a4f81a94c22e67dd72f.r2.dev/images/1797615022534-949lv5tn.webp"
+  },
+  {
+   "code": "5.31",
+   "group": "information",
+   "order": 62,
+   "name": {
+    "uz_latn": "Aylanib oʻtish tasviri",
+    "uz_cyrl": "Айланиб ўтиш тасвири",
+    "ru": "Схема объезда"
+   },
+   "sourceImage": "https://ptest.uz/images/road-signs/5.31.webp",
+   "image": "https://pub-d085e4f7392c4a4f81a94c22e67dd72f.r2.dev/images/1797615022711-ev4ml4eb.webp"
+  },
+  {
+   "code": "5.32.1",
+   "group": "information",
+   "order": 63,
+   "name": {
+    "uz_latn": "Chetlab oʻtish yoʻnalishi",
+    "uz_cyrl": "Четлаб ўтиш йўналиши",
+    "ru": "Направление объезда"
+   },
+   "sourceImage": "https://ptest.uz/images/road-signs/5.32.1.webp",
+   "image": "https://pub-d085e4f7392c4a4f81a94c22e67dd72f.r2.dev/images/1797615022512-yt7ba684.webp"
+  },
+  {
+   "code": "5.32.2",
+   "group": "information",
+   "order": 64,
+   "name": {
+    "uz_latn": "Chetlab oʻtish yoʻnalishi",
+    "uz_cyrl": "Четлаб ўтиш йўналиши",
+    "ru": "Направление объезда"
+   },
+   "sourceImage": "https://ptest.uz/images/road-signs/5.32.2.webp",
+   "image": "https://pub-d085e4f7392c4a4f81a94c22e67dd72f.r2.dev/images/1797615025386-ndqvxrwl.webp"
+  },
+  {
+   "code": "5.32.3",
+   "group": "information",
+   "order": 65,
+   "name": {
+    "uz_latn": "Chetlab oʻtish yoʻnalishi",
+    "uz_cyrl": "Четлаб ўтиш йўналиши",
+    "ru": "Направление объезда"
+   },
+   "sourceImage": "https://ptest.uz/images/road-signs/5.32.3.webp",
+   "image": "https://pub-d085e4f7392c4a4f81a94c22e67dd72f.r2.dev/images/1797615025363-ebzvpg1h.webp"
+  },
+  {
+   "code": "5.33",
+   "group": "information",
+   "order": 66,
+   "name": {
+    "uz_latn": "Toʻxtash chizigʻi",
+    "uz_cyrl": "Тўхташ чизиғи",
+    "ru": "Стоп-линия"
+   },
+   "sourceImage": "https://ptest.uz/images/road-signs/5.33.webp",
+   "image": "https://pub-d085e4f7392c4a4f81a94c22e67dd72f.r2.dev/images/1797615025598-wk8pbs6x.webp"
+  },
+  {
+   "code": "5.34.1",
+   "group": "information",
+   "order": 67,
+   "name": {
+    "uz_latn": "Boshqa qatnov qismiga qayta tizilishning boshlangʻich koʻrsatkichi",
+    "uz_cyrl": "Бошқа қатнов қисмига қайта тизилишнинг бошланғич кўрсаткичи",
+    "ru": "Предварительный указатель перестроения на другую проезжую часть"
+   },
+   "sourceImage": "https://ptest.uz/images/road-signs/5.34.1.webp",
+   "image": "https://pub-d085e4f7392c4a4f81a94c22e67dd72f.r2.dev/images/1797615026421-dtj1voz5.webp"
+  },
+  {
+   "code": "5.34.2",
+   "group": "information",
+   "order": 68,
+   "name": {
+    "uz_latn": "Boshqa qatnov qismiga qayta tizilishning boshlangʻich koʻrsatkichi",
+    "uz_cyrl": "Бошқа қатнов қисмига қайта тизилишнинг бошланғич кўрсаткичи",
+    "ru": "Предварительный указатель перестроения на другую проезжую часть"
+   },
+   "sourceImage": "https://ptest.uz/images/road-signs/5.34.2.webp",
+   "image": "https://pub-d085e4f7392c4a4f81a94c22e67dd72f.r2.dev/images/1797615029911-gtq5eabk.webp"
+  },
+  {
+   "code": "5.35",
+   "group": "information",
+   "order": 69,
+   "name": {
+    "uz_latn": "Reversiv harakatlanish",
+    "uz_cyrl": "Реверсив ҳаракатланиш",
+    "ru": "Реверсивное движение"
+   },
+   "sourceImage": "https://ptest.uz/images/road-signs/5.35.webp",
+   "image": "https://pub-d085e4f7392c4a4f81a94c22e67dd72f.r2.dev/images/1797615030545-wuzcm2nb.webp"
+  },
+  {
+   "code": "5.36",
+   "group": "information",
+   "order": 70,
+   "name": {
+    "uz_latn": "Reversiv harakatlanishning oxiri",
+    "uz_cyrl": "Реверсив ҳаракатланишнинг охири",
+    "ru": "Конец реверсивного движения"
+   },
+   "sourceImage": "https://ptest.uz/images/road-signs/5.36.webp",
+   "image": "https://pub-d085e4f7392c4a4f81a94c22e67dd72f.r2.dev/images/1797615030416-tzejcg8j.webp"
+  },
+  {
+   "code": "5.37",
+   "group": "information",
+   "order": 71,
+   "name": {
+    "uz_latn": "Reversiv harakatlanish yoʻliga chiqish",
+    "uz_cyrl": "Реверсив ҳаракатланиш йўлига чиқиш",
+    "ru": "Выезд на дорогу с реверсивным движением"
+   },
+   "sourceImage": "https://ptest.uz/images/road-signs/5.37.webp",
+   "image": "https://pub-d085e4f7392c4a4f81a94c22e67dd72f.r2.dev/images/1797615030420-6ivqud8q.webp"
+  },
+  {
+   "code": "5.38",
+   "group": "information",
+   "order": 72,
+   "name": {
+    "uz_latn": "Turar joy dahasi",
+    "uz_cyrl": "Турар жой даҳаси",
+    "ru": "Жилая зона"
+   },
+   "sourceImage": "https://ptest.uz/images/road-signs/5.38.webp",
+   "image": "https://pub-d085e4f7392c4a4f81a94c22e67dd72f.r2.dev/images/1797615033716-sjpd8gna.webp"
+  },
+  {
+   "code": "5.39",
+   "group": "information",
+   "order": 73,
+   "name": {
+    "uz_latn": "Turar joy dahasining oxiri",
+    "uz_cyrl": "Турар жой даҳасининг охири",
+    "ru": "Конец жилой зоны"
+   },
+   "sourceImage": "https://ptest.uz/images/road-signs/5.39.webp",
+   "image": "https://pub-d085e4f7392c4a4f81a94c22e67dd72f.r2.dev/images/1797615034142-jit38uzs.webp"
+  },
+  {
+   "code": "5.40",
+   "group": "information",
+   "order": 74,
+   "name": {
+    "uz_latn": "Falokatli holatlar uchun kirish yoʻli",
+    "uz_cyrl": "Фалокатли ҳолатлар учун кириш йўли",
+    "ru": "Дорога для въезда в аварийных случаях"
+   },
+   "sourceImage": "https://ptest.uz/images/road-signs/5.40.webp",
+   "image": "https://pub-d085e4f7392c4a4f81a94c22e67dd72f.r2.dev/images/1797615034316-r4h01dfv.webp"
+  },
+  {
+   "code": "5.41",
+   "group": "information",
+   "order": 75,
+   "name": {
+    "uz_latn": "Foto va video qayd etish",
+    "uz_cyrl": "Фото ва видео қайд этиш",
+    "ru": "Фото- и видеофиксация"
+   },
+   "sourceImage": "https://ptest.uz/images/road-signs/5.41.webp",
+   "image": "https://pub-d085e4f7392c4a4f81a94c22e67dd72f.r2.dev/images/1797615034584-k8zdxgth.webp"
+  },
+  {
+   "code": "5.42",
+   "group": "information",
+   "order": 76,
+   "name": {
+    "uz_latn": "Qizil chiroqda oʻngga harakatlanish",
+    "uz_cyrl": "Қизил чироқда ўнгга ҳаракатланиш",
+    "ru": "Движение направо при красном сигнале"
+   },
+   "sourceImage": "https://ptest.uz/images/road-signs/5.42.webp",
+   "image": "https://pub-d085e4f7392c4a4f81a94c22e67dd72f.r2.dev/images/1797615038657-ignno5u9.webp"
+  },
+  {
+   "code": "5.43",
+   "group": "information",
+   "order": 77,
+   "name": {
+    "uz_latn": "Radar",
+    "uz_cyrl": "Радар",
+    "ru": "Радар"
+   },
+   "sourceImage": "https://ptest.uz/images/road-signs/5.43.webp",
+   "image": "https://pub-d085e4f7392c4a4f81a94c22e67dd72f.r2.dev/images/1797615038185-8va1p63b.webp"
+  },
+  {
+   "code": "5.44",
+   "group": "information",
+   "order": 78,
+   "name": {
+    "uz_latn": "Velosipedchilar va individual harakatlanish vositalari uchun tasma",
+    "uz_cyrl": "Велосипедчилар ва индивидуал ҳаракатланиш воситалари учун тасма",
+    "ru": "Дорожка для велосипедов и средств индивидуальной мобильности"
+   },
+   "sourceImage": "https://ptest.uz/images/road-signs/5.44.webp",
+   "image": "https://pub-d085e4f7392c4a4f81a94c22e67dd72f.r2.dev/images/1797615038131-b4q75l9p.webp"
+  },
+  {
+   "code": "5.45",
+   "group": "information",
+   "order": 79,
+   "name": {
+    "uz_latn": "Velosipedchilar va individual harakatlanish vositalari uchun tasmaning oxiri",
+    "uz_cyrl": "Велосипедчилар ва индивидуал ҳаракатланиш воситалари учун тасманинг охири",
+    "ru": "Конец дорожки для велосипедов и средств индивидуальной мобильности"
+   },
+   "sourceImage": "https://ptest.uz/images/road-signs/5.45.webp",
+   "image": "https://pub-d085e4f7392c4a4f81a94c22e67dd72f.r2.dev/images/1797615038622-4n7rac1r.webp"
+  },
+  {
+   "code": "5.46",
+   "group": "information",
+   "order": 80,
+   "name": {
+    "uz_latn": "Maktab",
+    "uz_cyrl": "Мактаб",
+    "ru": "Школа"
+   },
+   "sourceImage": "https://ptest.uz/images/road-signs/5.46.webp",
+   "image": "https://pub-d085e4f7392c4a4f81a94c22e67dd72f.r2.dev/images/1797615041275-753rxhth.webp"
+  },
+  {
+   "code": "5.47",
+   "group": "information",
+   "order": 81,
+   "name": {
+    "uz_latn": "Turizm obyektlari yoʻnalish koʻrsatgichi",
+    "uz_cyrl": "Туризм объектлари йўналиш кўрсатгичи",
+    "ru": "Указатель направления туристических объектов"
+   },
+   "sourceImage": "https://ptest.uz/images/road-signs/5.47.webp",
+   "image": "https://pub-d085e4f7392c4a4f81a94c22e67dd72f.r2.dev/images/1797615042210-g00540jg.webp"
+  },
+  {
+   "code": "5.47.1",
+   "group": "information",
+   "order": 82,
+   "name": {
+    "uz_latn": "Turizm obyektlari",
+    "uz_cyrl": "Туризм объектлари",
+    "ru": "Туристические объекты"
+   },
+   "sourceImage": "https://ptest.uz/images/road-signs/5.47.1.webp",
+   "image": "https://pub-d085e4f7392c4a4f81a94c22e67dd72f.r2.dev/images/1797615042295-21ao777v.webp"
+  },
+  {
+   "code": "5.47.2",
+   "group": "information",
+   "order": 83,
+   "name": {
+    "uz_latn": "Turizm axborot markazi",
+    "uz_cyrl": "Туризм ахборот маркази",
+    "ru": "Информационный центр туризма"
+   },
+   "sourceImage": "https://ptest.uz/images/road-signs/5.47.2.webp",
+   "image": "https://pub-d085e4f7392c4a4f81a94c22e67dd72f.r2.dev/images/1797615042317-mor8905k.webp"
+  },
+  {
+   "code": "5.48",
+   "group": "information",
+   "order": 84,
+   "name": {
+    "uz_latn": "Baland piyodalar oʻtish joyi",
+    "uz_cyrl": "Баланд пиёдалар ўтиш жойи",
+    "ru": "Приподнятый пешеходный переход"
+   },
+   "sourceImage": "https://ptest.uz/images/road-signs/5.48.webp",
+   "image": "https://pub-d085e4f7392c4a4f81a94c22e67dd72f.r2.dev/images/1797615047588-z1axof99.webp"
+  },
+  {
+   "code": "6.1",
+   "group": "service",
+   "order": 1,
+   "name": {
+    "uz_latn": "Tibbiy yordam koʻrsatish joyi",
+    "uz_cyrl": "Тиббий ёрдам кўрсатиш жойи",
+    "ru": "Пункт медицинской помощи"
+   },
+   "sourceImage": "https://ptest.uz/images/road-signs/6.1.webp",
+   "image": "https://pub-d085e4f7392c4a4f81a94c22e67dd72f.r2.dev/images/1797615047637-d1svmliz.webp"
+  },
+  {
+   "code": "6.2",
+   "group": "service",
+   "order": 2,
+   "name": {
+    "uz_latn": "Shifoxona",
+    "uz_cyrl": "Шифохона",
+    "ru": "Больница"
+   },
+   "sourceImage": "https://ptest.uz/images/road-signs/6.2.webp",
+   "image": "https://pub-d085e4f7392c4a4f81a94c22e67dd72f.r2.dev/images/1797615047599-4iq6icee.webp"
+  },
+  {
+   "code": "6.3.1",
+   "group": "service",
+   "order": 3,
+   "name": {
+    "uz_latn": "Avtomobillarga yonilgʻi quyish shoxobchasi",
+    "uz_cyrl": "Автомобилларга ёнилғи қуйиш шохобчаси",
+    "ru": "Автозаправочная станция"
+   },
+   "sourceImage": "https://ptest.uz/images/road-signs/6.3.1.webp",
+   "image": "https://pub-d085e4f7392c4a4f81a94c22e67dd72f.r2.dev/images/1797615047559-vuxsb3qq.webp"
+  },
+  {
+   "code": "6.3.2",
+   "group": "service",
+   "order": 4,
+   "name": {
+    "uz_latn": "Avtomobillarga koʻp tarmoqli yonilgʻi quyish shoxobchasi",
+    "uz_cyrl": "Автомобилларга кўп тармоқли ёнилғи қуйиш шохобчаси",
+    "ru": "Многофункциональная автозаправочная станция"
+   },
+   "sourceImage": "https://ptest.uz/images/road-signs/6.3.2.webp",
+   "image": "https://pub-d085e4f7392c4a4f81a94c22e67dd72f.r2.dev/images/1797615050706-cr1i0vbd.webp"
+  },
+  {
+   "code": "6.3.3",
+   "group": "service",
+   "order": 5,
+   "name": {
+    "uz_latn": "Elektromobillarni quvvatlash shaxobchasi",
+    "uz_cyrl": "Электромобилларни қувватлаш шахобчаси",
+    "ru": "Станция для подзарядки электромобилей"
+   },
+   "sourceImage": "https://ptest.uz/images/road-signs/6.3.3.webp",
+   "image": "https://pub-d085e4f7392c4a4f81a94c22e67dd72f.r2.dev/images/1797615050899-sw1pfbe5.webp"
+  },
+  {
+   "code": "6.4",
+   "group": "service",
+   "order": 6,
+   "name": {
+    "uz_latn": "Avtomobillarga texnik xizmat koʻrsatish joyi",
+    "uz_cyrl": "Автомобилларга техник хизмат кўрсатиш жойи",
+    "ru": "Техническое обслуживание автомобилей"
+   },
+   "sourceImage": "https://ptest.uz/images/road-signs/6.4.webp",
+   "image": "https://pub-d085e4f7392c4a4f81a94c22e67dd72f.r2.dev/images/1797615051422-3kp78ht5.webp"
+  },
+  {
+   "code": "6.5",
+   "group": "service",
+   "order": 7,
+   "name": {
+    "uz_latn": "Avtomobillarni yuvish joyi",
+    "uz_cyrl": "Автомобилларни ювиш жойи",
+    "ru": "Мойка автомобилей"
+   },
+   "sourceImage": "https://ptest.uz/images/road-signs/6.5.webp",
+   "image": "https://pub-d085e4f7392c4a4f81a94c22e67dd72f.r2.dev/images/1797615051816-we0vumag.webp"
+  },
+  {
+   "code": "6.6",
+   "group": "service",
+   "order": 8,
+   "name": {
+    "uz_latn": "Telefon",
+    "uz_cyrl": "Телефон",
+    "ru": "Телефон"
+   },
+   "sourceImage": "https://ptest.uz/images/road-signs/6.6.webp",
+   "image": "https://pub-d085e4f7392c4a4f81a94c22e67dd72f.r2.dev/images/1797615056009-c0g5s2er.webp"
+  },
+  {
+   "code": "6.7",
+   "group": "service",
+   "order": 9,
+   "name": {
+    "uz_latn": "Oshxona",
+    "uz_cyrl": "Ошхона",
+    "ru": "Пункт питания"
+   },
+   "sourceImage": "https://ptest.uz/images/road-signs/6.7.webp",
+   "image": "https://pub-d085e4f7392c4a4f81a94c22e67dd72f.r2.dev/images/1797615055601-7i9sf78g.webp"
+  },
+  {
+   "code": "6.8",
+   "group": "service",
+   "order": 10,
+   "name": {
+    "uz_latn": "Ichimlik suvi",
+    "uz_cyrl": "Ичимлик суви",
+    "ru": "Питьевая вода"
+   },
+   "sourceImage": "https://ptest.uz/images/road-signs/6.8.webp",
+   "image": "https://pub-d085e4f7392c4a4f81a94c22e67dd72f.r2.dev/images/1797615055976-v71hevbm.webp"
+  },
+  {
+   "code": "6.9",
+   "group": "service",
+   "order": 11,
+   "name": {
+    "uz_latn": "Mehmonxona yoki motel",
+    "uz_cyrl": "Меҳмонхона ёки мотель",
+    "ru": "Гостиница или мотель"
+   },
+   "sourceImage": "https://ptest.uz/images/road-signs/6.9.webp",
+   "image": "https://pub-d085e4f7392c4a4f81a94c22e67dd72f.r2.dev/images/1797615055975-r08bcp1n.webp"
+  },
+  {
+   "code": "6.10",
+   "group": "service",
+   "order": 12,
+   "name": {
+    "uz_latn": "Kemping",
+    "uz_cyrl": "Кемпинг",
+    "ru": "Кемпинг"
+   },
+   "sourceImage": "https://ptest.uz/images/road-signs/6.10.webp",
+   "image": "https://pub-d085e4f7392c4a4f81a94c22e67dd72f.r2.dev/images/1797615058544-ug227833.webp"
+  },
+  {
+   "code": "6.11",
+   "group": "service",
+   "order": 13,
+   "name": {
+    "uz_latn": "Dam olish joyi",
+    "uz_cyrl": "Дам олиш жойи",
+    "ru": "Место отдыха"
+   },
+   "sourceImage": "https://ptest.uz/images/road-signs/6.11.webp",
+   "image": "https://pub-d085e4f7392c4a4f81a94c22e67dd72f.r2.dev/images/1797615058943-ri1yuon1.webp"
+  },
+  {
+   "code": "6.12",
+   "group": "service",
+   "order": 14,
+   "name": {
+    "uz_latn": "YPX maskani",
+    "uz_cyrl": "ЙПХ маскани",
+    "ru": "Пост ДПС"
+   },
+   "sourceImage": "https://ptest.uz/images/road-signs/6.12.webp",
+   "image": "https://pub-d085e4f7392c4a4f81a94c22e67dd72f.r2.dev/images/1797615059049-n7hgef0w.webp"
+  },
+  {
+   "code": "6.13",
+   "group": "service",
+   "order": 15,
+   "name": {
+    "uz_latn": "Avtotashuvchilarning nazorat punkti",
+    "uz_cyrl": "Автоташувчиларнинг назорат пункти",
+    "ru": "Контрольный пункт автоперевозчиков"
+   },
+   "sourceImage": "https://ptest.uz/images/road-signs/6.13.webp",
+   "image": "https://pub-d085e4f7392c4a4f81a94c22e67dd72f.r2.dev/images/1797615059340-oox8irrb.webp"
+  },
+  {
+   "code": "6.14",
+   "group": "service",
+   "order": 16,
+   "name": {
+    "uz_latn": "Hojatxona",
+    "uz_cyrl": "Ҳожатхона",
+    "ru": "Туалет"
+   },
+   "sourceImage": "https://ptest.uz/images/road-signs/6.14.webp",
+   "image": "https://pub-d085e4f7392c4a4f81a94c22e67dd72f.r2.dev/images/1797615062380-eghhfbpe.webp"
+  },
+  {
+   "code": "6.15",
+   "group": "service",
+   "order": 17,
+   "name": {
+    "uz_latn": "Chiqindi yigʻish joyi",
+    "uz_cyrl": "Чиқинди йиғиш жойи",
+    "ru": "Место сбора мусора"
+   },
+   "sourceImage": "https://ptest.uz/images/road-signs/6.15.webp",
+   "image": "https://pub-d085e4f7392c4a4f81a94c22e67dd72f.r2.dev/images/1797615062822-wckvyzv1.webp"
+  },
+  {
+   "code": "6.16",
+   "group": "service",
+   "order": 18,
+   "name": {
+    "uz_latn": "Choʻmilish havzasi",
+    "uz_cyrl": "Чўмилиш ҳавзаси",
+    "ru": "Водоем для купания"
+   },
+   "sourceImage": "https://ptest.uz/images/road-signs/6.16.webp",
+   "image": "https://pub-d085e4f7392c4a4f81a94c22e67dd72f.r2.dev/images/1797615062938-79ljxcnc.webp"
+  },
+  {
+   "code": "6.17",
+   "group": "service",
+   "order": 19,
+   "name": {
+    "uz_latn": "Ichki ishlar boʻlimi",
+    "uz_cyrl": "Ички ишлар бўлими",
+    "ru": "Отдел внутренних дел"
+   },
+   "sourceImage": "https://ptest.uz/images/road-signs/6.17.webp",
+   "image": "https://pub-d085e4f7392c4a4f81a94c22e67dd72f.r2.dev/images/1797615062365-v0modkgj.webp"
+  },
+  {
+   "code": "6.18",
+   "group": "service",
+   "order": 20,
+   "name": {
+    "uz_latn": "Radio aloqasi",
+    "uz_cyrl": "Радио алоқаси",
+    "ru": "Радиосвязь"
+   },
+   "sourceImage": "https://ptest.uz/images/road-signs/6.18.webp",
+   "image": "https://pub-d085e4f7392c4a4f81a94c22e67dd72f.r2.dev/images/1797615065464-xzbcnsie.webp"
+  },
+  {
+   "code": "6.19",
+   "group": "service",
+   "order": 21,
+   "name": {
+    "uz_latn": "Jomeʼ masjidi",
+    "uz_cyrl": "Жомеъ масжиди",
+    "ru": "Соборная мечеть"
+   },
+   "sourceImage": "https://ptest.uz/images/road-signs/6.19.webp",
+   "image": "https://pub-d085e4f7392c4a4f81a94c22e67dd72f.r2.dev/images/1797615065412-9tiov0zt.webp"
+  },
+  {
+   "code": "6.20",
+   "group": "service",
+   "order": 22,
+   "name": {
+    "uz_latn": "Cherkov",
+    "uz_cyrl": "Черков",
+    "ru": "Церковь"
+   },
+   "sourceImage": "https://ptest.uz/images/road-signs/6.20.webp",
+   "image": "https://pub-d085e4f7392c4a4f81a94c22e67dd72f.r2.dev/images/1797615066399-8ibfnrl8.webp"
+  },
+  {
+   "code": "6.21",
+   "group": "service",
+   "order": 23,
+   "name": {
+    "uz_latn": "Ibodatxona",
+    "uz_cyrl": "Ибодатхона",
+    "ru": "Молитвенная комната"
+   },
+   "sourceImage": "https://ptest.uz/images/road-signs/6.21.webp",
+   "image": "https://pub-d085e4f7392c4a4f81a94c22e67dd72f.r2.dev/images/1797615066622-4on43d9i.webp"
+  },
+  {
+   "code": "6.22",
+   "group": "service",
+   "order": 24,
+   "name": {
+    "uz_latn": "Temir yoʻl vokzali",
+    "uz_cyrl": "Темир йўл вокзали",
+    "ru": "Железнодорожный вокзал"
+   },
+   "sourceImage": "https://ptest.uz/images/road-signs/6.22.webp",
+   "image": "https://pub-d085e4f7392c4a4f81a94c22e67dd72f.r2.dev/images/1797615069630-25km05uq.webp"
+  },
+  {
+   "code": "6.23",
+   "group": "service",
+   "order": 25,
+   "name": {
+    "uz_latn": "Aeroport",
+    "uz_cyrl": "Аэропорт",
+    "ru": "Аэропорт"
+   },
+   "sourceImage": "https://ptest.uz/images/road-signs/6.23.webp",
+   "image": "https://pub-d085e4f7392c4a4f81a94c22e67dd72f.r2.dev/images/1797615069983-68tqlwi1.webp"
+  },
+  {
+   "code": "6.24",
+   "group": "service",
+   "order": 26,
+   "name": {
+    "uz_latn": "Bozor",
+    "uz_cyrl": "Бозор",
+    "ru": "Базар"
+   },
+   "sourceImage": "https://ptest.uz/images/road-signs/6.24.webp",
+   "image": "https://pub-d085e4f7392c4a4f81a94c22e67dd72f.r2.dev/images/1797615069976-1b8dgzna.webp"
+  },
+  {
+   "code": "6.25",
+   "group": "service",
+   "order": 27,
+   "name": {
+    "uz_latn": "Turistik axborot markazi",
+    "uz_cyrl": "Туристик ахборот маркази",
+    "ru": "Туристский информационный центр"
+   },
+   "sourceImage": "https://ptest.uz/images/road-signs/6.25.webp",
+   "image": "https://pub-d085e4f7392c4a4f81a94c22e67dd72f.r2.dev/images/1797615069978-zckcxy9w.webp"
+  },
+  {
+   "code": "6.26",
+   "group": "service",
+   "order": 28,
+   "name": {
+    "uz_latn": "Qoʻriqxona",
+    "uz_cyrl": "Қўриқхона",
+    "ru": "Заповедник"
+   },
+   "sourceImage": "https://ptest.uz/images/road-signs/6.26.webp",
+   "image": "https://pub-d085e4f7392c4a4f81a94c22e67dd72f.r2.dev/images/1797615073196-m6z7chy3.webp"
+  },
+  {
+   "code": "6.27",
+   "group": "service",
+   "order": 29,
+   "name": {
+    "uz_latn": "Manzarali joy",
+    "uz_cyrl": "Манзарали жой",
+    "ru": "Живописное место"
+   },
+   "sourceImage": "https://ptest.uz/images/road-signs/6.27.webp",
+   "image": "https://pub-d085e4f7392c4a4f81a94c22e67dd72f.r2.dev/images/1797615073218-5coa5mkz.webp"
+  },
+  {
+   "code": "6.28",
+   "group": "service",
+   "order": 30,
+   "name": {
+    "uz_latn": "Meʼmorchilik yodgorligi",
+    "uz_cyrl": "Меъморчилик ёдгорлиги",
+    "ru": "Памятник архитектуры"
+   },
+   "sourceImage": "https://ptest.uz/images/road-signs/6.28.webp",
+   "image": "https://pub-d085e4f7392c4a4f81a94c22e67dd72f.r2.dev/images/1797615073768-mqfnjsyc.webp"
+  },
+  {
+   "code": "7.1.1",
+   "group": "additional",
+   "order": 1,
+   "name": {
+    "uz_latn": "Obyektgacha boʻlgan masofa",
+    "uz_cyrl": "Объектгача бўлган масофа",
+    "ru": "Расстояние до объекта"
+   },
+   "sourceImage": "https://ptest.uz/images/road-signs/7.1.1.webp",
+   "image": "https://pub-d085e4f7392c4a4f81a94c22e67dd72f.r2.dev/images/1797615074569-473c6dos.webp"
+  },
+  {
+   "code": "7.1.2",
+   "group": "additional",
+   "order": 2,
+   "name": {
+    "uz_latn": "Obyektgacha boʻlgan masofa",
+    "uz_cyrl": "Объектгача бўлган масофа",
+    "ru": "Расстояние до объекта"
+   },
+   "sourceImage": "https://ptest.uz/images/road-signs/7.1.2.webp",
+   "image": "https://pub-d085e4f7392c4a4f81a94c22e67dd72f.r2.dev/images/1797615077970-5nwhkd8s.webp"
+  },
+  {
+   "code": "7.1.3",
+   "group": "additional",
+   "order": 3,
+   "name": {
+    "uz_latn": "Obyektgacha boʻlgan masofa",
+    "uz_cyrl": "Объектгача бўлган масофа",
+    "ru": "Расстояние до объекта"
+   },
+   "sourceImage": "https://ptest.uz/images/road-signs/7.1.3.webp",
+   "image": "https://pub-d085e4f7392c4a4f81a94c22e67dd72f.r2.dev/images/1797615078231-738aom91.webp"
+  },
+  {
+   "code": "7.1.4",
+   "group": "additional",
+   "order": 4,
+   "name": {
+    "uz_latn": "Obyektgacha boʻlgan masofa",
+    "uz_cyrl": "Объектгача бўлган масофа",
+    "ru": "Расстояние до объекта"
+   },
+   "sourceImage": "https://ptest.uz/images/road-signs/7.1.4.webp",
+   "image": "https://pub-d085e4f7392c4a4f81a94c22e67dd72f.r2.dev/images/1797615078245-b38ruoho.webp"
+  },
+  {
+   "code": "7.2.1",
+   "group": "additional",
+   "order": 5,
+   "name": {
+    "uz_latn": "Taʼsir oraligʻi",
+    "uz_cyrl": "Таъсир оралиғи",
+    "ru": "Зона действия"
+   },
+   "sourceImage": "https://ptest.uz/images/road-signs/7.2.1.webp",
+   "image": "https://pub-d085e4f7392c4a4f81a94c22e67dd72f.r2.dev/images/1797615078246-d3blkkhc.webp"
+  },
+  {
+   "code": "7.2.2",
+   "group": "additional",
+   "order": 6,
+   "name": {
+    "uz_latn": "Taʼsir oraligʻi",
+    "uz_cyrl": "Таъсир оралиғи",
+    "ru": "Зона действия"
+   },
+   "sourceImage": "https://ptest.uz/images/road-signs/7.2.2.webp",
+   "image": "https://pub-d085e4f7392c4a4f81a94c22e67dd72f.r2.dev/images/1797615080768-1cnocez5.webp"
+  },
+  {
+   "code": "7.2.3",
+   "group": "additional",
+   "order": 7,
+   "name": {
+    "uz_latn": "Taʼsir oraligʻi",
+    "uz_cyrl": "Таъсир оралиғи",
+    "ru": "Зона действия"
+   },
+   "sourceImage": "https://ptest.uz/images/road-signs/7.2.3.webp",
+   "image": "https://pub-d085e4f7392c4a4f81a94c22e67dd72f.r2.dev/images/1797615081172-6urqxbjk.webp"
+  },
+  {
+   "code": "7.2.4",
+   "group": "additional",
+   "order": 8,
+   "name": {
+    "uz_latn": "Taʼsir oraligʻi",
+    "uz_cyrl": "Таъсир оралиғи",
+    "ru": "Зона действия"
+   },
+   "sourceImage": "https://ptest.uz/images/road-signs/7.2.4.webp",
+   "image": "https://pub-d085e4f7392c4a4f81a94c22e67dd72f.r2.dev/images/1797615081143-5q1lvmd8.webp"
+  },
+  {
+   "code": "7.2.5",
+   "group": "additional",
+   "order": 9,
+   "name": {
+    "uz_latn": "Taʼsir oraligʻi",
+    "uz_cyrl": "Таъсир оралиғи",
+    "ru": "Зона действия"
+   },
+   "sourceImage": "https://ptest.uz/images/road-signs/7.2.5.webp",
+   "image": "https://pub-d085e4f7392c4a4f81a94c22e67dd72f.r2.dev/images/1797615081385-z41i28a1.webp"
+  },
+  {
+   "code": "7.2.6",
+   "group": "additional",
+   "order": 10,
+   "name": {
+    "uz_latn": "Taʼsir oraligʻi",
+    "uz_cyrl": "Таъсир оралиғи",
+    "ru": "Зона действия"
+   },
+   "sourceImage": "https://ptest.uz/images/road-signs/7.2.6.webp",
+   "image": "https://pub-d085e4f7392c4a4f81a94c22e67dd72f.r2.dev/images/1797615084200-ik8gvua5.webp"
+  },
+  {
+   "code": "7.3.1",
+   "group": "additional",
+   "order": 11,
+   "name": {
+    "uz_latn": "Taʼsir yoʻnalishlari",
+    "uz_cyrl": "Таъсир йўналишлари",
+    "ru": "Направление действия"
+   },
+   "sourceImage": "https://ptest.uz/images/road-signs/7.3.1.webp",
+   "image": "https://pub-d085e4f7392c4a4f81a94c22e67dd72f.r2.dev/images/1797615084156-zpgctr5d.webp"
+  },
+  {
+   "code": "7.3.2",
+   "group": "additional",
+   "order": 12,
+   "name": {
+    "uz_latn": "Taʼsir yoʻnalishlari",
+    "uz_cyrl": "Таъсир йўналишлари",
+    "ru": "Направление действия"
+   },
+   "sourceImage": "https://ptest.uz/images/road-signs/7.3.2.webp",
+   "image": "https://pub-d085e4f7392c4a4f81a94c22e67dd72f.r2.dev/images/1797615084523-3hkzg57c.webp"
+  },
+  {
+   "code": "7.3.3",
+   "group": "additional",
+   "order": 13,
+   "name": {
+    "uz_latn": "Taʼsir yoʻnalishlari",
+    "uz_cyrl": "Таъсир йўналишлари",
+    "ru": "Направление действия"
+   },
+   "sourceImage": "https://ptest.uz/images/road-signs/7.3.3.webp",
+   "image": "https://pub-d085e4f7392c4a4f81a94c22e67dd72f.r2.dev/images/1797615084524-atf16w1d.webp"
+  },
+  {
+   "code": "7.4.1",
+   "group": "additional",
+   "order": 14,
+   "name": {
+    "uz_latn": "Transport vositasining turi",
+    "uz_cyrl": "Транспорт воситасининг тури",
+    "ru": "Вид транспортного средства"
+   },
+   "sourceImage": "https://ptest.uz/images/road-signs/7.4.1.webp",
+   "image": "https://pub-d085e4f7392c4a4f81a94c22e67dd72f.r2.dev/images/1797615087201-56nm4mnm.webp"
+  },
+  {
+   "code": "7.4.2",
+   "group": "additional",
+   "order": 15,
+   "name": {
+    "uz_latn": "Transport vositasining turi",
+    "uz_cyrl": "Транспорт воситасининг тури",
+    "ru": "Вид транспортного средства"
+   },
+   "sourceImage": "https://ptest.uz/images/road-signs/7.4.2.webp",
+   "image": "https://pub-d085e4f7392c4a4f81a94c22e67dd72f.r2.dev/images/1797615087304-xxv3yblk.webp"
+  },
+  {
+   "code": "7.4.3",
+   "group": "additional",
+   "order": 16,
+   "name": {
+    "uz_latn": "Transport vositasining turi",
+    "uz_cyrl": "Транспорт воситасининг тури",
+    "ru": "Вид транспортного средства"
+   },
+   "sourceImage": "https://ptest.uz/images/road-signs/7.4.3.webp",
+   "image": "https://pub-d085e4f7392c4a4f81a94c22e67dd72f.r2.dev/images/1797615087305-p4nbtw40.webp"
+  },
+  {
+   "code": "7.4.4",
+   "group": "additional",
+   "order": 17,
+   "name": {
+    "uz_latn": "Transport vositasining turi",
+    "uz_cyrl": "Транспорт воситасининг тури",
+    "ru": "Вид транспортного средства"
+   },
+   "sourceImage": "https://ptest.uz/images/road-signs/7.4.4.webp",
+   "image": "https://pub-d085e4f7392c4a4f81a94c22e67dd72f.r2.dev/images/1797615087686-erp085rc.webp"
+  },
+  {
+   "code": "7.4.5",
+   "group": "additional",
+   "order": 18,
+   "name": {
+    "uz_latn": "Transport vositasining turi",
+    "uz_cyrl": "Транспорт воситасининг тури",
+    "ru": "Вид транспортного средства"
+   },
+   "sourceImage": "https://ptest.uz/images/road-signs/7.4.5.webp",
+   "image": "https://pub-d085e4f7392c4a4f81a94c22e67dd72f.r2.dev/images/1797615090701-rwc0ypob.webp"
+  },
+  {
+   "code": "7.4.6",
+   "group": "additional",
+   "order": 19,
+   "name": {
+    "uz_latn": "Transport vositasining turi",
+    "uz_cyrl": "Транспорт воситасининг тури",
+    "ru": "Вид транспортного средства"
+   },
+   "sourceImage": "https://ptest.uz/images/road-signs/7.4.6.webp",
+   "image": "https://pub-d085e4f7392c4a4f81a94c22e67dd72f.r2.dev/images/1797615090680-fa6f8yaz.webp"
+  },
+  {
+   "code": "7.4.7",
+   "group": "additional",
+   "order": 20,
+   "name": {
+    "uz_latn": "Transport vositasining turi",
+    "uz_cyrl": "Транспорт воситасининг тури",
+    "ru": "Вид транспортного средства"
+   },
+   "sourceImage": "https://ptest.uz/images/road-signs/7.4.7.webp",
+   "image": "https://pub-d085e4f7392c4a4f81a94c22e67dd72f.r2.dev/images/1797615090678-5wpkihg9.webp"
+  },
+  {
+   "code": "7.4.8",
+   "group": "additional",
+   "order": 21,
+   "name": {
+    "uz_latn": "Transport vositasining turi",
+    "uz_cyrl": "Транспорт воситасининг тури",
+    "ru": "Вид транспортного средства"
+   },
+   "sourceImage": "https://ptest.uz/images/road-signs/7.4.8.webp",
+   "image": "https://pub-d085e4f7392c4a4f81a94c22e67dd72f.r2.dev/images/1797615091067-hlid6say.webp"
+  },
+  {
+   "code": "7.4.9",
+   "group": "additional",
+   "order": 22,
+   "name": {
+    "uz_latn": "Transport vositasining turi",
+    "uz_cyrl": "Транспорт воситасининг тури",
+    "ru": "Вид транспортного средства"
+   },
+   "sourceImage": "https://ptest.uz/images/road-signs/7.4.9.webp",
+   "image": "https://pub-d085e4f7392c4a4f81a94c22e67dd72f.r2.dev/images/1797615093619-0e2ktdly.webp"
+  },
+  {
+   "code": "7.4.10",
+   "group": "additional",
+   "order": 23,
+   "name": {
+    "uz_latn": "Transport vositasining turi",
+    "uz_cyrl": "Транспорт воситасининг тури",
+    "ru": "Вид транспортного средства"
+   },
+   "sourceImage": "https://ptest.uz/images/road-signs/7.4.10.webp",
+   "image": "https://pub-d085e4f7392c4a4f81a94c22e67dd72f.r2.dev/images/1797615093597-9hur3br6.webp"
+  },
+  {
+   "code": "7.5.1",
+   "group": "additional",
+   "order": 24,
+   "name": {
+    "uz_latn": "Shanba, yakshanba va bayram kunlari",
+    "uz_cyrl": "Шанба, якшанба ва байрам кунлари",
+    "ru": "Субботние, воскресные и праздничные дни"
+   },
+   "sourceImage": "https://ptest.uz/images/road-signs/7.5.1.webp",
+   "image": "https://pub-d085e4f7392c4a4f81a94c22e67dd72f.r2.dev/images/1797615093633-3ml6cqej.webp"
+  },
+  {
+   "code": "7.5.2",
+   "group": "additional",
+   "order": 25,
+   "name": {
+    "uz_latn": "Ish kunlari",
+    "uz_cyrl": "Иш кунлари",
+    "ru": "Рабочие дни"
+   },
+   "sourceImage": "https://ptest.uz/images/road-signs/7.5.2.webp",
+   "image": "https://pub-d085e4f7392c4a4f81a94c22e67dd72f.r2.dev/images/1797615093977-v817saoj.webp"
+  },
+  {
+   "code": "7.5.3",
+   "group": "additional",
+   "order": 26,
+   "name": {
+    "uz_latn": "Hafta kunlari",
+    "uz_cyrl": "Ҳафта кунлари",
+    "ru": "Дни недели"
+   },
+   "sourceImage": "https://ptest.uz/images/road-signs/7.5.3.webp",
+   "image": "https://pub-d085e4f7392c4a4f81a94c22e67dd72f.r2.dev/images/1797615096787-s86esdti.webp"
+  },
+  {
+   "code": "7.5.4",
+   "group": "additional",
+   "order": 27,
+   "name": {
+    "uz_latn": "Amal qilish vaqti",
+    "uz_cyrl": "Амал қилиш вақти",
+    "ru": "Время действия"
+   },
+   "sourceImage": "https://ptest.uz/images/road-signs/7.5.4.webp",
+   "image": "https://pub-d085e4f7392c4a4f81a94c22e67dd72f.r2.dev/images/1797615096860-bzd46ukr.webp"
+  },
+  {
+   "code": "7.5.5",
+   "group": "additional",
+   "order": 28,
+   "name": {
+    "uz_latn": "Amal qilish vaqti",
+    "uz_cyrl": "Амал қилиш вақти",
+    "ru": "Время действия"
+   },
+   "sourceImage": "https://ptest.uz/images/road-signs/7.5.5.webp",
+   "image": "https://pub-d085e4f7392c4a4f81a94c22e67dd72f.r2.dev/images/1797615096899-o5jkh8qq.webp"
+  },
+  {
+   "code": "7.5.6",
+   "group": "additional",
+   "order": 29,
+   "name": {
+    "uz_latn": "Amal qilish vaqti",
+    "uz_cyrl": "Амал қилиш вақти",
+    "ru": "Время действия"
+   },
+   "sourceImage": "https://ptest.uz/images/road-signs/7.5.6.webp",
+   "image": "https://pub-d085e4f7392c4a4f81a94c22e67dd72f.r2.dev/images/1797615097512-qmt566to.webp"
+  },
+  {
+   "code": "7.5.7",
+   "group": "additional",
+   "order": 30,
+   "name": {
+    "uz_latn": "Amal qilish vaqti",
+    "uz_cyrl": "Амал қилиш вақти",
+    "ru": "Время действия"
+   },
+   "sourceImage": "https://ptest.uz/images/road-signs/7.5.7.webp",
+   "image": "https://pub-d085e4f7392c4a4f81a94c22e67dd72f.r2.dev/images/1797615099769-e35r0oyv.webp"
+  },
+  {
+   "code": "7.6.1",
+   "group": "additional",
+   "order": 31,
+   "name": {
+    "uz_latn": "Transport vositasini toʻxtab turish joyiga qoʻyish usuli",
+    "uz_cyrl": "Транспорт воситасини тўхтаб туриш жойига қўйиш усули",
+    "ru": "Способ постановки транспортного средства на стоянку"
+   },
+   "sourceImage": "https://ptest.uz/images/road-signs/7.6.1.webp",
+   "image": "https://pub-d085e4f7392c4a4f81a94c22e67dd72f.r2.dev/images/1797615100008-bf8vu5nx.webp"
+  },
+  {
+   "code": "7.6.2",
+   "group": "additional",
+   "order": 32,
+   "name": {
+    "uz_latn": "Transport vositasini toʻxtab turish joyiga qoʻyish usuli",
+    "uz_cyrl": "Транспорт воситасини тўхтаб туриш жойига қўйиш усули",
+    "ru": "Способ постановки транспортного средства на стоянку"
+   },
+   "sourceImage": "https://ptest.uz/images/road-signs/7.6.2.webp",
+   "image": "https://pub-d085e4f7392c4a4f81a94c22e67dd72f.r2.dev/images/1797615100325-j2j9o14d.webp"
+  },
+  {
+   "code": "7.6.3",
+   "group": "additional",
+   "order": 33,
+   "name": {
+    "uz_latn": "Transport vositasini toʻxtab turish joyiga qoʻyish usuli",
+    "uz_cyrl": "Транспорт воситасини тўхтаб туриш жойига қўйиш усули",
+    "ru": "Способ постановки транспортного средства на стоянку"
+   },
+   "sourceImage": "https://ptest.uz/images/road-signs/7.6.3.webp",
+   "image": "https://pub-d085e4f7392c4a4f81a94c22e67dd72f.r2.dev/images/1797615100432-2qamu32t.webp"
+  },
+  {
+   "code": "7.6.4",
+   "group": "additional",
+   "order": 34,
+   "name": {
+    "uz_latn": "Transport vositasini toʻxtab turish joyiga qoʻyish usuli",
+    "uz_cyrl": "Транспорт воситасини тўхтаб туриш жойига қўйиш усули",
+    "ru": "Способ постановки транспортного средства на стоянку"
+   },
+   "sourceImage": "https://ptest.uz/images/road-signs/7.6.4.webp",
+   "image": "https://pub-d085e4f7392c4a4f81a94c22e67dd72f.r2.dev/images/1797615103542-2j5ran2i.webp"
+  },
+  {
+   "code": "7.6.5",
+   "group": "additional",
+   "order": 35,
+   "name": {
+    "uz_latn": "Transport vositasini toʻxtab turish joyiga qoʻyish usuli",
+    "uz_cyrl": "Транспорт воситасини тўхтаб туриш жойига қўйиш усули",
+    "ru": "Способ постановки транспортного средства на стоянку"
+   },
+   "sourceImage": "https://ptest.uz/images/road-signs/7.6.5.webp",
+   "image": "https://pub-d085e4f7392c4a4f81a94c22e67dd72f.r2.dev/images/1797615103829-orniwwpw.webp"
+  },
+  {
+   "code": "7.6.6",
+   "group": "additional",
+   "order": 36,
+   "name": {
+    "uz_latn": "Transport vositasini toʻxtab turish joyiga qoʻyish usuli",
+    "uz_cyrl": "Транспорт воситасини тўхтаб туриш жойига қўйиш усули",
+    "ru": "Способ постановки транспортного средства на стоянку"
+   },
+   "sourceImage": "https://ptest.uz/images/road-signs/7.6.6.webp",
+   "image": "https://pub-d085e4f7392c4a4f81a94c22e67dd72f.r2.dev/images/1797615103558-dwkgmh7l.webp"
+  },
+  {
+   "code": "7.6.7",
+   "group": "additional",
+   "order": 37,
+   "name": {
+    "uz_latn": "Transport vositasini toʻxtab turish joyiga qoʻyish usuli",
+    "uz_cyrl": "Транспорт воситасини тўхтаб туриш жойига қўйиш усули",
+    "ru": "Способ постановки транспортного средства на стоянку"
+   },
+   "sourceImage": "https://ptest.uz/images/road-signs/7.6.7.webp",
+   "image": "https://pub-d085e4f7392c4a4f81a94c22e67dd72f.r2.dev/images/1797615103828-3lxq7q9j.webp"
+  },
+  {
+   "code": "7.6.8",
+   "group": "additional",
+   "order": 38,
+   "name": {
+    "uz_latn": "Transport vositasini toʻxtab turish joyiga qoʻyish usuli",
+    "uz_cyrl": "Транспорт воситасини тўхтаб туриш жойига қўйиш усули",
+    "ru": "Способ постановки транспортного средства на стоянку"
+   },
+   "sourceImage": "https://ptest.uz/images/road-signs/7.6.8.webp",
+   "image": "https://pub-d085e4f7392c4a4f81a94c22e67dd72f.r2.dev/images/1797615106384-eh8391f2.webp"
+  },
+  {
+   "code": "7.6.9",
+   "group": "additional",
+   "order": 39,
+   "name": {
+    "uz_latn": "Transport vositasini toʻxtab turish joyiga qoʻyish usuli",
+    "uz_cyrl": "Транспорт воситасини тўхтаб туриш жойига қўйиш усули",
+    "ru": "Способ постановки транспортного средства на стоянку"
+   },
+   "sourceImage": "https://ptest.uz/images/road-signs/7.6.9.webp",
+   "image": "https://pub-d085e4f7392c4a4f81a94c22e67dd72f.r2.dev/images/1797615106608-1fydpsjw.webp"
+  },
+  {
+   "code": "7.7",
+   "group": "additional",
+   "order": 40,
+   "name": {
+    "uz_latn": "Dvigatelni ishlatmasdan toʻxtab turish joyi",
+    "uz_cyrl": "Двигателни ишлатмасдан тўхтаб туриш жойи",
+    "ru": "Стоянка с неработающим двигателем"
+   },
+   "sourceImage": "https://ptest.uz/images/road-signs/7.7.webp",
+   "image": "https://pub-d085e4f7392c4a4f81a94c22e67dd72f.r2.dev/images/1797615106642-zgree2k9.webp"
+  },
+  {
+   "code": "7.8",
+   "group": "additional",
+   "order": 41,
+   "name": {
+    "uz_latn": "Pulli xizmat koʻrsatish joyi",
+    "uz_cyrl": "Пулли хизмат кўрсатиш жойи",
+    "ru": "Платные услуги"
+   },
+   "sourceImage": "https://ptest.uz/images/road-signs/7.8.webp",
+   "image": "https://pub-d085e4f7392c4a4f81a94c22e67dd72f.r2.dev/images/1797615107100-08l3qslf.webp"
+  },
+  {
+   "code": "7.9",
+   "group": "additional",
+   "order": 42,
+   "name": {
+    "uz_latn": "Toʻxtab turish muddati cheklangan",
+    "uz_cyrl": "Тўхтаб туриш муддати чекланган",
+    "ru": "Ограничение продолжительности стоянки"
+   },
+   "sourceImage": "https://ptest.uz/images/road-signs/7.9.webp",
+   "image": "https://pub-d085e4f7392c4a4f81a94c22e67dd72f.r2.dev/images/1797615110065-ctajoq69.webp"
+  },
+  {
+   "code": "7.10",
+   "group": "additional",
+   "order": 43,
+   "name": {
+    "uz_latn": "Avtomobillarni koʻrikdan oʻtkazish joyi",
+    "uz_cyrl": "Автомобилларни кўрикдан ўтказиш жойи",
+    "ru": "Место для осмотра автомобилей"
+   },
+   "sourceImage": "https://ptest.uz/images/road-signs/7.10.webp",
+   "image": "https://pub-d085e4f7392c4a4f81a94c22e67dd72f.r2.dev/images/1797615110082-nu6urvog.webp"
+  },
+  {
+   "code": "7.11",
+   "group": "additional",
+   "order": 44,
+   "name": {
+    "uz_latn": "Ruxsat etilgan toʻla vazni cheklangan",
+    "uz_cyrl": "Рухсат этилган тўла вазни чекланган",
+    "ru": "Ограничение разрешенной максимальной массы"
+   },
+   "sourceImage": "https://ptest.uz/images/road-signs/7.11.webp",
+   "image": "https://pub-d085e4f7392c4a4f81a94c22e67dd72f.r2.dev/images/1797615109974-cicct447.webp"
+  },
+  {
+   "code": "7.12",
+   "group": "additional",
+   "order": 45,
+   "name": {
+    "uz_latn": "Xavfli yoʻl yoqasi",
+    "uz_cyrl": "Хавфли йўл ёқаси",
+    "ru": "Опасная обочина"
+   },
+   "sourceImage": "https://ptest.uz/images/road-signs/7.12.webp",
+   "image": "https://pub-d085e4f7392c4a4f81a94c22e67dd72f.r2.dev/images/1797615110312-sm3xduv7.webp"
+  },
+  {
+   "code": "7.13",
+   "group": "additional",
+   "order": 46,
+   "name": {
+    "uz_latn": "Asosiy yoʻlning yoʻnalishi",
+    "uz_cyrl": "Асосий йўлнинг йўналиши",
+    "ru": "Направление главной дороги"
+   },
+   "sourceImage": "https://ptest.uz/images/road-signs/7.13.webp",
+   "image": "https://pub-d085e4f7392c4a4f81a94c22e67dd72f.r2.dev/images/1797615112672-lzl3hdkp.webp"
+  },
+  {
+   "code": "7.14",
+   "group": "additional",
+   "order": 47,
+   "name": {
+    "uz_latn": "Harakatlanish tasmasi",
+    "uz_cyrl": "Ҳаракатланиш тасмаси",
+    "ru": "Полоса движения"
+   },
+   "sourceImage": "https://ptest.uz/images/road-signs/7.14.webp",
+   "image": "https://pub-d085e4f7392c4a4f81a94c22e67dd72f.r2.dev/images/1797615112676-iz5bxvfj.webp"
+  },
+  {
+   "code": "7.15",
+   "group": "additional",
+   "order": 48,
+   "name": {
+    "uz_latn": "Koʻzi ojiz piyodalar",
+    "uz_cyrl": "Кўзи ожиз пиёдалар",
+    "ru": "Слепые пешеходы"
+   },
+   "sourceImage": "https://ptest.uz/images/road-signs/7.15.webp",
+   "image": "https://pub-d085e4f7392c4a4f81a94c22e67dd72f.r2.dev/images/1797615112859-dq42jzs5.webp"
+  },
+  {
+   "code": "7.16",
+   "group": "additional",
+   "order": 49,
+   "name": {
+    "uz_latn": "Nam qoplama",
+    "uz_cyrl": "Нам қоплама",
+    "ru": "Влажное покрытие"
+   },
+   "sourceImage": "https://ptest.uz/images/road-signs/7.16.webp",
+   "image": "https://pub-d085e4f7392c4a4f81a94c22e67dd72f.r2.dev/images/1797615112945-l05ue5kv.webp"
+  },
+  {
+   "code": "7.17",
+   "group": "additional",
+   "order": 50,
+   "name": {
+    "uz_latn": "Nogironlar",
+    "uz_cyrl": "Ногиронлар",
+    "ru": "Инвалиды"
+   },
+   "sourceImage": "https://ptest.uz/images/road-signs/7.17.webp",
+   "image": "https://pub-d085e4f7392c4a4f81a94c22e67dd72f.r2.dev/images/1797615116248-px630n5g.webp"
+  },
+  {
+   "code": "7.18",
+   "group": "additional",
+   "order": 51,
+   "name": {
+    "uz_latn": "Nogironlar mustasno",
+    "uz_cyrl": "Ногиронлар мустасно",
+    "ru": "Кроме инвалидов"
+   },
+   "sourceImage": "https://ptest.uz/images/road-signs/7.18.webp",
+   "image": "https://pub-d085e4f7392c4a4f81a94c22e67dd72f.r2.dev/images/1797615115853-yi25fghk.webp"
+  },
+  {
+   "code": "7.19",
+   "group": "additional",
+   "order": 52,
+   "name": {
+    "uz_latn": "Foto va video qayd etish",
+    "uz_cyrl": "Фото ва видео қайд этиш",
+    "ru": "Фото- и видеофиксация"
+   },
+   "sourceImage": "https://ptest.uz/images/road-signs/7.19.webp",
+   "image": "https://pub-d085e4f7392c4a4f81a94c22e67dd72f.r2.dev/images/1797615116246-nsf8qbf3.webp"
+  },
+  {
+   "code": "7.20",
+   "group": "additional",
+   "order": 53,
+   "name": {
+    "uz_latn": "Xavfli yuk toifasi",
+    "uz_cyrl": "Хавфли юк тоифаси",
+    "ru": "Класс опасного груза"
+   },
+   "sourceImage": "https://ptest.uz/images/road-signs/7.20.webp",
+   "image": "https://pub-d085e4f7392c4a4f81a94c22e67dd72f.r2.dev/images/1797615115851-02n6ut8r.webp"
+  },
+  {
+   "code": "7.21",
+   "group": "additional",
+   "order": 54,
+   "name": {
+    "uz_latn": "Evakuator ishlamoqda",
+    "uz_cyrl": "Эвакуатор ишламоқда",
+    "ru": "Работает эвакуатор"
+   },
+   "sourceImage": "https://ptest.uz/images/road-signs/7.21.webp",
+   "image": "https://pub-d085e4f7392c4a4f81a94c22e67dd72f.r2.dev/images/1797615119156-rqcv3cnw.webp"
+  },
+  {
+   "code": "7.22.1",
+   "group": "additional",
+   "order": 55,
+   "name": {
+    "uz_latn": "Toʻsiq",
+    "uz_cyrl": "Тўсиқ",
+    "ru": "Препятствие"
+   },
+   "sourceImage": "https://ptest.uz/images/road-signs/7.22.1.webp",
+   "image": "https://pub-d085e4f7392c4a4f81a94c22e67dd72f.r2.dev/images/1797615119445-lg152vzy.webp"
+  },
+  {
+   "code": "7.22.2",
+   "group": "additional",
+   "order": 56,
+   "name": {
+    "uz_latn": "Toʻsiq",
+    "uz_cyrl": "Тўсиқ",
+    "ru": "Препятствие"
+   },
+   "sourceImage": "https://ptest.uz/images/road-signs/7.22.2.webp",
+   "image": "https://pub-d085e4f7392c4a4f81a94c22e67dd72f.r2.dev/images/1797615119446-4cj92avw.webp"
+  },
+  {
+   "code": "7.22.3",
+   "group": "additional",
+   "order": 57,
+   "name": {
+    "uz_latn": "Toʻsiq",
+    "uz_cyrl": "Тўсиқ",
+    "ru": "Препятствие"
+   },
+   "sourceImage": "https://ptest.uz/images/road-signs/7.22.3.webp",
+   "image": "https://pub-d085e4f7392c4a4f81a94c22e67dd72f.r2.dev/images/1797615119534-xk6a3rtc.webp"
+  },
+  {
+   "code": "7.23",
+   "group": "additional",
+   "order": 58,
+   "name": {
+    "uz_latn": "Navbat bilan oʻtish",
+    "uz_cyrl": "Навбат билан ўтиш",
+    "ru": "Поочередной проезд"
+   },
+   "sourceImage": "https://ptest.uz/images/road-signs/7.23.webp",
+   "image": "https://pub-d085e4f7392c4a4f81a94c22e67dd72f.r2.dev/images/1797615122720-ttdh8bw4.webp"
+  },
+  {
+   "code": "7.24",
+   "group": "additional",
+   "order": 59,
+   "name": {
+    "uz_latn": "Transport vositasining davlat raqami",
+    "uz_cyrl": "Транспорт воситасининг давлат рақами",
+    "ru": "Государственный номер транспортного средства"
+   },
+   "sourceImage": "https://ptest.uz/images/road-signs/7.24.webp",
+   "image": "https://pub-d085e4f7392c4a4f81a94c22e67dd72f.r2.dev/images/1797615122693-nst7126v.webp"
+  },
+  {
+   "code": "7.25",
+   "group": "additional",
+   "order": 60,
+   "name": {
+    "uz_latn": "Faqat xizmat avtomobillari",
+    "uz_cyrl": "Фақат хизмат автомобиллари",
+    "ru": "Только служебные автомобили"
+   },
+   "sourceImage": "https://ptest.uz/images/road-signs/7.25.webp",
+   "image": "https://pub-d085e4f7392c4a4f81a94c22e67dd72f.r2.dev/images/1797615122692-9bt4su6k.webp"
+  },
+  {
+   "code": "7.26",
+   "group": "additional",
+   "order": 61,
+   "name": {
+    "uz_latn": "Sunʼiy notekislik",
+    "uz_cyrl": "Сунъий нотекислик",
+    "ru": "Искусственная неровность"
+   },
+   "sourceImage": "https://ptest.uz/images/road-signs/7.26.webp",
+   "image": "https://pub-d085e4f7392c4a4f81a94c22e67dd72f.r2.dev/images/1797615123588-irdw83ey.webp"
+  }
+ ]
+}
