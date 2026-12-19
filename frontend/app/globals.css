@@ -7819,3 +7819,537 @@ a.authTelegramBtn {
     position: static;
   }
 }
+
+/* Bosh sahifa: "Nazariya" bo'limi — kichik kartochkalar (ptest uslubida) */
+.homeTheory {
+  margin-top: 18px;
+}
+
+.homeSectionTitle {
+  margin: 0 0 8px;
+  font-size: 15px;
+  font-weight: 800;
+  color: var(--muted);
+}
+
+.theoryGrid {
+  display: grid;
+  grid-template-columns: repeat(5, minmax(0, 1fr));
+  gap: 10px;
+}
+
+.theoryCard {
+  display: grid;
+  justify-items: center;
+  align-content: center;
+  gap: 8px;
+  min-height: 84px;
+  padding: 12px 8px;
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  background: var(--panel);
+  color: var(--text);
+  font-weight: 750;
+  font-size: 14px;
+  text-align: center;
+  cursor: pointer;
+  transition: border-color 0.15s ease, transform 0.15s ease;
+}
+
+.theoryCard:hover {
+  border-color: color-mix(in srgb, var(--primary) 60%, var(--border));
+  transform: translateY(-1px);
+}
+
+.theoryCard .lucide {
+  width: 22px;
+  height: 22px;
+}
+
+.theoryCard[data-page="road-signs"] .lucide {
+  color: #f43f5e;
+}
+
+@media (max-width: 859px) {
+  .theoryGrid {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+  }
+}
+
+/* Yo'l belgilari: rejimlar (Ko'rish / Yodlash / Mini-test) */
+.roadSignsHeader {
+  display: grid;
+  grid-template-columns: auto 1fr auto;
+  align-items: center;
+  gap: 12px;
+}
+
+.roadSignsHeaderTitle {
+  text-align: right;
+}
+
+.roadSignsModes {
+  justify-self: center;
+  display: inline-flex;
+  gap: 2px;
+  padding: 3px;
+  border: 1px solid var(--border);
+  border-radius: 10px;
+  background: var(--panel);
+}
+
+.roadSignsMode {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 6px;
+  height: 34px;
+  padding: 0 14px;
+  border: 0;
+  border-radius: 8px;
+  background: transparent;
+  color: var(--muted);
+  font-weight: 800;
+  font-size: 13px;
+  white-space: nowrap;
+  cursor: pointer;
+}
+
+.roadSignsMode .lucide {
+  width: 16px;
+  height: 16px;
+}
+
+.roadSignsMode.active {
+  color: #fff;
+  background: linear-gradient(135deg, #f43f5e, #fb923c);
+  box-shadow: 0 4px 14px -6px rgba(244, 63, 94, 0.8);
+}
+
+/* Tor ekranda: orqaga + sarlavha bir qatorda, rejimlar ostida to'liq kenglikda */
+@media (max-width: 720px) {
+  .roadSignsHeader {
+    grid-template-columns: auto 1fr;
+  }
+  .roadSignsModes {
+    grid-column: 1 / -1;
+    grid-row: 2;
+    justify-self: stretch;
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+  }
+}
+
+.roadSignsMemorizeBar {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+  font-size: 13px;
+}
+
+.roadSignsMemorizeActions {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  flex-wrap: wrap;
+}
+
+.roadSignsMemorizeCount {
+  font-weight: 800;
+  margin-right: 4px;
+}
+
+.roadSignCard.memoClosed {
+  border-style: dashed;
+}
+
+.roadSignNameHidden {
+  background: repeating-linear-gradient(135deg, color-mix(in srgb, var(--muted) 14%, transparent) 0 6px, transparent 6px 12px);
+  border-radius: 4px;
+  min-height: 2.6em;
+}
+
+.roadSignCard.memoClosed .roadSignNameHidden {
+  color: var(--muted);
+  font-size: 11px;
+  font-weight: 700;
+  display: grid;
+  place-items: center;
+  text-align: center;
+}
+
+.roadSignCard.memoOpen {
+  border-color: color-mix(in srgb, var(--ok) 55%, var(--border));
+}
+
+/* Mini-test */
+.signQuizSetup,
+.signQuizResult,
+.signQuiz {
+  margin-top: 14px;
+  padding: 18px;
+  display: grid;
+  gap: 16px;
+  max-width: 760px;
+  margin-left: auto;
+  margin-right: auto;
+}
+
+.signQuizSetup {
+  justify-items: center;
+  text-align: center;
+}
+
+.signQuizSetupIcon {
+  display: grid;
+  place-items: center;
+  width: 64px;
+  height: 64px;
+  border-radius: 50%;
+  color: #fff;
+  background: linear-gradient(135deg, #f43f5e, #fb923c);
+}
+
+.signQuizSetupIcon .lucide {
+  width: 30px;
+  height: 30px;
+}
+
+.signQuizIntro {
+  margin: 0;
+  color: var(--muted);
+  max-width: 520px;
+  line-height: 1.5;
+}
+
+.signQuizField {
+  display: grid;
+  gap: 8px;
+  width: 100%;
+}
+
+.signQuizLabel {
+  font-size: 13px;
+  font-weight: 800;
+  color: var(--muted);
+}
+
+.signQuizChips {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 6px;
+}
+
+.signQuizChip {
+  padding: 8px 12px;
+  border: 1px solid var(--border);
+  border-radius: 999px;
+  background: var(--panel2);
+  color: var(--text);
+  font-weight: 700;
+  font-size: 13px;
+  cursor: pointer;
+}
+
+.signQuizChip span {
+  opacity: 0.6;
+  font-size: 11px;
+  margin-left: 2px;
+}
+
+.signQuizChip.active {
+  border-color: #f43f5e;
+  background: color-mix(in srgb, #f43f5e 22%, var(--panel2));
+}
+
+.signQuizStart {
+  min-width: 220px;
+  height: 46px;
+  font-size: 16px;
+}
+
+.signQuizTop {
+  display: grid;
+  grid-template-columns: auto 1fr auto auto;
+  align-items: center;
+  gap: 10px;
+}
+
+.signQuizCounter {
+  font-weight: 800;
+}
+
+.signQuizBar {
+  height: 8px;
+  border-radius: 999px;
+  background: var(--panel2);
+  overflow: hidden;
+}
+
+.signQuizBar span {
+  display: block;
+  height: 100%;
+  border-radius: inherit;
+  background: linear-gradient(90deg, #f43f5e, #fb923c);
+  transition: width 0.25s ease;
+}
+
+.signQuizOk {
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+  color: var(--ok);
+  font-weight: 800;
+}
+
+.signQuizPrompt {
+  text-align: center;
+  font-size: 18px;
+  font-weight: 800;
+}
+
+.signQuizNamePrompt {
+  text-align: center;
+  font-size: 20px;
+  font-weight: 800;
+  color: #fb923c;
+  margin-top: -8px;
+}
+
+.signQuizHero {
+  justify-self: center;
+  display: grid;
+  place-items: center;
+  width: min(200px, 52vw);
+  aspect-ratio: 1 / 1;
+  border-radius: 16px;
+  background: #fff;
+}
+
+.signQuizHero img {
+  width: 86%;
+  height: 86%;
+  object-fit: contain;
+}
+
+.signQuizOptions {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 8px;
+}
+
+.signQuizOption {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  min-height: 56px;
+  padding: 10px 12px;
+  border: 1px solid var(--border);
+  border-radius: 12px;
+  background: var(--panel2);
+  color: var(--text);
+  font-weight: 700;
+  text-align: left;
+  cursor: pointer;
+  transition: border-color 0.15s ease, background 0.15s ease;
+}
+
+.signQuizOption:not(:disabled):hover,
+.signQuizImageOption:not(:disabled):hover {
+  border-color: #fb923c;
+}
+
+.signQuizKey {
+  flex: 0 0 auto;
+  display: grid;
+  place-items: center;
+  width: 26px;
+  height: 26px;
+  border-radius: 8px;
+  background: color-mix(in srgb, var(--muted) 16%, transparent);
+  font-size: 13px;
+  font-weight: 800;
+}
+
+.signQuizOption.correct,
+.signQuizImageOption.correct {
+  border-color: var(--ok);
+  background: color-mix(in srgb, var(--ok) 20%, var(--panel2));
+}
+
+.signQuizOption.wrong,
+.signQuizImageOption.wrong {
+  border-color: var(--bad);
+  background: color-mix(in srgb, var(--bad) 20%, var(--panel2));
+}
+
+.signQuizOption.dim,
+.signQuizImageOption.dim {
+  opacity: 0.55;
+}
+
+.signQuizImageOptions {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 10px;
+}
+
+.signQuizImageOption {
+  position: relative;
+  display: grid;
+  place-items: center;
+  aspect-ratio: 1 / 1;
+  overflow: hidden;
+  border: 2px solid var(--border);
+  border-radius: 14px;
+  background: #fff;
+  cursor: pointer;
+}
+
+.signQuizImageOption img {
+  position: absolute;
+  inset: 12px;
+  width: calc(100% - 24px);
+  height: calc(100% - 24px);
+  object-fit: contain;
+}
+
+.signQuizImageOption .signQuizKey {
+  position: absolute;
+  z-index: 1;
+  top: 6px;
+  left: 6px;
+  color: #0f172a;
+  background: rgba(15, 23, 42, 0.1);
+}
+
+.signQuizImageOption.correct,
+.signQuizImageOption.wrong {
+  background: #fff;
+  border-width: 3px;
+}
+
+.signQuizImageCaption {
+  position: absolute;
+  bottom: 4px;
+  right: 6px;
+  font-size: 11px;
+  font-weight: 800;
+  color: #0f172a;
+}
+
+.signQuizFooter {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+  flex-wrap: wrap;
+}
+
+.signQuizVerdict {
+  font-weight: 800;
+}
+
+.signQuizVerdict.ok {
+  color: var(--ok);
+}
+
+.signQuizVerdict.bad {
+  color: var(--bad);
+}
+
+.signQuizHint {
+  font-size: 12px;
+}
+
+.signQuizResult {
+  justify-items: center;
+  text-align: center;
+}
+
+.signQuizScoreRing {
+  display: grid;
+  place-items: center;
+  width: 132px;
+  height: 132px;
+  border-radius: 50%;
+  background: conic-gradient(#f43f5e 0, #fb923c var(--p), var(--panel2) var(--p));
+}
+
+.signQuizScoreRing span {
+  display: grid;
+  place-items: center;
+  width: 104px;
+  height: 104px;
+  border-radius: 50%;
+  background: var(--panel);
+  font-size: 28px;
+  font-weight: 900;
+}
+
+.signQuizScoreText {
+  font-size: 20px;
+  font-weight: 800;
+}
+
+.signQuizResultActions {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 8px;
+}
+
+.signQuizMistakes {
+  width: 100%;
+  display: grid;
+  gap: 8px;
+  text-align: left;
+}
+
+.signQuizMistakeList {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(220px, 1fr));
+  gap: 8px;
+}
+
+.signQuizMistake {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding: 6px;
+  border: 1px solid var(--border);
+  border-radius: 10px;
+  background: var(--panel2);
+  font-size: 13px;
+}
+
+.signQuizMistakeImg {
+  flex: 0 0 auto;
+  display: grid;
+  place-items: center;
+  width: 48px;
+  height: 48px;
+  border-radius: 8px;
+  background: #fff;
+}
+
+.signQuizMistakeImg img {
+  width: 88%;
+  height: 88%;
+  object-fit: contain;
+}
+
+@media (max-width: 600px) {
+  .signQuizOptions {
+    grid-template-columns: 1fr;
+  }
+  .signQuizImageOptions {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+  .roadSignsMode span {
+    font-size: 13px;
+  }
+}

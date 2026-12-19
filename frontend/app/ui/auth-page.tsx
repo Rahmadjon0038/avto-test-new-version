@@ -17,7 +17,8 @@ import {
   Send,
   Tickets,
   Video,
-  X
+  X,
+  TriangleAlert
 } from "lucide-react";
 import Link from "next/link";
 import { useMutation } from "@tanstack/react-query";
@@ -371,6 +372,15 @@ export default function AuthPage() {
                     desc={t("home.videosDesc")}
                     onSelect={() => openAuthWithRedirect("login", "/app/page/videos")}
                   />
+                </div>
+              </div>
+
+              <div className="homeTheory">
+                <div className="theoryGrid">
+                  <button className="theoryCard" data-page="road-signs" type="button" onClick={() => openAuthWithRedirect("login", "/app/page/road-signs")}>
+                    <TriangleAlert className="lucide" aria-hidden="true" />
+                    <span>{t("home.roadSignsTitle")}</span>
+                  </button>
                 </div>
               </div>
             </section>

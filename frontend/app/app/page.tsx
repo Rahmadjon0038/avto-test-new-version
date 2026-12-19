@@ -38,6 +38,7 @@ function MenuItem({
 }
 
 export default function AppHome() {
+  const router = useRouter();
   const { t } = useSiteLanguage();
   return (
     <section className="view">
@@ -52,7 +53,6 @@ export default function AppHome() {
         <MenuItem page="mistakes" icon={<X className="lucide" />} title={t("home.mistakesTitle")} desc={t("home.mistakesDesc")} href="/app/page/mistakes" />
         <MenuItem page="answers" icon={<BookOpen className="lucide" />} title={t("home.answersTitle")} desc={t("home.answersDesc")} href="/app/page/answers" />
         <MenuItem page="exam" icon={<CheckCheck className="lucide" />} title={t("home.examTitle")} desc={t("home.examDesc")} href="/app/page/exam" />
-        <MenuItem page="road-signs" icon={<TriangleAlert className="lucide" />} title={t("home.roadSignsTitle")} desc={t("home.roadSignsDesc")} href="/app/page/road-signs" />
       </div>
 
       <div className="homeSoonBlock">
@@ -73,6 +73,15 @@ export default function AppHome() {
             href="/app/page/videos"
             comingSoon={false}
           />
+        </div>
+      </div>
+
+      <div className="homeTheory">
+        <div className="theoryGrid">
+          <button className="theoryCard" data-page="road-signs" type="button" onClick={() => router.push("/app/page/road-signs")}>
+            <TriangleAlert className="lucide" aria-hidden="true" />
+            <span>{t("home.roadSignsTitle")}</span>
+          </button>
         </div>
       </div>
     </section>
