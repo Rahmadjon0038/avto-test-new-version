@@ -61,9 +61,105 @@
       }
     },
     {
+      "id": "e330b65b-c15e-4f52-99d4-927bb4b2d9f5",
+      "questionId": "e330b65b-c15e-4f52-99d4-927bb4b2d9f5",
+      "order": 2,
+      "topicId": 0,
+      "topicSlug": "",
+      "topicTitle": "",
+      "questionIndex": 0,
+      "text": "Qaysi rasmdagi avtomobil haydovchisiga to'g'riga harakatlanishga ruxsat etilgan?",
+      "image": "",
+      "audio": "",
+      "options": [
+        "1-rasmdagi avtomobil haydovchisiga",
+        "2-rasmdagi avtomobil haydovchisiga",
+        "Har ikki rasmdagi avtomobil haydovchisiga ruxsat etilgan",
+        "Har ikki rasmdagi avtomobil haydovchisiga taqiqlangan"
+      ],
+      "correctIndex": 0,
+      "explanation": "",
+      "i18n": {
+        "uz_latn": {
+          "text": "Qaysi rasmdagi avtomobil haydovchisiga to'g'riga harakatlanishga ruxsat etilgan?",
+          "options": [
+            "1-rasmdagi avtomobil haydovchisiga",
+            "2-rasmdagi avtomobil haydovchisiga",
+            "Har ikki rasmdagi avtomobil haydovchisiga ruxsat etilgan",
+            "Har ikki rasmdagi avtomobil haydovchisiga taqiqlangan"
+          ],
+          "explanation": ""
+        },
+        "uz_cyrl": {
+          "text": "Қайси расмдаги автомобиль ҳайдовчисига тўғрига ҳаракатланишга рухсат этилган?",
+          "options": [
+            "1-расмдаги автомобиль ҳайдовчисига",
+            "2-расмдаги автомобиль ҳайдовчисига",
+            "Ҳар икки расмдаги автомобиль ҳайдовчисига рухсат этилган",
+            "Ҳар икки расмдаги автомобиль ҳайдовчисига тақиқланган"
+          ],
+          "explanation": ""
+        },
+        "ru": {
+          "text": "Водителю автомобиля на каком рисунке разрешено движение прямо?",
+          "options": [
+            "Водителю автомобиля на 1-м рисунке",
+            "Водителю автомобиля на 2-м рисунке",
+            "Водителям автомобилей на обоих рисунках разрешено",
+            "Водителям автомобилей на обоих рисунках запрещено"
+          ],
+          "explanation": ""
+        }
+      }
+    },
+    {
+      "id": "68939133-6fcf-4e11-91e9-9dec5ee5a24e",
+      "questionId": "68939133-6fcf-4e11-91e9-9dec5ee5a24e",
+      "order": 3,
+      "topicId": 0,
+      "topicSlug": "",
+      "topicTitle": "",
+      "questionIndex": 0,
+      "text": "Maxsus avtomatlashtirilgan foto va video qayd etish texnika vositalari orqali yo'l harakati qoidalari buzilganligi qayd etilgan taqdirda, huquqbuzarlikning takroriyligi hisobga olinadimi?",
+      "image": "",
+      "audio": "",
+      "options": [
+        "Hisobga olinmaydi",
+        "Hisobga olinadi"
+      ],
+      "correctIndex": 0,
+      "explanation": "",
+      "i18n": {
+        "uz_latn": {
+          "text": "Maxsus avtomatlashtirilgan foto va video qayd etish texnika vositalari orqali yo'l harakati qoidalari buzilganligi qayd etilgan taqdirda, huquqbuzarlikning takroriyligi hisobga olinadimi?",
+          "options": [
+            "Hisobga olinmaydi",
+            "Hisobga olinadi"
+          ],
+          "explanation": ""
+        },
+        "uz_cyrl": {
+          "text": "Махсус автоматлаштирилган фото ва видео қайд этиш техника воситалари орқали йўл ҳаракати қоидалари бузилганлиги қайд этилган тақдирда, ҳуқуқбузарликнинг такрорийлиги ҳисобга олинадими?",
+          "options": [
+            "Ҳисобга олинмайди",
+            "Ҳисобга олинади"
+          ],
+          "explanation": ""
+        },
+        "ru": {
+          "text": "Учитывается ли повторность правонарушения, если нарушение правил дорожного движения зафиксировано специальными автоматическими техническими средствами фото- и видеофиксации?",
+          "options": [
+            "Не учитывается",
+            "Учитывается"
+          ],
+          "explanation": ""
+        }
+      }
+    },
+    {
       "id": "ac06f2de-5b6f-4a52-9416-51bb05e1dc78",
       "questionId": "ac06f2de-5b6f-4a52-9416-51bb05e1dc78",
-      "order": 2,
+      "order": 4,
       "topicId": 0,
       "topicSlug": "",
       "topicTitle": "",
@@ -115,7 +211,7 @@
     {
       "id": "4d829937-8a67-4ff3-8a9e-c31adb4b49b2",
       "questionId": "4d829937-8a67-4ff3-8a9e-c31adb4b49b2",
-      "order": 3,
+      "order": 5,
       "topicId": 0,
       "topicSlug": "",
       "topicTitle": "",
@@ -165,9 +261,61 @@
       }
     },
     {
+      "id": "9657e067-cf4e-4fbd-b4fc-7679f1a97951",
+      "questionId": "9657e067-cf4e-4fbd-b4fc-7679f1a97951",
+      "order": 6,
+      "topicId": 0,
+      "topicSlug": "",
+      "topicTitle": "",
+      "questionIndex": 0,
+      "text": "YPX xodimi qaysi holatda haydovchidan transport vositasidan tushishini talab qilishi mumkin?",
+      "image": "",
+      "audio": "",
+      "options": [
+        "Haydovchi haydovchilik guvohnomasini ko'rsatishni istamasa",
+        "Sanab o'tilgan barcha hollarda",
+        "Haydovchi yo'l harakati qoidasini buzgan bo'lsa",
+        "Haydovchining mast holatda transport vositasini boshqarayotganligini ko'rsatuvchi yetarli asoslar mavjud bo'lsa"
+      ],
+      "correctIndex": 3,
+      "explanation": "",
+      "i18n": {
+        "uz_latn": {
+          "text": "YPX xodimi qaysi holatda haydovchidan transport vositasidan tushishini talab qilishi mumkin?",
+          "options": [
+            "Haydovchi haydovchilik guvohnomasini ko'rsatishni istamasa",
+            "Sanab o'tilgan barcha hollarda",
+            "Haydovchi yo'l harakati qoidasini buzgan bo'lsa",
+            "Haydovchining mast holatda transport vositasini boshqarayotganligini ko'rsatuvchi yetarli asoslar mavjud bo'lsa"
+          ],
+          "explanation": ""
+        },
+        "uz_cyrl": {
+          "text": "ЙПХ ходими қайси ҳолатда ҳайдовчидан транспорт воситасидан тушишини талаб қилиши мумкин?",
+          "options": [
+            "Ҳайдовчи ҳайдовчилик гувоҳномасини кўрсатишни истамаса",
+            "Санаб ўтилган барча ҳолларда",
+            "Ҳайдовчи йўл ҳаракати қоидасини бузган бўлса",
+            "Ҳайдовчининг маст ҳолатда транспорт воситасини бошқараётганлигини кўрсатувчи етарли асослар мавжуд бўлса"
+          ],
+          "explanation": ""
+        },
+        "ru": {
+          "text": "В каком случае сотрудник ДПС может потребовать от водителя выйти из транспортного средства?",
+          "options": [
+            "Если водитель не желает предъявить водительское удостоверение",
+            "Во всех перечисленных случаях",
+            "Если водитель нарушил правила дорожного движения",
+            "Если имеются достаточные основания полагать, что водитель управляет транспортным средством в состоянии опьянения"
+          ],
+          "explanation": ""
+        }
+      }
+    },
+    {
       "id": "74b9392b-e144-4c15-90a3-6388838dcf8a",
       "questionId": "74b9392b-e144-4c15-90a3-6388838dcf8a",
-      "order": 4,
+      "order": 7,
       "topicId": 0,
       "topicSlug": "",
       "topicTitle": "",
@@ -215,7 +363,7 @@
     {
       "id": "74237374-ac8b-4b37-aa15-3ed0bb42f2b8",
       "questionId": "74237374-ac8b-4b37-aa15-3ed0bb42f2b8",
-      "order": 5,
+      "order": 8,
       "topicId": 0,
       "topicSlug": "",
       "topicTitle": "",
@@ -263,7 +411,7 @@
     {
       "id": "46c87b01-e7ad-408a-85af-b794c4028ad7",
       "questionId": "46c87b01-e7ad-408a-85af-b794c4028ad7",
-      "order": 6,
+      "order": 9,
       "topicId": 0,
       "topicSlug": "",
       "topicTitle": "",
@@ -313,9 +461,57 @@
       }
     },
     {
+      "id": "268d916e-55b9-4238-9690-31e95b11ae82",
+      "questionId": "268d916e-55b9-4238-9690-31e95b11ae82",
+      "order": 10,
+      "topicId": 0,
+      "topicSlug": "",
+      "topicTitle": "",
+      "questionIndex": 0,
+      "text": "Qaysi transport vositasi qayta tizilishda imtiyozga ega?",
+      "image": "",
+      "audio": "",
+      "options": [
+        "Oq",
+        "Qizil",
+        "O'zaro kelishgan holda"
+      ],
+      "correctIndex": 1,
+      "explanation": "",
+      "i18n": {
+        "uz_latn": {
+          "text": "Qaysi transport vositasi qayta tizilishda imtiyozga ega?",
+          "options": [
+            "Oq",
+            "Qizil",
+            "O'zaro kelishgan holda"
+          ],
+          "explanation": ""
+        },
+        "uz_cyrl": {
+          "text": "Қайси транспорт воситаси қайта тизилишда имтиёзга эга?",
+          "options": [
+            "Оқ",
+            "Қизил",
+            "Ўзаро келишган ҳолда"
+          ],
+          "explanation": ""
+        },
+        "ru": {
+          "text": "Какое транспортное средство имеет преимущество при перестроении?",
+          "options": [
+            "Белое",
+            "Красное",
+            "По взаимной договорённости"
+          ],
+          "explanation": ""
+        }
+      }
+    },
+    {
       "id": "04b0bddd-5ff5-4d63-8db7-bbdeadd07538",
       "questionId": "04b0bddd-5ff5-4d63-8db7-bbdeadd07538",
-      "order": 7,
+      "order": 11,
       "topicId": 0,
       "topicSlug": "",
       "topicTitle": "",
@@ -363,7 +559,7 @@
     {
       "id": "3f9dd3d9-733e-42ee-ad88-0c417b360c51",
       "questionId": "3f9dd3d9-733e-42ee-ad88-0c417b360c51",
-      "order": 8,
+      "order": 12,
       "topicId": 0,
       "topicSlug": "",
       "topicTitle": "",
@@ -415,7 +611,7 @@
     {
       "id": "d1973950-8c7f-45d8-bf7d-1bff5c07885c",
       "questionId": "d1973950-8c7f-45d8-bf7d-1bff5c07885c",
-      "order": 9,
+      "order": 13,
       "topicId": 0,
       "topicSlug": "",
       "topicTitle": "",
@@ -467,7 +663,7 @@
     {
       "id": "d71c32e5-79b8-449d-957e-1554abbb624b",
       "questionId": "d71c32e5-79b8-449d-957e-1554abbb624b",
-      "order": 10,
+      "order": 14,
       "topicId": 0,
       "topicSlug": "",
       "topicTitle": "",
@@ -513,9 +709,109 @@
       }
     },
     {
+      "id": "ad8a4b18-b226-4cd3-88bd-3a955e91f816",
+      "questionId": "ad8a4b18-b226-4cd3-88bd-3a955e91f816",
+      "order": 15,
+      "topicId": 0,
+      "topicSlug": "",
+      "topicTitle": "",
+      "questionIndex": 0,
+      "text": "Quyidagi qaysi sidirg'a chiziqlarini bosib o'tish mumkin?",
+      "image": "",
+      "audio": "",
+      "options": [
+        "Avtomagistralda majburiy to'xtaganda qatnov qismining chetini bildiruvchi sidirg'a chizig'ini",
+        "Qatnov qismini tasmalarga ajratuvchi sidirg'a chiziqni",
+        "1.1, 1.3 yo'l chiziqlarini",
+        "1.3 yo'l chizig'ini"
+      ],
+      "correctIndex": 0,
+      "explanation": "",
+      "i18n": {
+        "uz_latn": {
+          "text": "Quyidagi qaysi sidirg'a chiziqlarini bosib o'tish mumkin?",
+          "options": [
+            "Avtomagistralda majburiy to'xtaganda qatnov qismining chetini bildiruvchi sidirg'a chizig'ini",
+            "Qatnov qismini tasmalarga ajratuvchi sidirg'a chiziqni",
+            "1.1, 1.3 yo'l chiziqlarini",
+            "1.3 yo'l chizig'ini"
+          ],
+          "explanation": ""
+        },
+        "uz_cyrl": {
+          "text": "Қуйидаги қайси сидирға чизиқларини босиб ўтиш мумкин?",
+          "options": [
+            "Автомагистралда мажбурий тўхтаганда қатнов қисмининг четини билдирувчи сидирға чизиғини",
+            "Қатнов қисмини тасмаларга ажратувчи сидирға чизиқни",
+            "1.1, 1.3 йўл чизиқларини",
+            "1.3 йўл чизиғини"
+          ],
+          "explanation": ""
+        },
+        "ru": {
+          "text": "Какую из указанных сплошных линий разметки разрешается пересекать?",
+          "options": [
+            "Сплошную линию, обозначающую край проезжей части при вынужденной остановке на автомагистрали",
+            "Сплошную линию, разделяющую проезжую часть на полосы",
+            "Линии разметки 1.1, 1.3",
+            "Линию разметки 1.3"
+          ],
+          "explanation": ""
+        }
+      }
+    },
+    {
+      "id": "50515955-084d-4385-9710-c414cd080fcf",
+      "questionId": "50515955-084d-4385-9710-c414cd080fcf",
+      "order": 16,
+      "topicId": 0,
+      "topicSlug": "",
+      "topicTitle": "",
+      "questionIndex": 0,
+      "text": "Qaysi rasmdagi qizil avtomobil haydovchisi yo'l berishi kerak?",
+      "image": "",
+      "audio": "",
+      "options": [
+        "1-rasmdagi qizil avtomobil haydovchisi",
+        "2-rasmdagi qizil avtomobil haydovchisi",
+        "Har ikki rasmdagi qizil avtomobil haydovchisi"
+      ],
+      "correctIndex": 1,
+      "explanation": "",
+      "i18n": {
+        "uz_latn": {
+          "text": "Qaysi rasmdagi qizil avtomobil haydovchisi yo'l berishi kerak?",
+          "options": [
+            "1-rasmdagi qizil avtomobil haydovchisi",
+            "2-rasmdagi qizil avtomobil haydovchisi",
+            "Har ikki rasmdagi qizil avtomobil haydovchisi"
+          ],
+          "explanation": ""
+        },
+        "uz_cyrl": {
+          "text": "Қайси расмдаги қизил автомобиль ҳайдовчиси йўл бериши керак?",
+          "options": [
+            "1-расмдаги қизил автомобиль ҳайдовчиси",
+            "2-расмдаги қизил автомобиль ҳайдовчиси",
+            "Ҳар икки расмдаги қизил автомобиль ҳайдовчиси"
+          ],
+          "explanation": ""
+        },
+        "ru": {
+          "text": "Водитель красного автомобиля на каком рисунке должен уступить дорогу?",
+          "options": [
+            "Водитель красного автомобиля на 1-м рисунке",
+            "Водитель красного автомобиля на 2-м рисунке",
+            "Водители красных автомобилей на обоих рисунках"
+          ],
+          "explanation": ""
+        }
+      }
+    },
+    {
       "id": "ad7d7685-232b-417c-a67e-47b74858ec1c",
       "questionId": "ad7d7685-232b-417c-a67e-47b74858ec1c",
-      "order": 11,
+      "order": 17,
       "topicId": 0,
       "topicSlug": "",
       "topicTitle": "",
@@ -567,7 +863,7 @@
     {
       "id": "4a8f22c5-7557-49d6-b202-ec8013b3f33b",
       "questionId": "4a8f22c5-7557-49d6-b202-ec8013b3f33b",
-      "order": 12,
+      "order": 18,
       "topicId": 0,
       "topicSlug": "",
       "topicTitle": "",
@@ -619,7 +915,7 @@
     {
       "id": "78109b01-2abf-4785-86be-458689d0ecb8",
       "questionId": "78109b01-2abf-4785-86be-458689d0ecb8",
-      "order": 13,
+      "order": 19,
       "topicId": 0,
       "topicSlug": "",
       "topicTitle": "",
@@ -667,7 +963,7 @@
     {
       "id": "5860365e-521e-41e6-ad64-85ee48a21df5",
       "questionId": "5860365e-521e-41e6-ad64-85ee48a21df5",
-      "order": 14,
+      "order": 20,
       "topicId": 0,
       "topicSlug": "",
       "topicTitle": "",

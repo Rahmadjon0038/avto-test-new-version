@@ -28,7 +28,13 @@ function loadConfig(): Promise<TelegramConfig> {
 
 // "Telegram orqali kirish": bot (yoki Telegram OIDC) ochiladi, foydalanuvchi Telegramda tasdiqlaydi,
 // sayt esa natijani `state` bo'yicha so'rab (polling) kirishni yakunlaydi.
-export default function TelegramLoginButton({ onSuccess }: { onSuccess: (data: any) => void }) {
+export default function TelegramLoginButton({
+  onSuccess,
+  showDivider = true
+}: {
+  onSuccess: (data: any) => void;
+  showDivider?: boolean;
+}) {
   const { t } = useSiteLanguage();
   const [config, setConfig] = useState<TelegramConfig | null>(null);
   const [busy, setBusy] = useState(false);
@@ -131,9 +137,11 @@ export default function TelegramLoginButton({ onSuccess }: { onSuccess: (data: a
 
   return (
     <div className="authTelegramBlock">
-      <div className="authDivider">
-        <span>{t("auth.orTelegram")}</span>
-      </div>
+      {showDivider ? (
+        <div className="authDivider">
+          <span>{t("auth.orTelegram")}</span>
+        </div>
+      ) : null}
       {openUrl ? (
         <div className="authTelegramWaiting">
           <Loader2 className="lucide authTelegramSpin" aria-hidden="true" />

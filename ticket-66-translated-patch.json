@@ -1,0 +1,1001 @@
+{
+  "ticket": {
+    "id": "66",
+    "title": "Bilet №66",
+    "titleI18n": {
+      "uz_latn": "Bilet №66",
+      "uz_cyrl": "Билет №66",
+      "ru": "Билет №66"
+    },
+    "ticketNumber": 66,
+    "status": "COMPLETED",
+    "questions": [
+      {
+        "id": "5116a0b4-ff53-4456-bcf0-4da55910dbde",
+        "questionId": "5116a0b4-ff53-4456-bcf0-4da55910dbde",
+        "order": 1,
+        "topicId": 100,
+        "topicSlug": "haydovchilarning-umumiy-vazifalari",
+        "topicTitle": "Haydovchilarning umumiy vazifalari",
+        "questionIndex": 0,
+        "text": "Qaysi transport vositasi yo'l berishi kerak?",
+        "image": "https://pub-d085e4f7392c4a4f81a94c22e67dd72f.r2.dev/images/1788948536182-cotp0c7h.webp",
+        "audio": "",
+        "options": [
+          "Qizil avtomobil",
+          "Yashil avtomobil"
+        ],
+        "correctIndex": 1,
+        "explanation": "",
+        "i18n": {
+          "uz_latn": {
+            "text": "Qaysi transport vositasi yo'l berishi kerak?",
+            "image": "https://pub-d085e4f7392c4a4f81a94c22e67dd72f.r2.dev/images/1788948536182-cotp0c7h.webp",
+            "audio": "",
+            "options": [
+              "Qizil avtomobil",
+              "Yashil avtomobil"
+            ],
+            "correctIndex": 1,
+            "explanation": ""
+          },
+          "uz_cyrl": {
+            "text": "Қайси транспорт воситаси йўл бериши керак?",
+            "image": "https://pub-d085e4f7392c4a4f81a94c22e67dd72f.r2.dev/images/1788948536182-cotp0c7h.webp",
+            "audio": "",
+            "options": [
+              "Қизил автомобиль",
+              "Яшил автомобиль"
+            ],
+            "correctIndex": 1,
+            "explanation": ""
+          },
+          "ru": {
+            "text": "Какое транспортное средство должно уступить дорогу?",
+            "image": "https://pub-d085e4f7392c4a4f81a94c22e67dd72f.r2.dev/images/1788948536182-cotp0c7h.webp",
+            "audio": "",
+            "options": [
+              "Красный автомобиль",
+              "Зелёный автомобиль"
+            ],
+            "correctIndex": 1,
+            "explanation": ""
+          }
+        }
+      },
+      {
+        "id": "501fa82b-7009-45d0-a3af-baad3df56d05",
+        "questionId": "501fa82b-7009-45d0-a3af-baad3df56d05",
+        "order": 2,
+        "topicId": 0,
+        "topicSlug": "",
+        "topicTitle": "",
+        "questionIndex": 0,
+        "text": "Qatnov qismlari kesishmasi - bu ...",
+        "image": "",
+        "audio": "",
+        "options": [
+          "Yo'llarning qatnov qismlari o'zaro kesishib o'tadigan va tasavvur qilinadigan chiziqlar bilan aniqlangan hudud",
+          "Yo'llarning o'zaro bir sathda kesishadigan, tutashadigan va ayriladigan joyi",
+          "Yo'lning yonma-yon joylashgan qatnov qismlarini ajratuvchi, transport vositalari harakatlanishi yoki to'xtashi uchun mo'ljallanmagan, yo'l sathidan ko'tarilgan yoki maysazor, ariq, maxsus to'siqlar bilan ajratilgan baland qismi"
+        ],
+        "correctIndex": 0,
+        "explanation": "",
+        "i18n": {
+          "uz_latn": {
+            "text": "Qatnov qismlari kesishmasi - bu ...",
+            "image": "",
+            "audio": "",
+            "options": [
+              "Yo'llarning qatnov qismlari o'zaro kesishib o'tadigan va tasavvur qilinadigan chiziqlar bilan aniqlangan hudud",
+              "Yo'llarning o'zaro bir sathda kesishadigan, tutashadigan va ayriladigan joyi",
+              "Yo'lning yonma-yon joylashgan qatnov qismlarini ajratuvchi, transport vositalari harakatlanishi yoki to'xtashi uchun mo'ljallanmagan, yo'l sathidan ko'tarilgan yoki maysazor, ariq, maxsus to'siqlar bilan ajratilgan baland qismi"
+            ],
+            "correctIndex": 0,
+            "explanation": ""
+          },
+          "uz_cyrl": {
+            "text": "Қатнов қисмлари кесишмаси - бу ...",
+            "image": "",
+            "audio": "",
+            "options": [
+              "Йўлларнинг қатнов қисмлари ўзаро кесишиб ўтадиган ва тасаввур қилинадиган чизиқлар билан аниқланган ҳудуд",
+              "Йўлларнинг ўзаро бир сатҳда кесишадиган, туташадиган ва айриладиган жойи",
+              "Йўлнинг ёнма-ён жойлашган қатнов қисмларини ажратувчи, транспорт воситалари ҳаракатланиши ёки тўхташи учун мўлжалланмаган, йўл сатҳидан кўтарилган ёки майсазор, ариқ, махсус тўсиқлар билан ажратилган баланд қисми"
+            ],
+            "correctIndex": 0,
+            "explanation": ""
+          },
+          "ru": {
+            "text": "Пересечение проезжих частей - это ...",
+            "image": "",
+            "audio": "",
+            "options": [
+              "Область, определяемая воображаемыми линиями, соединяющими соответственно противоположные, наиболее удалённые начала закруглений проезжих частей пересекающихся дорог",
+              "Место, где дороги пересекаются, примыкают или разветвляются на одном уровне",
+              "Возвышающаяся над уровнем дороги либо отделённая газоном, арыком, специальными ограждениями часть дороги, разделяющая расположенные рядом проезжие части и не предназначенная для движения или остановки транспортных средств"
+            ],
+            "correctIndex": 0,
+            "explanation": ""
+          }
+        }
+      },
+      {
+        "id": "7a8f9872-d00e-4ab9-95e0-0e6fd132e47a",
+        "questionId": "7a8f9872-d00e-4ab9-95e0-0e6fd132e47a",
+        "order": 3,
+        "topicId": 0,
+        "topicSlug": "",
+        "topicTitle": "",
+        "questionIndex": 0,
+        "text": "Qaysi rasmda quvib o'tish taqiqlanadi?",
+        "image": "https://pub-d085e4f7392c4a4f81a94c22e67dd72f.r2.dev/images/1788948541610-6pckk05t.webp",
+        "audio": "",
+        "options": [
+          "Faqat 2",
+          "1, 2 va 3",
+          "1 va 3",
+          "2 va 3"
+        ],
+        "correctIndex": 3,
+        "explanation": "",
+        "i18n": {
+          "uz_latn": {
+            "text": "Qaysi rasmda quvib o'tish taqiqlanadi?",
+            "image": "https://pub-d085e4f7392c4a4f81a94c22e67dd72f.r2.dev/images/1788948541610-6pckk05t.webp",
+            "audio": "",
+            "options": [
+              "Faqat 2",
+              "1, 2 va 3",
+              "1 va 3",
+              "2 va 3"
+            ],
+            "correctIndex": 3,
+            "explanation": ""
+          },
+          "uz_cyrl": {
+            "text": "Қайси расмда қувиб ўтиш тақиқланади?",
+            "image": "https://pub-d085e4f7392c4a4f81a94c22e67dd72f.r2.dev/images/1788948541610-6pckk05t.webp",
+            "audio": "",
+            "options": [
+              "Фақат 2",
+              "1, 2 ва 3",
+              "1 ва 3",
+              "2 ва 3"
+            ],
+            "correctIndex": 3,
+            "explanation": ""
+          },
+          "ru": {
+            "text": "На какой картинке обгон запрещён?",
+            "image": "https://pub-d085e4f7392c4a4f81a94c22e67dd72f.r2.dev/images/1788948541610-6pckk05t.webp",
+            "audio": "",
+            "options": [
+              "Только на 2",
+              "На 1, 2 и 3",
+              "На 1 и 3",
+              "На 2 и 3"
+            ],
+            "correctIndex": 3,
+            "explanation": ""
+          }
+        }
+      },
+      {
+        "id": "843f6bc3-5e22-404e-a987-b6bfdcb71155",
+        "questionId": "843f6bc3-5e22-404e-a987-b6bfdcb71155",
+        "order": 4,
+        "topicId": 0,
+        "topicSlug": "",
+        "topicTitle": "",
+        "questionIndex": 0,
+        "text": "Ko'rsatilgan holatda \"A\" tasma bo'ylab ko'k va qizil rangli yonuvchi maxsus transport vositasi harakatlanishiga ruxsat etildimi?",
+        "image": "https://pub-d085e4f7392c4a4f81a94c22e67dd72f.r2.dev/images/1788948546335-uu0hvic6.webp",
+        "audio": "",
+        "options": [
+          "Yo'nalishli transport vositasiga xalaqit bermasa ruxsat etiladi",
+          "Taqiqlanadi",
+          "Ruxsat etiladi"
+        ],
+        "correctIndex": 2,
+        "explanation": "",
+        "i18n": {
+          "uz_latn": {
+            "text": "Ko'rsatilgan holatda \"A\" tasma bo'ylab ko'k va qizil rangli yonuvchi maxsus transport vositasi harakatlanishiga ruxsat etildimi?",
+            "image": "https://pub-d085e4f7392c4a4f81a94c22e67dd72f.r2.dev/images/1788948546335-uu0hvic6.webp",
+            "audio": "",
+            "options": [
+              "Yo'nalishli transport vositasiga xalaqit bermasa ruxsat etiladi",
+              "Taqiqlanadi",
+              "Ruxsat etiladi"
+            ],
+            "correctIndex": 2,
+            "explanation": ""
+          },
+          "uz_cyrl": {
+            "text": "Кўрсатилган ҳолатда \"А\" тасма бўйлаб кўк ва қизил рангли ёнувчи махсус транспорт воситаси ҳаракатланишига рухсат этилдими?",
+            "image": "https://pub-d085e4f7392c4a4f81a94c22e67dd72f.r2.dev/images/1788948546335-uu0hvic6.webp",
+            "audio": "",
+            "options": [
+              "Йўналишли транспорт воситасига халақит бермаса рухсат этилади",
+              "Тақиқланади",
+              "Рухсат этилади"
+            ],
+            "correctIndex": 2,
+            "explanation": ""
+          },
+          "ru": {
+            "text": "Разрешено ли в указанной ситуации движение по полосе \"А\" специального транспортного средства с включёнными синим и красным проблесковыми маячками?",
+            "image": "https://pub-d085e4f7392c4a4f81a94c22e67dd72f.r2.dev/images/1788948546335-uu0hvic6.webp",
+            "audio": "",
+            "options": [
+              "Разрешается, если это не создаёт помех маршрутному транспортному средству",
+              "Запрещается",
+              "Разрешается"
+            ],
+            "correctIndex": 2,
+            "explanation": ""
+          }
+        }
+      },
+      {
+        "id": "520d3fca-8699-4281-b0dc-965c4470693d",
+        "questionId": "520d3fca-8699-4281-b0dc-965c4470693d",
+        "order": 5,
+        "topicId": 0,
+        "topicSlug": "",
+        "topicTitle": "",
+        "questionIndex": 0,
+        "text": "Qora avtomobil qaysi transport vositasiga yo'l berishi kerak?",
+        "image": "https://pub-d085e4f7392c4a4f81a94c22e67dd72f.r2.dev/images/1788948551454-a2ib89b9.webp",
+        "audio": "",
+        "options": [
+          "Faqat ko'k avtomobilga",
+          "Hech qaysi biriga",
+          "Faqat oq avtomobilga",
+          "Har ikki avtomobilga"
+        ],
+        "correctIndex": 3,
+        "explanation": "",
+        "i18n": {
+          "uz_latn": {
+            "text": "Qora avtomobil qaysi transport vositasiga yo'l berishi kerak?",
+            "image": "https://pub-d085e4f7392c4a4f81a94c22e67dd72f.r2.dev/images/1788948551454-a2ib89b9.webp",
+            "audio": "",
+            "options": [
+              "Faqat ko'k avtomobilga",
+              "Hech qaysi biriga",
+              "Faqat oq avtomobilga",
+              "Har ikki avtomobilga"
+            ],
+            "correctIndex": 3,
+            "explanation": ""
+          },
+          "uz_cyrl": {
+            "text": "Қора автомобиль қайси транспорт воситасига йўл бериши керак?",
+            "image": "https://pub-d085e4f7392c4a4f81a94c22e67dd72f.r2.dev/images/1788948551454-a2ib89b9.webp",
+            "audio": "",
+            "options": [
+              "Фақат кўк автомобильга",
+              "Ҳеч қайси бирига",
+              "Фақат оқ автомобильга",
+              "Ҳар икки автомобильга"
+            ],
+            "correctIndex": 3,
+            "explanation": ""
+          },
+          "ru": {
+            "text": "Водителю какого транспортного средства должен уступить дорогу чёрный автомобиль?",
+            "image": "https://pub-d085e4f7392c4a4f81a94c22e67dd72f.r2.dev/images/1788948551454-a2ib89b9.webp",
+            "audio": "",
+            "options": [
+              "Только синему автомобилю",
+              "Ни одному из них",
+              "Только белому автомобилю",
+              "Обоим автомобилям"
+            ],
+            "correctIndex": 3,
+            "explanation": ""
+          }
+        }
+      },
+      {
+        "id": "f4441047-590a-4812-812f-bc1faee555df",
+        "questionId": "f4441047-590a-4812-812f-bc1faee555df",
+        "order": 6,
+        "topicId": 0,
+        "topicSlug": "",
+        "topicTitle": "",
+        "questionIndex": 0,
+        "text": "Quyidagi qaysi ta'rif N2 toifaga tegishli?",
+        "image": "",
+        "audio": "",
+        "options": [
+          "Yuk tashish uchun mo'ljallangan, eng yuqori vazni 12 t dan ortiq bo'lgan avtotransport vositalari",
+          "Yuk tashish uchun mo'ljallangan, eng yuqori vazni 3,5 t dan ortiq, lekin 12 t dan oshmaydigan avtotransport vositalari",
+          "Yuk tashish uchun mo'ljallangan, eng yuqori vazni 3,5 t dan oshmaydigan avtotransport vositalari"
+        ],
+        "correctIndex": 1,
+        "explanation": "",
+        "i18n": {
+          "uz_latn": {
+            "text": "Quyidagi qaysi ta'rif N2 toifaga tegishli?",
+            "image": "",
+            "audio": "",
+            "options": [
+              "Yuk tashish uchun mo'ljallangan, eng yuqori vazni 12 t dan ortiq bo'lgan avtotransport vositalari",
+              "Yuk tashish uchun mo'ljallangan, eng yuqori vazni 3,5 t dan ortiq, lekin 12 t dan oshmaydigan avtotransport vositalari",
+              "Yuk tashish uchun mo'ljallangan, eng yuqori vazni 3,5 t dan oshmaydigan avtotransport vositalari"
+            ],
+            "correctIndex": 1,
+            "explanation": ""
+          },
+          "uz_cyrl": {
+            "text": "Қуйидаги қайси таъриф N2 тоифага тегишли?",
+            "image": "",
+            "audio": "",
+            "options": [
+              "Юк ташиш учун мўлжалланган, энг юқори вазни 12 т дан ортиқ бўлган автотранспорт воситалари",
+              "Юк ташиш учун мўлжалланган, энг юқори вазни 3,5 т дан ортиқ, лекин 12 т дан ошмайдиган автотранспорт воситалари",
+              "Юк ташиш учун мўлжалланган, энг юқори вазни 3,5 т дан ошмайдиган автотранспорт воситалари"
+            ],
+            "correctIndex": 1,
+            "explanation": ""
+          },
+          "ru": {
+            "text": "Какое из следующих определений относится к категории N2?",
+            "image": "",
+            "audio": "",
+            "options": [
+              "Автотранспортные средства, предназначенные для перевозки грузов, максимальная масса которых превышает 12 т",
+              "Автотранспортные средства, предназначенные для перевозки грузов, максимальная масса которых превышает 3,5 т, но не превышает 12 т",
+              "Автотранспортные средства, предназначенные для перевозки грузов, максимальная масса которых не превышает 3,5 т"
+            ],
+            "correctIndex": 1,
+            "explanation": ""
+          }
+        }
+      },
+      {
+        "id": "6cbea62f-d60c-41bd-892b-37d4437a2385",
+        "questionId": "6cbea62f-d60c-41bd-892b-37d4437a2385",
+        "order": 7,
+        "topicId": 0,
+        "topicSlug": "",
+        "topicTitle": "",
+        "questionIndex": 0,
+        "text": "Ko'rsatilgan holatda avtomobil haydovchisiga orqaga harakatlanishga ruxsat etiladimi?",
+        "image": "https://pub-d085e4f7392c4a4f81a94c22e67dd72f.r2.dev/images/1788948557817-19exwen5.webp",
+        "audio": "",
+        "options": [
+          "Piyodaga xalaqit bermasa ruxsat etiladi",
+          "Taqiqlanadi",
+          "Ruxsat etiladi"
+        ],
+        "correctIndex": 1,
+        "explanation": "",
+        "i18n": {
+          "uz_latn": {
+            "text": "Ko'rsatilgan holatda avtomobil haydovchisiga orqaga harakatlanishga ruxsat etiladimi?",
+            "image": "https://pub-d085e4f7392c4a4f81a94c22e67dd72f.r2.dev/images/1788948557817-19exwen5.webp",
+            "audio": "",
+            "options": [
+              "Piyodaga xalaqit bermasa ruxsat etiladi",
+              "Taqiqlanadi",
+              "Ruxsat etiladi"
+            ],
+            "correctIndex": 1,
+            "explanation": ""
+          },
+          "uz_cyrl": {
+            "text": "Кўрсатилган ҳолатда автомобиль ҳайдовчисига орқага ҳаракатланишга рухсат этиладими?",
+            "image": "https://pub-d085e4f7392c4a4f81a94c22e67dd72f.r2.dev/images/1788948557817-19exwen5.webp",
+            "audio": "",
+            "options": [
+              "Пиёдага халақит бермаса рухсат этилади",
+              "Тақиқланади",
+              "Рухсат этилади"
+            ],
+            "correctIndex": 1,
+            "explanation": ""
+          },
+          "ru": {
+            "text": "Разрешено ли водителю автомобиля движение задним ходом в показанной ситуации?",
+            "image": "https://pub-d085e4f7392c4a4f81a94c22e67dd72f.r2.dev/images/1788948557817-19exwen5.webp",
+            "audio": "",
+            "options": [
+              "Разрешается, если это не создаёт помех пешеходу",
+              "Запрещается",
+              "Разрешается"
+            ],
+            "correctIndex": 1,
+            "explanation": ""
+          }
+        }
+      },
+      {
+        "id": "b5c1ecb5-5c53-46c8-8c9a-9b395fed5ce0",
+        "questionId": "b5c1ecb5-5c53-46c8-8c9a-9b395fed5ce0",
+        "order": 8,
+        "topicId": 0,
+        "topicSlug": "",
+        "topicTitle": "",
+        "questionIndex": 0,
+        "text": "Ko'rsatilgan holatda qaysi tomondan o'zib ketishga ruxsat etiladi?",
+        "image": "https://pub-d085e4f7392c4a4f81a94c22e67dd72f.r2.dev/images/1788948562209-y28c5yge.webp",
+        "audio": "",
+        "options": [
+          "Chap tomondan",
+          "O'ng tomondan",
+          "Istalgan tomondan"
+        ],
+        "correctIndex": 2,
+        "explanation": "",
+        "i18n": {
+          "uz_latn": {
+            "text": "Ko'rsatilgan holatda qaysi tomondan o'zib ketishga ruxsat etiladi?",
+            "image": "https://pub-d085e4f7392c4a4f81a94c22e67dd72f.r2.dev/images/1788948562209-y28c5yge.webp",
+            "audio": "",
+            "options": [
+              "Chap tomondan",
+              "O'ng tomondan",
+              "Istalgan tomondan"
+            ],
+            "correctIndex": 2,
+            "explanation": ""
+          },
+          "uz_cyrl": {
+            "text": "Кўрсатилган ҳолатда қайси томондан ўзиб кетишга рухсат этилади?",
+            "image": "https://pub-d085e4f7392c4a4f81a94c22e67dd72f.r2.dev/images/1788948562209-y28c5yge.webp",
+            "audio": "",
+            "options": [
+              "Чап томондан",
+              "Ўнг томондан",
+              "Исталган томондан"
+            ],
+            "correctIndex": 2,
+            "explanation": ""
+          },
+          "ru": {
+            "text": "С какой стороны разрешено объехать в указанной ситуации?",
+            "image": "https://pub-d085e4f7392c4a4f81a94c22e67dd72f.r2.dev/images/1788948562209-y28c5yge.webp",
+            "audio": "",
+            "options": [
+              "С левой стороны",
+              "С правой стороны",
+              "С любой стороны"
+            ],
+            "correctIndex": 2,
+            "explanation": ""
+          }
+        }
+      },
+      {
+        "id": "d993477a-de17-4a1d-8ab8-072756e73bd4",
+        "questionId": "d993477a-de17-4a1d-8ab8-072756e73bd4",
+        "order": 9,
+        "topicId": 0,
+        "topicSlug": "",
+        "topicTitle": "",
+        "questionIndex": 0,
+        "text": "Ushbu joyda qaysi avtomobil haydovchisi to'xtash qoidasini buzdi?",
+        "image": "https://pub-d085e4f7392c4a4f81a94c22e67dd72f.r2.dev/images/1788948567279-vqhdf54l.webp",
+        "audio": "",
+        "options": [
+          "Har ikkisi buzmadi",
+          "Har ikkisi buzdi",
+          "Faqat sariq avtomobil",
+          "Faqat oq avtomobil"
+        ],
+        "correctIndex": 3,
+        "explanation": "",
+        "i18n": {
+          "uz_latn": {
+            "text": "Ushbu joyda qaysi avtomobil haydovchisi to'xtash qoidasini buzdi?",
+            "image": "https://pub-d085e4f7392c4a4f81a94c22e67dd72f.r2.dev/images/1788948567279-vqhdf54l.webp",
+            "audio": "",
+            "options": [
+              "Har ikkisi buzmadi",
+              "Har ikkisi buzdi",
+              "Faqat sariq avtomobil",
+              "Faqat oq avtomobil"
+            ],
+            "correctIndex": 3,
+            "explanation": ""
+          },
+          "uz_cyrl": {
+            "text": "Ушбу жойда қайси автомобиль ҳайдовчиси тўхташ қоидасини бузди?",
+            "image": "https://pub-d085e4f7392c4a4f81a94c22e67dd72f.r2.dev/images/1788948567279-vqhdf54l.webp",
+            "audio": "",
+            "options": [
+              "Ҳар иккиси бузмади",
+              "Ҳар иккиси бузди",
+              "Фақат сариқ автомобиль",
+              "Фақат оқ автомобиль"
+            ],
+            "correctIndex": 3,
+            "explanation": ""
+          },
+          "ru": {
+            "text": "Водитель какого автомобиля нарушил правило остановки в этом месте?",
+            "image": "https://pub-d085e4f7392c4a4f81a94c22e67dd72f.r2.dev/images/1788948567279-vqhdf54l.webp",
+            "audio": "",
+            "options": [
+              "Оба не нарушили",
+              "Оба нарушили",
+              "Только жёлтый автомобиль",
+              "Только белый автомобиль"
+            ],
+            "correctIndex": 3,
+            "explanation": ""
+          }
+        }
+      },
+      {
+        "id": "550c0d02-bf2a-4c60-bc56-4e8c7cf1e013",
+        "questionId": "550c0d02-bf2a-4c60-bc56-4e8c7cf1e013",
+        "order": 10,
+        "topicId": 0,
+        "topicSlug": "",
+        "topicTitle": "",
+        "questionIndex": 0,
+        "text": "Yo'ldagi biror to'siq tufayli xavf yuzaga kelganda yoxud ob-havo sharoitiga bog'liq holda transport vositasi harakatini to'xtatish...",
+        "image": "",
+        "audio": "",
+        "options": [
+          "Majburiy to'xtash",
+          "Yo'l-transport hodisasi",
+          "Yo'l harakati xavfsizligini ta'minlash"
+        ],
+        "correctIndex": 0,
+        "explanation": "",
+        "i18n": {
+          "uz_latn": {
+            "text": "Yo'ldagi biror to'siq tufayli xavf yuzaga kelganda yoxud ob-havo sharoitiga bog'liq holda transport vositasi harakatini to'xtatish...",
+            "image": "",
+            "audio": "",
+            "options": [
+              "Majburiy to'xtash",
+              "Yo'l-transport hodisasi",
+              "Yo'l harakati xavfsizligini ta'minlash"
+            ],
+            "correctIndex": 0,
+            "explanation": ""
+          },
+          "uz_cyrl": {
+            "text": "Йўлдаги бирор тўсиқ туфайли хавф юзага келганда ёхуд об-ҳаво шароитига боғлиқ ҳолда транспорт воситаси ҳаракатини тўхтатиш...",
+            "image": "",
+            "audio": "",
+            "options": [
+              "Мажбурий тўхташ",
+              "Йўл-транспорт ҳодисаси",
+              "Йўл ҳаракати хавфсизлигини таъминлаш"
+            ],
+            "correctIndex": 0,
+            "explanation": ""
+          },
+          "ru": {
+            "text": "Остановка движения транспортного средства из-за возникновения опасности вследствие какого-либо препятствия на дороге либо в связи с погодными условиями - это...",
+            "image": "",
+            "audio": "",
+            "options": [
+              "Вынужденная остановка",
+              "Дорожно-транспортное происшествие",
+              "Обеспечение безопасности дорожного движения"
+            ],
+            "correctIndex": 0,
+            "explanation": ""
+          }
+        }
+      },
+      {
+        "id": "e8e5ae4c-486e-42fd-bb5a-5263c3d1f3e9",
+        "questionId": "e8e5ae4c-486e-42fd-bb5a-5263c3d1f3e9",
+        "order": 11,
+        "topicId": 0,
+        "topicSlug": "",
+        "topicTitle": "",
+        "questionIndex": 0,
+        "text": "Qaysi transport vositasi yo'l berishi kerak?",
+        "image": "",
+        "audio": "",
+        "options": [
+          "Oq avtomobil",
+          "Yashil avtomobil"
+        ],
+        "correctIndex": 1,
+        "explanation": "",
+        "i18n": {
+          "uz_latn": {
+            "text": "Qaysi transport vositasi yo'l berishi kerak?",
+            "image": "",
+            "audio": "",
+            "options": [
+              "Oq avtomobil",
+              "Yashil avtomobil"
+            ],
+            "correctIndex": 1,
+            "explanation": ""
+          },
+          "uz_cyrl": {
+            "text": "Қайси транспорт воситаси йўл бериши керак?",
+            "image": "",
+            "audio": "",
+            "options": [
+              "Оқ автомобиль",
+              "Яшил автомобиль"
+            ],
+            "correctIndex": 1,
+            "explanation": ""
+          },
+          "ru": {
+            "text": "Какое транспортное средство должно уступить дорогу?",
+            "image": "",
+            "audio": "",
+            "options": [
+              "Белый автомобиль",
+              "Зелёный автомобиль"
+            ],
+            "correctIndex": 1,
+            "explanation": ""
+          }
+        }
+      },
+      {
+        "id": "0c0394ac-f926-46d5-8b6e-44cfc491354e",
+        "questionId": "0c0394ac-f926-46d5-8b6e-44cfc491354e",
+        "order": 12,
+        "topicId": 0,
+        "topicSlug": "",
+        "topicTitle": "",
+        "questionIndex": 0,
+        "text": "Avtomobilga qaysi tomonga harakatlanishga ruxsat etiladi?",
+        "image": "",
+        "audio": "",
+        "options": [
+          "Chapga va qayrilib olishga",
+          "To'g'riga va chapga",
+          "Faqat chapga"
+        ],
+        "correctIndex": 2,
+        "explanation": "",
+        "i18n": {
+          "uz_latn": {
+            "text": "Avtomobilga qaysi tomonga harakatlanishga ruxsat etiladi?",
+            "image": "",
+            "audio": "",
+            "options": [
+              "Chapga va qayrilib olishga",
+              "To'g'riga va chapga",
+              "Faqat chapga"
+            ],
+            "correctIndex": 2,
+            "explanation": ""
+          },
+          "uz_cyrl": {
+            "text": "Автомобильга қайси томонга ҳаракатланишга рухсат этилади?",
+            "image": "",
+            "audio": "",
+            "options": [
+              "Чапга ва қайрилиб олишга",
+              "Тўғрига ва чапга",
+              "Фақат чапга"
+            ],
+            "correctIndex": 2,
+            "explanation": ""
+          },
+          "ru": {
+            "text": "В каком направлении разрешено движение автомобилю?",
+            "image": "",
+            "audio": "",
+            "options": [
+              "Налево и разворот",
+              "Прямо и налево",
+              "Только налево"
+            ],
+            "correctIndex": 2,
+            "explanation": ""
+          }
+        }
+      },
+      {
+        "id": "d3f65d9a-36cd-4d2d-af29-e3f9db2e50aa",
+        "questionId": "d3f65d9a-36cd-4d2d-af29-e3f9db2e50aa",
+        "order": 13,
+        "topicId": 0,
+        "topicSlug": "",
+        "topicTitle": "",
+        "questionIndex": 0,
+        "text": "Yo'lining ushbu qismida yo'lovchilarni chiqarish uchun haydovchi orqa bilan harakatlanishiga ruxsat etiladimi?",
+        "image": "",
+        "audio": "",
+        "options": [
+          "Agar haydovchi yo'nalishsiz yengil taksi bo'lsa, ruxsat etiladi",
+          "Taqiqlanadi",
+          "Ruxsat etiladi"
+        ],
+        "correctIndex": 2,
+        "explanation": "",
+        "i18n": {
+          "uz_latn": {
+            "text": "Yo'lining ushbu qismida yo'lovchilarni chiqarish uchun haydovchi orqa bilan harakatlanishiga ruxsat etiladimi?",
+            "image": "",
+            "audio": "",
+            "options": [
+              "Agar haydovchi yo'nalishsiz yengil taksi bo'lsa, ruxsat etiladi",
+              "Taqiqlanadi",
+              "Ruxsat etiladi"
+            ],
+            "correctIndex": 2,
+            "explanation": ""
+          },
+          "uz_cyrl": {
+            "text": "Йўлининг ушбу қисмида йўловчиларни чиқариш учун ҳайдовчи орқа билан ҳаракатланишига рухсат этиладими?",
+            "image": "",
+            "audio": "",
+            "options": [
+              "Агар ҳайдовчи йўналишсиз енгил такси бўлса, рухсат этилади",
+              "Тақиқланади",
+              "Рухсат этилади"
+            ],
+            "correctIndex": 2,
+            "explanation": ""
+          },
+          "ru": {
+            "text": "Разрешено ли водителю движение задним ходом на этом участке дороги для высадки пассажиров?",
+            "image": "",
+            "audio": "",
+            "options": [
+              "Разрешается, если водитель управляет немаршрутным легковым такси",
+              "Запрещается",
+              "Разрешается"
+            ],
+            "correctIndex": 2,
+            "explanation": ""
+          }
+        }
+      },
+      {
+        "id": "9c52d941-a2a2-464c-89c3-2acb037cfb5c",
+        "questionId": "9c52d941-a2a2-464c-89c3-2acb037cfb5c",
+        "order": 14,
+        "topicId": 0,
+        "topicSlug": "",
+        "topicTitle": "",
+        "questionIndex": 0,
+        "text": "Qizil avtomobil haydovchisi qoidani buzib harakatlanmoqdami?",
+        "image": "",
+        "audio": "",
+        "options": [
+          "Buzmadi",
+          "Buzdi"
+        ],
+        "correctIndex": 1,
+        "explanation": "",
+        "i18n": {
+          "uz_latn": {
+            "text": "Qizil avtomobil haydovchisi qoidani buzib harakatlanmoqdami?",
+            "image": "",
+            "audio": "",
+            "options": [
+              "Buzmadi",
+              "Buzdi"
+            ],
+            "correctIndex": 1,
+            "explanation": ""
+          },
+          "uz_cyrl": {
+            "text": "Қизил автомобиль ҳайдовчиси қоидани бузиб ҳаракатланмоқдами?",
+            "image": "",
+            "audio": "",
+            "options": [
+              "Бузмади",
+              "Бузди"
+            ],
+            "correctIndex": 1,
+            "explanation": ""
+          },
+          "ru": {
+            "text": "Нарушает ли правила водитель красного автомобиля?",
+            "image": "",
+            "audio": "",
+            "options": [
+              "Не нарушает",
+              "Нарушает"
+            ],
+            "correctIndex": 1,
+            "explanation": ""
+          }
+        }
+      },
+      {
+        "id": "2279e8b7-0266-4b74-9e78-185f5b0bfeb8",
+        "questionId": "2279e8b7-0266-4b74-9e78-185f5b0bfeb8",
+        "order": 15,
+        "topicId": 0,
+        "topicSlug": "",
+        "topicTitle": "",
+        "questionIndex": 0,
+        "text": "Yengil avtomobilning tom qismiga o'rnatilgan ushbu yuk transport vositasining gabaritlaridan oldi va orqasiga necha metrgacha chiqib turishiga ruxsat etiladi?",
+        "image": "",
+        "audio": "",
+        "options": [
+          "2 m",
+          "2.55 m",
+          "1 m",
+          "0.5 m"
+        ],
+        "correctIndex": 3,
+        "explanation": "",
+        "i18n": {
+          "uz_latn": {
+            "text": "Yengil avtomobilning tom qismiga o'rnatilgan ushbu yuk transport vositasining gabaritlaridan oldi va orqasiga necha metrgacha chiqib turishiga ruxsat etiladi?",
+            "image": "",
+            "audio": "",
+            "options": [
+              "2 m",
+              "2.55 m",
+              "1 m",
+              "0.5 m"
+            ],
+            "correctIndex": 3,
+            "explanation": ""
+          },
+          "uz_cyrl": {
+            "text": "Енгил автомобильнинг том қисмига ўрнатилган ушбу юк транспорт воситасининг габаритларидан олди ва орқасига неча метргача чиқиб туришига рухсат этилади?",
+            "image": "",
+            "audio": "",
+            "options": [
+              "2 м",
+              "2.55 м",
+              "1 м",
+              "0.5 м"
+            ],
+            "correctIndex": 3,
+            "explanation": ""
+          },
+          "ru": {
+            "text": "На сколько метров разрешается выступать данному грузу, установленному на крыше легкового автомобиля, за габариты транспортного средства спереди и сзади?",
+            "image": "",
+            "audio": "",
+            "options": [
+              "2 м",
+              "2.55 м",
+              "1 м",
+              "0.5 м"
+            ],
+            "correctIndex": 3,
+            "explanation": ""
+          }
+        }
+      },
+      {
+        "id": "5cbd985c-db90-40b7-ba86-07709a7b3212",
+        "questionId": "5cbd985c-db90-40b7-ba86-07709a7b3212",
+        "order": 16,
+        "topicId": 0,
+        "topicSlug": "",
+        "topicTitle": "",
+        "questionIndex": 0,
+        "text": "Chorrahani birinchi bo'lib qaysi transport vositasi kesib o'tadi?",
+        "image": "",
+        "audio": "",
+        "options": [
+          "Barcha avtomobil bir vaqtda",
+          "Yuk avtomobil va avtobus bir vaqtda",
+          "Yuk avtomobil",
+          "Yengil avtomobil"
+        ],
+        "correctIndex": 1,
+        "explanation": "",
+        "i18n": {
+          "uz_latn": {
+            "text": "Chorrahani birinchi bo'lib qaysi transport vositasi kesib o'tadi?",
+            "image": "",
+            "audio": "",
+            "options": [
+              "Barcha avtomobil bir vaqtda",
+              "Yuk avtomobil va avtobus bir vaqtda",
+              "Yuk avtomobil",
+              "Yengil avtomobil"
+            ],
+            "correctIndex": 1,
+            "explanation": ""
+          },
+          "uz_cyrl": {
+            "text": "Чорраҳани биринчи бўлиб қайси транспорт воситаси кесиб ўтади?",
+            "image": "",
+            "audio": "",
+            "options": [
+              "Барча автомобиль бир вақтда",
+              "Юк автомобиль ва автобус бир вақтда",
+              "Юк автомобиль",
+              "Енгил автомобиль"
+            ],
+            "correctIndex": 1,
+            "explanation": ""
+          },
+          "ru": {
+            "text": "Какое транспортное средство первым пересечёт перекрёсток?",
+            "image": "",
+            "audio": "",
+            "options": [
+              "Все автомобили одновременно",
+              "Грузовой автомобиль и автобус одновременно",
+              "Грузовой автомобиль",
+              "Легковой автомобиль"
+            ],
+            "correctIndex": 1,
+            "explanation": ""
+          }
+        }
+      },
+      {
+        "id": "044b0170-d690-4402-88fe-73a02a80a295",
+        "questionId": "044b0170-d690-4402-88fe-73a02a80a295",
+        "order": 17,
+        "topicId": 0,
+        "topicSlug": "",
+        "topicTitle": "",
+        "questionIndex": 0,
+        "text": "Qaysi transport vositasi oxirgi bo'lib harakatlanadi?",
+        "image": "",
+        "audio": "",
+        "options": [
+          "Yuk avtomobili",
+          "Yengil avtomobil",
+          "Barchasi bir vaqtda",
+          "Avtobus"
+        ],
+        "correctIndex": 1,
+        "explanation": "",
+        "i18n": {
+          "uz_latn": {
+            "text": "Qaysi transport vositasi oxirgi bo'lib harakatlanadi?",
+            "image": "",
+            "audio": "",
+            "options": [
+              "Yuk avtomobili",
+              "Yengil avtomobil",
+              "Barchasi bir vaqtda",
+              "Avtobus"
+            ],
+            "correctIndex": 1,
+            "explanation": ""
+          },
+          "uz_cyrl": {
+            "text": "Қайси транспорт воситаси охирги бўлиб ҳаракатланади?",
+            "image": "",
+            "audio": "",
+            "options": [
+              "Юк автомобили",
+              "Енгил автомобиль",
+              "Барчаси бир вақтда",
+              "Автобус"
+            ],
+            "correctIndex": 1,
+            "explanation": ""
+          },
+          "ru": {
+            "text": "Какое транспортное средство продолжит движение последним?",
+            "image": "",
+            "audio": "",
+            "options": [
+              "Грузовой автомобиль",
+              "Легковой автомобиль",
+              "Все одновременно",
+              "Автобус"
+            ],
+            "correctIndex": 1,
+            "explanation": ""
+          }
+        }
+      },
+      null,
+      null,
+      null
+    ],
+    "created_at": "Sat Aug 29 2026 12:20:22 GMT+0000 (Coordinated Universal Time)",
+    "updated_at": "Wed Sep 09 2026 10:09:29 GMT+0000 (Coordinated Universal Time)"
+  }
+}

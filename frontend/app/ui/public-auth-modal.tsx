@@ -9,6 +9,7 @@ import { useMutation } from "@tanstack/react-query";
 import { useAuth } from "@/app/auth-provider";
 import { useSiteLanguage } from "@/app/site-language-provider";
 import { jsonOrError } from "@/lib/api-authed";
+import GoogleLoginButton from "./google-login-button";
 import TelegramLoginButton from "./telegram-login-button";
 
 type Tab = "register" | "login";
@@ -285,15 +286,30 @@ export default function PublicAuthModal({
           </form>
         )}
 
-        <TelegramLoginButton
-          onSuccess={(data) => {
-            if (data?.accessToken) setAccessToken(String(data.accessToken));
-            if (data?.user) setUser(data.user);
-            toast.success(t("auth.loginSuccess"));
-            close();
-            router.push("/app");
-          }}
-        />
+        <div className="authSocialBlock">
+          <div className="authDivider">
+            <span>{t("auth.orSocial")}</span>
+          </div>
+          <GoogleLoginButton
+            onSuccess={(data) => {
+              if (data?.accessToken) setAccessToken(String(data.accessToken));
+              if (data?.user) setUser(data.user);
+              toast.success(t("auth.loginSuccess"));
+              close();
+              router.push("/app");
+            }}
+          />
+          <TelegramLoginButton
+            showDivider={false}
+            onSuccess={(data) => {
+              if (data?.accessToken) setAccessToken(String(data.accessToken));
+              if (data?.user) setUser(data.user);
+              toast.success(t("auth.loginSuccess"));
+              close();
+              router.push("/app");
+            }}
+          />
+        </div>
       </div>
     </div>
   );

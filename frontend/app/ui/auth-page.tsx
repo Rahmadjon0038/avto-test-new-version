@@ -31,6 +31,7 @@ import { useMutation } from "@tanstack/react-query";
 import { useAuth } from "@/app/auth-provider";
 import { useSiteLanguage } from "@/app/site-language-provider";
 import { jsonOrError } from "@/lib/api-authed";
+import GoogleLoginButton from "./google-login-button";
 import TelegramLoginButton from "./telegram-login-button";
 
 type Tab = "register" | "login";
@@ -553,7 +554,13 @@ export default function AuthPage() {
               </form>
             )}
 
-            <TelegramLoginButton onSuccess={onTelegramSuccess} />
+            <div className="authSocialBlock">
+              <div className="authDivider">
+                <span>{t("auth.orSocial")}</span>
+              </div>
+              <GoogleLoginButton onSuccess={onTelegramSuccess} />
+              <TelegramLoginButton onSuccess={onTelegramSuccess} showDivider={false} />
+            </div>
           </div>
         </div>
       ) : null}

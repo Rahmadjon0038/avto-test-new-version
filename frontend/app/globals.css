@@ -4160,7 +4160,46 @@ a.authTelegramBtn {
 .authTelegramBlock {
   display: grid;
   gap: 14px;
+}
+
+.authSocialBlock {
+  display: grid;
+  gap: 12px;
   margin-top: 16px;
+}
+
+.authGoogleButtonWrap {
+  position: relative;
+  width: 100%;
+  min-height: 44px;
+}
+
+.authGoogleButtonHost {
+  width: 100%;
+  min-height: 44px;
+  display: flex;
+  justify-content: center;
+  overflow: hidden;
+  border-radius: 999px;
+}
+
+.authGoogleButtonHost > div,
+.authGoogleButtonHost iframe {
+  max-width: 100% !important;
+}
+
+.authGoogleBusy {
+  position: absolute;
+  inset: 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  border-radius: 999px;
+  color: #263452;
+  background: rgba(255, 255, 255, 0.94);
+  font-size: 13px;
+  font-weight: 850;
 }
 
 .authLoginHint {
