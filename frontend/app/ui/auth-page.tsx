@@ -21,8 +21,11 @@ import {
   TriangleAlert,
   Scale,
   NotebookText,
-  ScrollText
+  ScrollText,
+  MapPin,
+  ChevronRight
 } from "lucide-react";
+import { CENTERS } from "@/app/app/page/centers/centers-data";
 import Link from "next/link";
 import { useMutation } from "@tanstack/react-query";
 import { useAuth } from "@/app/auth-provider";
@@ -397,6 +400,14 @@ export default function AuthPage() {
                     <span>{t("home.cheatsTitle")}</span>
                   </button>
                 </div>
+                <button className="centersHomeCard" type="button" onClick={() => openAuthWithRedirect("login", "/app/page/centers")}>
+                  <span className="centersHomeIcon"><MapPin className="lucide" aria-hidden="true" /></span>
+                  <span className="centersHomeText">
+                    <b>{t("home.centersTitle")}</b>
+                    <small>{t("centers.homeDesc", { n: CENTERS.length })}</small>
+                  </span>
+                  <ChevronRight className="lucide centersHomeArrow" aria-hidden="true" />
+                </button>
               </div>
             </section>
           </section>

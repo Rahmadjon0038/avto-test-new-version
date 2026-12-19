@@ -82,6 +82,22 @@ const translations: Record<LanguageCode, TranslationTree> = {
       telegramFailed: "Telegram orqali kirib bo‘lmadi",
       loginRegisterHint: "Kirishdan oldin ro‘yxatdan o‘tgan bo‘lishingiz kerak."
     },
+    centers: {
+      title: "Imtihon markazlari",
+      subtitle: "{n} ta markaz: manzil, ish vaqti va telefon",
+      search: "Viloyat yoki manzil",
+      nearest: "Eng yaqinini topish",
+      locating: "Aniqlanmoqda...",
+      locateFail: "Joylashuvni aniqlab bo‘lmadi. Brauzerda joylashuvga ruxsat bering.",
+      empty: "Hech narsa topilmadi",
+      openNow: "Hozir ochiq",
+      closedNow: "Hozir yopiq",
+      route: "Yo‘nalish",
+      map: "Xaritada",
+      call: "Qo‘ng‘iroq",
+      note: "Ma’lumot tanishish uchun. Borishdan oldin telefon orqali aniqlashtirib oling.",
+      homeDesc: "{n} ta markaz: manzil, ish vaqti, telefon va yo‘nalish"
+    },
     rules: {
       title: "Yo‘l harakati qoidalari",
       subtitle: "Rasmiy to‘liq matn: boblar, belgilar, chiziqlar va ilovalar",
@@ -181,6 +197,7 @@ const translations: Record<LanguageCode, TranslationTree> = {
       finesTitle: "Jarimalar",
       cheatsTitle: "Shpargalka",
       rulesTitle: "Qoidalar",
+      centersTitle: "Imtihon markazlari",
       theoryTitle: "Nazariya",
       roadSignsDesc: "Barcha belgilar rasmi, raqami va nomi bilan.",
       marathonTitle: "Marafon rejimi",
@@ -461,6 +478,22 @@ const translations: Record<LanguageCode, TranslationTree> = {
       telegramFailed: "Telegram орқали кириб бўлмади",
       loginRegisterHint: "Киришдан олдин рўйхатдан ўтган бўлишингиз керак."
     },
+    centers: {
+      title: "Имтиҳон марказлари",
+      subtitle: "{n} та марказ: манзил, иш вақти ва телефон",
+      search: "Вилоят ёки манзил",
+      nearest: "Энг яқинини топиш",
+      locating: "Аниқланмоқда...",
+      locateFail: "Жойлашувни аниқлаб бўлмади. Браузерда жойлашувга рухсат беринг.",
+      empty: "Ҳеч нарса топилмади",
+      openNow: "Ҳозир очиқ",
+      closedNow: "Ҳозир ёпиқ",
+      route: "Йўналиш",
+      map: "Харитада",
+      call: "Қўнғироқ",
+      note: "Маълумот танишиш учун. Боришдан олдин телефон орқали аниқлаштириб олинг.",
+      homeDesc: "{n} та марказ: манзил, иш вақти, телефон ва йўналиш"
+    },
     rules: {
       title: "Йўл ҳаракати қоидалари",
       subtitle: "Расмий тўлиқ матн: боблар, белгилар, чизиқлар ва иловалар",
@@ -560,6 +593,7 @@ const translations: Record<LanguageCode, TranslationTree> = {
       finesTitle: "Жарималар",
       cheatsTitle: "Шпаргалка",
       rulesTitle: "Қоидалар",
+      centersTitle: "Имтиҳон марказлари",
       theoryTitle: "Назария",
       roadSignsDesc: "Барча белгилар расми, рақами ва номи билан.",
       marathonTitle: "Марафон режими",
@@ -836,6 +870,22 @@ const translations: Record<LanguageCode, TranslationTree> = {
       telegramFailed: "Не удалось войти через Telegram",
       loginRegisterHint: "Перед входом нужно зарегистрироваться."
     },
+    centers: {
+      title: "Экзаменационные центры",
+      subtitle: "{n} центров: адрес, часы работы и телефон",
+      search: "Область или адрес",
+      nearest: "Найти ближайший",
+      locating: "Определяем...",
+      locateFail: "Не удалось определить местоположение. Разрешите доступ к геолокации в браузере.",
+      empty: "Ничего не найдено",
+      openNow: "Сейчас открыто",
+      closedNow: "Сейчас закрыто",
+      route: "Маршрут",
+      map: "На карте",
+      call: "Позвонить",
+      note: "Информация для ознакомления. Перед поездкой уточните по телефону.",
+      homeDesc: "{n} центров: адрес, часы работы, телефон и маршрут"
+    },
     rules: {
       title: "Правила дорожного движения",
       subtitle: "Полный официальный текст: главы, знаки, разметка и приложения",
@@ -935,6 +985,7 @@ const translations: Record<LanguageCode, TranslationTree> = {
       finesTitle: "Штрафы",
       cheatsTitle: "Шпаргалка",
       rulesTitle: "Правила",
+      centersTitle: "Экзаменационные центры",
       theoryTitle: "Теория",
       roadSignsDesc: "Все знаки с изображением, номером и названием.",
       marathonTitle: "Режим марафона",

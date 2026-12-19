@@ -8734,3 +8734,66 @@ a.authTelegramBtn {
 .ruleZoomText { margin: 0; font-size: 16px; line-height: 1.6; }
 .ruleZoomNav { display: flex; align-items: center; justify-content: space-between; gap: 10px; }
 .ruleZoomNav .cheatTool:disabled { opacity: 0.4; cursor: default; }
+
+/* Bosh sahifa: 4 ta karta bir qatorda, ostida markazlar */
+.theoryGrid { grid-template-columns: repeat(4, minmax(0, 1fr)); }
+@media (max-width: 859px) { .theoryGrid { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+.homeTheory { display: grid; gap: 10px; }
+.centersHomeCard {
+  display: flex; align-items: center; gap: 14px; width: 100%; padding: 14px 18px; text-align: left;
+  border: 1px solid var(--border); border-radius: var(--radius); background: var(--panel); color: var(--text);
+  font: inherit; cursor: pointer; transition: border-color 0.15s ease, transform 0.15s ease;
+}
+.centersHomeCard:hover { border-color: color-mix(in srgb, var(--primary) 60%, var(--border)); transform: translateY(-1px); }
+.centersHomeIcon { display: inline-grid; place-items: center; flex: none; width: 42px; height: 42px; border-radius: 12px; background: color-mix(in srgb, #22c55e 16%, transparent); color: #22c55e; }
+.centersHomeIcon .lucide { width: 22px; height: 22px; }
+.centersHomeText { display: grid; gap: 2px; flex: 1; min-width: 0; }
+.centersHomeText b { font-size: 15px; font-weight: 800; }
+.centersHomeText small { font-size: 13px; color: var(--muted, #94a3b8); }
+.centersHomeArrow { width: 20px; height: 20px; color: var(--muted, #94a3b8); flex: none; }
+
+/* Imtihon markazlari sahifasi */
+.centersPage { display: grid; gap: 14px; }
+.centersToolbar { display: grid; grid-template-columns: 1fr auto; gap: 10px; }
+.centersNear {
+  display: inline-flex; align-items: center; gap: 8px; padding: 0 16px; border-radius: 12px; white-space: nowrap;
+  border: 1px solid color-mix(in srgb, #22c55e 50%, var(--border)); background: color-mix(in srgb, #22c55e 12%, var(--panel));
+  color: var(--text); font: inherit; font-weight: 700; cursor: pointer;
+}
+.centersNear .lucide { width: 18px; height: 18px; color: #22c55e; }
+.centersNear:disabled { opacity: 0.7; cursor: wait; }
+.centersError { margin: -4px 0 0; color: #f87171; font-size: 13px; }
+
+.centersGrid { display: grid; grid-template-columns: repeat(auto-fill, minmax(360px, 1fr)); gap: 12px; }
+.centerCard { display: grid; gap: 12px; align-content: start; padding: 16px; border: 1px solid var(--border); border-radius: var(--radius); background: var(--panel); }
+.centerCard.nearest { border-color: #22c55e; }
+.centerHead { display: flex; gap: 12px; align-items: flex-start; }
+.centerPin { display: inline-grid; place-items: center; flex: none; width: 36px; height: 36px; border-radius: 10px; background: color-mix(in srgb, #22c55e 15%, transparent); color: #22c55e; }
+.centerPin .lucide { width: 18px; height: 18px; }
+.centerTitle { flex: 1; min-width: 0; }
+.centerTitle h2 { margin: 0; font-size: 16px; font-weight: 800; }
+.centerTitle p { margin: 3px 0 0; font-size: 13.5px; line-height: 1.4; color: var(--muted, #94a3b8); }
+.centerKm { flex: none; padding: 3px 9px; border-radius: 999px; background: color-mix(in srgb, #22c55e 15%, transparent); color: #22c55e; font-size: 12.5px; font-weight: 800; }
+.centerInfo { display: grid; gap: 8px; }
+.centerLine { display: flex; align-items: flex-start; gap: 10px; font-size: 14px; line-height: 1.45; }
+.centerLine > .lucide { width: 16px; height: 16px; flex: none; margin-top: 2px; color: var(--muted, #94a3b8); }
+.centerStatus { margin-left: auto; padding: 1px 8px; border-radius: 999px; font-size: 12px; font-weight: 750; white-space: nowrap; }
+.centerStatus.open { background: color-mix(in srgb, #22c55e 16%, transparent); color: #22c55e; }
+.centerStatus.closed { background: color-mix(in srgb, #f87171 16%, transparent); color: #f87171; }
+.centerPhones { display: flex; flex-wrap: wrap; gap: 4px 12px; }
+.centerPhones a { color: var(--text); font-weight: 650; text-decoration: none; }
+.centerPhones a:hover { color: var(--primary); }
+.centerHow { white-space: pre-line; color: var(--muted, #94a3b8); }
+.centerActions { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 2px; }
+.centerBtn {
+  display: inline-flex; align-items: center; gap: 6px; padding: 8px 12px; border-radius: 10px;
+  border: 1px solid var(--border); background: transparent; color: var(--text); font-size: 13px; font-weight: 700; text-decoration: none;
+}
+.centerBtn .lucide { width: 15px; height: 15px; }
+.centerBtn.primary { border-color: #22c55e; background: #22c55e; color: #04130c; }
+
+@media (max-width: 640px) {
+  .centersGrid { grid-template-columns: 1fr; }
+  .centersToolbar { grid-template-columns: 1fr; }
+  .centersNear { justify-content: center; padding: 10px 16px; }
+}

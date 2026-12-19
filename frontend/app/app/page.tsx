@@ -1,6 +1,7 @@
 "use client";
 
-import { BookOpen, CheckCheck, Flame, LayoutGrid, SlidersHorizontal, Tickets, TriangleAlert, Scale, NotebookText, ScrollText, X, Video } from "lucide-react";
+import { BookOpen, CheckCheck, Flame, LayoutGrid, SlidersHorizontal, Tickets, TriangleAlert, Scale, NotebookText, ScrollText, MapPin, ChevronRight, X, Video } from "lucide-react";
+import { CENTERS } from "./page/centers/centers-data";
 import { useRouter } from "next/navigation";
 import { useSiteLanguage } from "@/app/site-language-provider";
 
@@ -95,6 +96,14 @@ export default function AppHome() {
             <span>{t("home.cheatsTitle")}</span>
           </button>
         </div>
+        <button className="centersHomeCard" type="button" onClick={() => router.push("/app/page/centers")}>
+          <span className="centersHomeIcon"><MapPin className="lucide" aria-hidden="true" /></span>
+          <span className="centersHomeText">
+            <b>{t("home.centersTitle")}</b>
+            <small>{t("centers.homeDesc", { n: CENTERS.length })}</small>
+          </span>
+          <ChevronRight className="lucide centersHomeArrow" aria-hidden="true" />
+        </button>
       </div>
     </section>
   );
