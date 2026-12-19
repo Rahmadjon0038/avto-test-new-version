@@ -2117,6 +2117,24 @@ body {
   letter-spacing: 0.06em;
 }
 
+.adminSocialRow {
+  display: grid;
+  grid-template-columns: 150px minmax(0, 1fr) auto;
+  gap: 8px;
+  align-items: center;
+}
+
+@media (max-width: 600px) {
+  .adminSocialRow {
+    grid-template-columns: minmax(0, 1fr) auto;
+  }
+
+  .adminSocialRow input {
+    grid-column: 1 / -1;
+    grid-row: 2;
+  }
+}
+
 .adminFormActions {
   display: flex;
   gap: 10px;

@@ -421,6 +421,28 @@ function normalizeI18nMap(value, fallback = {}) {
   return normalized;
 }
 
+// Saytning pastki qismi va mobil bosh sahifadagi ijtimoiy tarmoqlar. Admin panelda o'zgartiriladi.
+const SOCIAL_LINK_TYPES = ["instagram", "telegram", "youtube", "tiktok", "facebook"];
+const DEFAULT_SOCIAL_LINKS = [
+  { type: "instagram", url: "https://www.instagram.com/reel/DZZ3X7agYDW/" },
+  { type: "telegram", url: "https://t.me/JURABEK_AUTOTEACHER" },
+  { type: "instagram", url: "https://www.instagram.com/topshirdi_uz/" }
+];
+
+// Faqat http(s) havolalar saqlanadi ("t.me/nom" kabi yozilsa https qo'shiladi).
+function normalizeSocialLinks(value) {
+  if (!Array.isArray(value)) return DEFAULT_SOCIAL_LINKS.map((link) => ({ ...link }));
+  return value
+    .map((link) => {
+      const type = String(link?.type || "").trim().toLowerCase();
+      let url = String(link?.url || "").trim();
+      if (url && !/^[a-z][a-z0-9+.-]*:/i.test(url)) url = `https://${url}`;
+      return { type, url };
+    })
+    .filter((link) => SOCIAL_LINK_TYPES.includes(link.type) && /^https?:\/\/[^\s/]+\.[^\s]+$/i.test(link.url))
+    .slice(0, 10);
+}
+
 function normalizeAppConfig(value) {
   const source = parseJsonValue(value, {});
   const warningSource = parseJsonValue(source.warning, {});
@@ -451,6 +473,7 @@ function normalizeAppConfig(value) {
     videoPremiumRequired: parseBoolean(source.videoPremiumRequired ?? source.video_premium_required, false),
     explanationEnabled: parseBoolean(source.explanationEnabled ?? source.explanation_enabled, false),
     videoLessonsEnabled: parseBoolean(source.videoLessonsEnabled ?? source.video_lessons_enabled, true),
+    socialLinks: normalizeSocialLinks(source.socialLinks),
     warning: {
       titleI18n: normalizeI18nMap(warningSource.titleI18n, DEFAULT_APP_WARNING_TEXT.titleI18n),
       messageI18n: sanitizeWarningMessageI18n(warningSource.messageI18n),
@@ -477,6 +500,7 @@ function buildAppConfigPayload(input = {}) {
     videoPremiumRequired: Boolean(normalized.videoPremiumRequired),
     explanationEnabled: Boolean(normalized.explanationEnabled),
     videoLessonsEnabled: Boolean(normalized.videoLessonsEnabled),
+    socialLinks: normalized.socialLinks,
     warning: {
       titleI18n: normalized.warning.titleI18n,
       messageI18n: normalized.warning.messageI18n,
@@ -5560,6 +5584,7 @@ app.patch("/api/admin/app-config", async (req, res) => {
     videoPremiumRequired: req.body?.videoPremiumRequired,
     explanationEnabled: req.body?.explanationEnabled,
     videoLessonsEnabled: req.body?.videoLessonsEnabled,
+    socialLinks: req.body?.socialLinks,
     warning: req.body?.warning
   });
 

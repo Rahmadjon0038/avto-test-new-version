@@ -32,6 +32,7 @@ import { useAuth } from "@/app/auth-provider";
 import { useSiteLanguage } from "@/app/site-language-provider";
 import { jsonOrError } from "@/lib/api-authed";
 import TelegramLoginButton from "./telegram-login-button";
+import { SocialLinks } from "@/app/ui/social-links";
 
 type Tab = "register" | "login";
 
@@ -58,16 +59,6 @@ function normalizeUzLocalDigits(value: string) {
   if (!digits) return "";
   const local = digits.startsWith("998") ? digits.slice(3) : digits;
   return local.slice(0, 9);
-}
-
-function InstagramMark() {
-  return (
-    <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false">
-      <rect x="3.5" y="3.5" width="17" height="17" rx="5" fill="none" stroke="currentColor" strokeWidth="1.8" />
-      <circle cx="12" cy="12" r="4" fill="none" stroke="currentColor" strokeWidth="1.8" />
-      <circle cx="17.1" cy="6.9" r="1.2" fill="currentColor" />
-    </svg>
-  );
 }
 
 function LandingMenuItem({
@@ -420,14 +411,7 @@ export default function AuthPage() {
             <span className="textLogoRoad">Topshirdi</span>
           </div>
           <div className="siteFooterLinks" aria-label="Social links">
-            <a className="siteSocialLink" href="#" aria-label={t("social.instagram")} title={t("social.instagram")}>
-              <InstagramMark />
-              <span className="siteSocialLinkText">{t("social.instagram")}</span>
-            </a>
-            <a className="siteSocialLink" href="#" aria-label={t("social.telegram")} title={t("social.telegram")}>
-              <Send className="lucide" aria-hidden="true" />
-              <span className="siteSocialLinkText">{t("social.telegram")}</span>
-            </a>
+            <SocialLinks />
           </div>
         </div>
       </footer>

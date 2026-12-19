@@ -10,7 +10,6 @@ import {
   Eye,
   EyeOff,
   KeyRound,
-  Send,
   ShieldCheck,
   Phone,
   Trash2,
@@ -22,6 +21,7 @@ import { useAuth } from "@/app/auth-provider";
 import { useSiteLanguage } from "@/app/site-language-provider";
 import { jsonOrError } from "@/lib/api-authed";
 import { useMe } from "@/lib/use-me";
+import { SocialLinks } from "@/app/ui/social-links";
 
 type SubPlan = "1w" | "2w" | "1m";
 type PayProvider = "click" | "payme";
@@ -280,32 +280,7 @@ export default function AppShell({ children }: { children: ReactNode }) {
             <span className="textLogoRoad">Topshirdi</span>
           </div>
           <div className="siteFooterLinks" aria-label="Social links">
-            <a
-              className="siteSocialLink"
-              href="https://www.instagram.com/reel/DZZ3X7agYDW/"
-              target="_blank"
-              rel="noreferrer"
-              aria-label={t("social.instagram")}
-              title={t("social.instagram")}
-            >
-              <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false">
-                <rect x="3.5" y="3.5" width="17" height="17" rx="5" fill="none" stroke="currentColor" strokeWidth="1.8" />
-                <circle cx="12" cy="12" r="4" fill="none" stroke="currentColor" strokeWidth="1.8" />
-                <circle cx="17.1" cy="6.9" r="1.2" fill="currentColor" />
-              </svg>
-              <span className="siteSocialLinkText">{t("social.instagram")}</span>
-            </a>
-            <a
-              className="siteSocialLink"
-              href="https://t.me/JURABEK_AUTOTEACHER"
-              target="_blank"
-              rel="noreferrer"
-              aria-label={t("social.telegram")}
-              title={t("social.telegram")}
-            >
-              <Send className="lucide" aria-hidden="true" />
-              <span className="siteSocialLinkText">{t("social.telegram")}</span>
-            </a>
+            <SocialLinks />
             <a className="siteSocialLink sitePrivacyLink" href="/privacy" aria-label={t("footer.privacy")} title={t("footer.privacy")}>
               <span className="siteSocialLinkText">{t("footer.privacy")}</span>
             </a>
