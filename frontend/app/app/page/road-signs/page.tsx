@@ -13,6 +13,7 @@ import { getImageVariants, resolveQuestionImage } from "@/lib/question-image";
 import SignQuiz from "./sign-quiz";
 
 type Mode = "browse" | "memorize" | "quiz";
+const COLS_KEY = "topshirdi_road_signs_cols_v1";
 
 type SignGroup = { key: string; title: string };
 type RoadSign = { id: number; code: string; group: string; name: string; description: string; image: string };
@@ -53,6 +54,24 @@ export default function RoadSignsPage() {
   const [activeGroup, setActiveGroup] = useState<string>("");
   const [openIndex, setOpenIndex] = useState<number | null>(null);
   const [mode, setMode] = useState<Mode>("browse");
+  // Bir qatordagi belgilar soni (katta ekranda 4/6/8; telefonda 2/3/4). Tanlov brauzerda eslab qolinadi.
+  const [cols, setCols] = useState<4 | 6 | 8>(8);
+  useEffect(() => {
+    try {
+      const saved = Number(window.localStorage.getItem(COLS_KEY));
+      if (saved === 4 || saved === 6 || saved === 8) setCols(saved);
+    } catch {
+      // localStorage yopiq bo'lsa — standart 8
+    }
+  }, []);
+  const changeCols = (value: 4 | 6 | 8) => {
+    setCols(value);
+    try {
+      window.localStorage.setItem(COLS_KEY, String(value));
+    } catch {
+      // e'tiborsiz
+    }
+  };
   // Yodlash rejimida ochilgan belgilar (id lar).
   const [revealed, setRevealed] = useState<Set<number>>(() => new Set());
   const sectionRefs = useRef<Record<string, HTMLElement | null>>({});
@@ -181,6 +200,7 @@ export default function RoadSignsPage() {
 
       {mode !== "quiz" ? (
       <div className="roadSignsToolbar">
+        <div className="roadSignsSearchRow">
         <label className="roadSignsSearch">
           <Search className="lucide" aria-hidden="true" />
           <input
@@ -196,6 +216,22 @@ export default function RoadSignsPage() {
             </button>
           ) : null}
         </label>
+          <div className="roadSignsCols" role="group" aria-label={t("roadSigns.gridLabel")}>
+            <LayoutGrid className="lucide" aria-hidden="true" />
+            {([4, 6, 8] as const).map((value) => (
+              <button
+                key={value}
+                type="button"
+                className={`roadSignsColsBtn ${cols === value ? "active" : ""}`}
+                onClick={() => changeCols(value)}
+                aria-pressed={cols === value}
+                title={`${t("roadSigns.gridLabel")}: ${value}`}
+              >
+                {value}
+              </button>
+            ))}
+          </div>
+        </div>
         {visibleGroups.length > 1 ? (
           <nav className="roadSignsTabs" aria-label={t("roadSigns.title")}>
             {visibleGroups.map((group) => (
@@ -213,16 +249,16 @@ export default function RoadSignsPage() {
         ) : null}
         {mode === "memorize" ? (
           <div className="roadSignsMemorizeBar">
-            <span className="muted">{t("roadSigns.memorizeHint")}</span>
-            <span className="roadSignsMemorizeActions">
-              <span className="roadSignsMemorizeCount">{t("roadSigns.revealed", { n: flat.filter((sign) => revealed.has(sign.id)).length, total: flat.length })}</span>
-              <button type="button" className="btn btn-ghost btn-sm" onClick={() => setRevealed(new Set(flat.map((sign) => sign.id)))}>
-                <Eye className="lucide" aria-hidden="true" /> {t("roadSigns.revealAll")}
-              </button>
+            <span className="roadSignsMemorizeCount">{t("roadSigns.revealed", { n: flat.filter((sign) => revealed.has(sign.id)).length, total: flat.length })}</span>
+            {flat.length > 0 && flat.every((sign) => revealed.has(sign.id)) ? (
               <button type="button" className="btn btn-ghost btn-sm" onClick={() => setRevealed(new Set())}>
-                <EyeOff className="lucide" aria-hidden="true" /> {t("roadSigns.hideAll")}
+                <EyeOff className="lucide" aria-hidden="true" /> {t("roadSigns.hideNames")}
               </button>
-            </span>
+            ) : (
+              <button type="button" className="btn btn-ghost btn-sm" onClick={() => setRevealed(new Set(flat.map((sign) => sign.id)))}>
+                <Eye className="lucide" aria-hidden="true" /> {t("roadSigns.showNames")}
+              </button>
+            )}
           </div>
         ) : null}
       </div>
@@ -246,7 +282,7 @@ export default function RoadSignsPage() {
           }}
         >
           <h2 className="roadSignsSectionTitle">{group.title}</h2>
-          <div className="roadSignsGrid">
+          <div className="roadSignsGrid" data-cols={cols}>
             {group.signs.map((sign) => (
               <button
                 key={sign.id}
@@ -271,7 +307,7 @@ export default function RoadSignsPage() {
                 </span>
                 <span className="roadSignCode">{sign.code}</span>
                 {mode === "memorize" && !revealed.has(sign.id) ? (
-                  <span className="roadSignName roadSignNameHidden">{t("roadSigns.tapToReveal")}</span>
+                  <span className="roadSignName roadSignNameHidden" aria-label={t("roadSigns.tapToReveal")}>?</span>
                 ) : (
                   <span className="roadSignName">{sign.name}</span>
                 )}

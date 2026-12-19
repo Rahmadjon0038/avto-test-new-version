@@ -1,0 +1,1241 @@
+{
+ "source": "ptest.uz/fines",
+ "fetchedAt": "2026-12-19T02:08:06.273Z",
+ "bhm": {
+  "amount": 440000,
+  "since": "2026-09-01"
+ },
+ "note": {
+  "uz_latn": "Manba: Ma'muriy javobgarlik to'g'risidagi kodeks (lex.uz), 2026-yil 7-dekabr holati. Ma'lumot tanishish uchun — aniq jazoni sud yoki IIB belgilaydi.",
+  "uz_cyrl": "Манба: Маъмурий жавобгарлик тўғрисидаги кодекс (lex.uz), 2026 йил 7 декабрь ҳолати. Маълумот танишиш учун — аниқ жазони суд ёки ИИБ белгилайди.",
+  "ru": "Источник: Кодекс об административной ответственности (lex.uz), редакция на 7 декабря 2026 г. Справочно — точное наказание определяет суд или ОВД."
+ },
+ "categories": [
+  {
+   "key": "speed",
+   "title": {
+    "uz_latn": "Tezlik",
+    "uz_cyrl": "Тезлик",
+    "ru": "Скорость"
+   }
+  },
+  {
+   "key": "signals",
+   "title": {
+    "uz_latn": "Svetofor, belgilar va chiziqlar",
+    "uz_cyrl": "Светофор, белгилар ва чизиқлар",
+    "ru": "Светофор, знаки и разметка"
+   }
+  },
+  {
+   "key": "manoeuvre",
+   "title": {
+    "uz_latn": "Manyovr va quvib o'tish",
+    "uz_cyrl": "Манёвр ва қувиб ўтиш",
+    "ru": "Манёвры и обгон"
+   }
+  },
+  {
+   "key": "parking",
+   "title": {
+    "uz_latn": "To'xtash va to'xtab turish",
+    "uz_cyrl": "Тўхташ ва тўхтаб туриш",
+    "ru": "Остановка и стоянка"
+   }
+  },
+  {
+   "key": "safety",
+   "title": {
+    "uz_latn": "Kamar va telefon",
+    "uz_cyrl": "Камар ва телефон",
+    "ru": "Ремень и телефон"
+   }
+  },
+  {
+   "key": "alcohol",
+   "title": {
+    "uz_latn": "Mastlik",
+    "uz_cyrl": "Мастлик",
+    "ru": "Опьянение"
+   }
+  },
+  {
+   "key": "docs",
+   "title": {
+    "uz_latn": "Hujjatlar va sug'urta",
+    "uz_cyrl": "Ҳужжатлар ва суғурта",
+    "ru": "Документы и страховка"
+   }
+  },
+  {
+   "key": "vehicle",
+   "title": {
+    "uz_latn": "Transport vositasi",
+    "uz_cyrl": "Транспорт воситаси",
+    "ru": "Транспортное средство"
+   }
+  },
+  {
+   "key": "cargo",
+   "title": {
+    "uz_latn": "Yuk va odam tashish",
+    "uz_cyrl": "Юк ва одам ташиш",
+    "ru": "Перевозка грузов и людей"
+   }
+  },
+  {
+   "key": "accident",
+   "title": {
+    "uz_latn": "Yo'l-transport hodisasi",
+    "uz_cyrl": "Йўл-транспорт ҳодисаси",
+    "ru": "ДТП"
+   }
+  },
+  {
+   "key": "pedestrians",
+   "title": {
+    "uz_latn": "Piyoda, velosiped, skuter",
+    "uz_cyrl": "Пиёда, велосипед, скутер",
+    "ru": "Пешеходы, велосипеды, скутеры"
+   }
+  }
+ ],
+ "items": [
+  {
+   "id": "128-3-1",
+   "cat": "speed",
+   "title": {
+    "uz_latn": "Tezlikni 20 km/soatgacha oshirish",
+    "uz_cyrl": "Тезликни 20 км/соатгача ошириш",
+    "ru": "Превышение скорости не более чем на 20 км/ч"
+   },
+   "bhmMin": 1,
+   "bhmMax": 1,
+   "article": {
+    "uz_latn": "128³-modda, 1-qism",
+    "uz_cyrl": "128³-модда, 1-қисм",
+    "ru": "ст. 128³, ч. 1"
+   },
+   "facts": [
+    {
+     "label": {
+      "uz_latn": "Qo'shimcha",
+      "uz_cyrl": "Қўшимча",
+      "ru": "Дополнительно"
+     },
+     "value": {
+      "uz_latn": "Kamera va spidometr xatosi uchun qayd etilgan tezlikdan 5 km/soat chegirib tashlanadi",
+      "uz_cyrl": "Камера ва спидометр хатоси учун қайд этилган тезликдан 5 км/соат чегириб ташланади",
+      "ru": "Из зафиксированной скорости вычитается 5 км/ч на погрешность приборов"
+     }
+    }
+   ]
+  },
+  {
+   "id": "128-3-2",
+   "cat": "speed",
+   "title": {
+    "uz_latn": "Tezlikni 20–40 km/soat oshirish",
+    "uz_cyrl": "Тезликни 20–40 км/соат ошириш",
+    "ru": "Превышение скорости на 20–40 км/ч"
+   },
+   "bhmMin": 5,
+   "bhmMax": 5,
+   "article": {
+    "uz_latn": "128³-modda, 2-qism",
+    "uz_cyrl": "128³-модда, 2-қисм",
+    "ru": "ст. 128³, ч. 2"
+   },
+   "facts": []
+  },
+  {
+   "id": "128-3-3",
+   "cat": "speed",
+   "title": {
+    "uz_latn": "Tezlikni 40–60 km/soat oshirish",
+    "uz_cyrl": "Тезликни 40–60 км/соат ошириш",
+    "ru": "Превышение скорости на 40–60 км/ч"
+   },
+   "bhmMin": 9,
+   "bhmMax": 9,
+   "article": {
+    "uz_latn": "128³-modda, 3-qism",
+    "uz_cyrl": "128³-модда, 3-қисм",
+    "ru": "ст. 128³, ч. 3"
+   },
+   "facts": []
+  },
+  {
+   "id": "128-3-4",
+   "cat": "speed",
+   "title": {
+    "uz_latn": "Tezlikni 60 km/soatdan ortiq oshirish",
+    "uz_cyrl": "Тезликни 60 км/соатдан ортиқ ошириш",
+    "ru": "Превышение скорости более чем на 60 км/ч"
+   },
+   "bhmMin": 15,
+   "bhmMax": 15,
+   "article": {
+    "uz_latn": "128³-modda, 4-qism",
+    "uz_cyrl": "128³-модда, 4-қисм",
+    "ru": "ст. 128³, ч. 4"
+   },
+   "facts": []
+  },
+  {
+   "id": "128-4-1",
+   "cat": "signals",
+   "title": {
+    "uz_latn": "Taqiqlovchi signalda to'xtash chizig'ini bosib kirish",
+    "uz_cyrl": "Тақиқловчи сигналда тўхташ чизиғини босиб кириш",
+    "ru": "Заезд на стоп-линию при запрещающем сигнале"
+   },
+   "bhmMin": 0.5,
+   "bhmMax": 0.5,
+   "article": {
+    "uz_latn": "128⁴-modda, 1-qism",
+    "uz_cyrl": "128⁴-модда, 1-қисм",
+    "ru": "ст. 128⁴, ч. 1"
+   },
+   "facts": []
+  },
+  {
+   "id": "128-4-2",
+   "cat": "signals",
+   "title": {
+    "uz_latn": "Svetoforning taqiqlovchi signalida yoki tartibga soluvchining taqiqlovchi ishorasida o'tish",
+    "uz_cyrl": "Светофорнинг тақиқловчи сигналида ёки тартибга солувчининг тақиқловчи ишорасида ўтиш",
+    "ru": "Проезд на запрещающий сигнал светофора или жест регулировщика"
+   },
+   "bhmMin": 3,
+   "bhmMax": 3,
+   "article": {
+    "uz_latn": "128⁴-modda, 2-qism",
+    "uz_cyrl": "128⁴-модда, 2-қисм",
+    "ru": "ст. 128⁴, ч. 2"
+   },
+   "facts": []
+  },
+  {
+   "id": "128-1",
+   "cat": "signals",
+   "title": {
+    "uz_latn": "Yo'l belgilari va chiziqlar talablariga rioya qilmaslik, trotuar yoki piyodalar yo'lkasidan yurish, bekat yoki piyodalar o'tish joyidan yurish, chiroqlardan noto'g'ri foydalanish, loy sachratish",
+    "uz_cyrl": "Йўл белгилари ва чизиқлар талабларига риоя қилмаслик, тротуар ёки пиёдалар йўлкасидан юриш, бекат ёки пиёдалар ўтиш жойидан юриш, чироқлардан нотўғри фойдаланиш, лой сачратиш",
+    "ru": "Несоблюдение знаков и разметки, езда по тротуару или пешеходной дорожке, через остановки или пешеходные переходы, нарушение правил пользования фарами, обрызгивание грязью"
+   },
+   "bhmMin": 1,
+   "bhmMax": 1,
+   "article": {
+    "uz_latn": "128-modda",
+    "uz_cyrl": "128-модда",
+    "ru": "ст. 128"
+   },
+   "facts": [
+    {
+     "label": {
+      "uz_latn": "Qo'shimcha",
+      "uz_cyrl": "Қўшимча",
+      "ru": "Дополнительно"
+     },
+     "value": {
+      "uz_latn": "Yuk avtomobilida chetki chap qatorda yurish ham shu modda bo'yicha",
+      "uz_cyrl": "Юк автомобилида четки чап қаторда юриш ҳам шу модда бўйича",
+      "ru": "Сюда же — движение грузовика по крайней левой полосе"
+     }
+    }
+   ]
+  },
+  {
+   "id": "128-7-1",
+   "cat": "signals",
+   "title": {
+    "uz_latn": "Yo'nalishli transport uchun ajratilgan tasmadan yurish",
+    "uz_cyrl": "Йўналишли транспорт учун ажратилган тасмадан юриш",
+    "ru": "Движение по полосе для маршрутного транспорта"
+   },
+   "bhmMin": 1,
+   "bhmMax": 1,
+   "article": {
+    "uz_latn": "128⁷-modda, 1-qism",
+    "uz_cyrl": "128⁷-модда, 1-қисм",
+    "ru": "ст. 128⁷, ч. 1"
+   },
+   "facts": [
+    {
+     "label": {
+      "uz_latn": "Takroran (1 yil ichida)",
+      "uz_cyrl": "Такроран (1 йил ичида)",
+      "ru": "Повторно (в течение года)"
+     },
+     "value": {
+      "uz_latn": "1 320 000 so'm · 3 BHM",
+      "uz_cyrl": "1 320 000 сўм · 3 БҲМ",
+      "ru": "1 320 000 сум · 3 БРВ"
+     }
+    }
+   ]
+  },
+  {
+   "id": "128-5-2",
+   "cat": "manoeuvre",
+   "title": {
+    "uz_latn": "Qarama-qarshi harakat tomoniga chiqish yoki avariya holatini yuzaga keltirish",
+    "uz_cyrl": "Қарама-қарши ҳаракат томонига чиқиш ёки авария ҳолатини юзага келтириш",
+    "ru": "Выезд на встречную полосу или создание аварийной ситуации"
+   },
+   "bhmMin": 10,
+   "bhmMax": 10,
+   "article": {
+    "uz_latn": "128⁵-modda, 2-qism",
+    "uz_cyrl": "128⁵-модда, 2-қисм",
+    "ru": "ст. 128⁵, ч. 2"
+   },
+   "facts": []
+  },
+  {
+   "id": "128-5-1",
+   "cat": "manoeuvre",
+   "title": {
+    "uz_latn": "Ko'k yoki qizil mayoqchali tezkor va maxsus xizmat transportiga yo'l bermaslik",
+    "uz_cyrl": "Кўк ёки қизил маёқчали тезкор ва махсус хизмат транспортига йўл бермаслик",
+    "ru": "Помеха транспорту экстренных служб с синим или красным маячком"
+   },
+   "bhmMin": 5,
+   "bhmMax": 5,
+   "article": {
+    "uz_latn": "128⁵-modda, 1-qism",
+    "uz_cyrl": "128⁵-модда, 1-қисм",
+    "ru": "ст. 128⁵, ч. 1"
+   },
+   "facts": []
+  },
+  {
+   "id": "128-9",
+   "cat": "manoeuvre",
+   "title": {
+    "uz_latn": "Quvib o'tish qoidalarini buzish",
+    "uz_cyrl": "Қувиб ўтиш қоидаларини бузиш",
+    "ru": "Нарушение правил обгона"
+   },
+   "bhmMin": 3,
+   "bhmMax": 3,
+   "article": {
+    "uz_latn": "128⁹-modda",
+    "uz_cyrl": "128⁹-модда",
+    "ru": "ст. 128⁹"
+   },
+   "facts": []
+  },
+  {
+   "id": "128-10-1",
+   "cat": "manoeuvre",
+   "title": {
+    "uz_latn": "Yo'l bezoriligi: boshqa transportga qasddan to'sqinlik qilish, drift, qatorni sababsiz keskin almashtirish (3 va undan ko'p marta)",
+    "uz_cyrl": "Йўл безорилиги: бошқа транспортга қасддан тўсқинлик қилиш, дрифт, қаторни сабабсиз кескин алмаштириш (3 ва ундан кўп марта)",
+    "ru": "Дорожное хулиганство: умышленная помеха другим, дрифт, резкая смена полосы без причины (3 и более раз)"
+   },
+   "bhmMin": 25,
+   "bhmMax": 25,
+   "article": {
+    "uz_latn": "128¹⁰-modda, 1-qism",
+    "uz_cyrl": "128¹⁰-модда, 1-қисм",
+    "ru": "ст. 128¹⁰, ч. 1"
+   },
+   "facts": [
+    {
+     "label": {
+      "uz_latn": "Qo'shimcha",
+      "uz_cyrl": "Қўшимча",
+      "ru": "Дополнительно"
+     },
+     "value": {
+      "uz_latn": "Haydovchilik huquqidan 1–2 yilga mahrum qilish",
+      "uz_cyrl": "Ҳайдовчилик ҳуқуқидан 1–2 йилга маҳрум қилиш",
+      "ru": "Лишение права управления на 1–2 года"
+     }
+    }
+   ]
+  },
+  {
+   "id": "128-10-2",
+   "cat": "manoeuvre",
+   "title": {
+    "uz_latn": "Yo'l bezoriligi — haydovchilik huquqi yo'q yoki mahrum qilingan shaxs tomonidan",
+    "uz_cyrl": "Йўл безорилиги — ҳайдовчилик ҳуқуқи йўқ ёки маҳрум қилинган шахс томонидан",
+    "ru": "Дорожное хулиганство лицом без права управления или лишённым его"
+   },
+   "bhmMin": 50,
+   "bhmMax": 50,
+   "article": {
+    "uz_latn": "128¹⁰-modda, 2-qism",
+    "uz_cyrl": "128¹⁰-модда, 2-қисм",
+    "ru": "ст. 128¹⁰, ч. 2"
+   },
+   "facts": [
+    {
+     "label": {
+      "uz_latn": "Qo'shimcha",
+      "uz_cyrl": "Қўшимча",
+      "ru": "Дополнительно"
+     },
+     "value": {
+      "uz_latn": "Yoki 15 sutkaga ma'muriy qamoq",
+      "uz_cyrl": "Ёки 15 суткага маъмурий қамоқ",
+      "ru": "Либо административный арест на 15 суток"
+     }
+    }
+   ]
+  },
+  {
+   "id": "129",
+   "cat": "manoeuvre",
+   "title": {
+    "uz_latn": "Xavf tug'diruvchi guruh bo'lib harakatlanishda qatnashish",
+    "uz_cyrl": "Хавф туғдирувчи гуруҳ бўлиб ҳаракатланишда қатнашиш",
+    "ru": "Участие в опасном групповом передвижении"
+   },
+   "bhmMin": 5,
+   "bhmMax": 5,
+   "article": {
+    "uz_latn": "129-modda",
+    "uz_cyrl": "129-модда",
+    "ru": "ст. 129"
+   },
+   "facts": []
+  },
+  {
+   "id": "130",
+   "cat": "manoeuvre",
+   "title": {
+    "uz_latn": "Temir yo'l kesishmasidan o'tish qoidalarini buzish",
+    "uz_cyrl": "Темир йўл кесишмасидан ўтиш қоидаларини бузиш",
+    "ru": "Нарушение правил проезда железнодорожного переезда"
+   },
+   "bhmMin": 5,
+   "bhmMax": 5,
+   "article": {
+    "uz_latn": "130-modda",
+    "uz_cyrl": "130-модда",
+    "ru": "ст. 130"
+   },
+   "facts": []
+  },
+  {
+   "id": "128-6",
+   "cat": "parking",
+   "title": {
+    "uz_latn": "To'xtash yoki to'xtab turish qoidalarini buzish",
+    "uz_cyrl": "Тўхташ ёки тўхтаб туриш қоидаларини бузиш",
+    "ru": "Нарушение правил остановки или стоянки"
+   },
+   "bhmMin": 2,
+   "bhmMax": 2,
+   "article": {
+    "uz_latn": "128⁶-modda",
+    "uz_cyrl": "128⁶-модда",
+    "ru": "ст. 128⁶"
+   },
+   "facts": [
+    {
+     "label": {
+      "uz_latn": "Qo'shimcha",
+      "uz_cyrl": "Қўшимча",
+      "ru": "Дополнительно"
+     },
+     "value": {
+      "uz_latn": "Yoki ma'muriy ogohlantirish (jarimasiz)",
+      "uz_cyrl": "Ёки маъмурий огоҳлантириш (жаримасиз)",
+      "ru": "Либо административное предупреждение (без штрафа)"
+     }
+    }
+   ]
+  },
+  {
+   "id": "125-1",
+   "cat": "safety",
+   "title": {
+    "uz_latn": "Xavfsizlik kamarini taqmaslik (yo'lovchini kamarsiz tashish), mototsiklda shlemsiz yurish",
+    "uz_cyrl": "Хавфсизлик камарини тақмаслик (йўловчини камарсиз ташиш), мотоциклда шлемсиз юриш",
+    "ru": "Непристёгнутый ремень безопасности (в том числе у пассажира), езда на мотоцикле без шлема"
+   },
+   "bhmMin": 0.5,
+   "bhmMax": 0.5,
+   "article": {
+    "uz_latn": "125-modda, 1-qism",
+    "uz_cyrl": "125-модда, 1-қисм",
+    "ru": "ст. 125, ч. 1"
+   },
+   "facts": [
+    {
+     "label": {
+      "uz_latn": "Qo'shimcha",
+      "uz_cyrl": "Қўшимча",
+      "ru": "Дополнительно"
+     },
+     "value": {
+      "uz_latn": "Yoki ma'muriy ogohlantirish (jarimasiz)",
+      "uz_cyrl": "Ёки маъмурий огоҳлантириш (жаримасиз)",
+      "ru": "Либо административное предупреждение (без штрафа)"
+     }
+    }
+   ]
+  },
+  {
+   "id": "128-1-phone",
+   "cat": "safety",
+   "title": {
+    "uz_latn": "Haydash paytida telefondan qo'lda foydalanish",
+    "uz_cyrl": "Ҳайдаш пайтида телефондан қўлда фойдаланиш",
+    "ru": "Использование телефона в руках во время движения"
+   },
+   "bhmMin": 3,
+   "bhmMax": 3,
+   "article": {
+    "uz_latn": "128¹-modda",
+    "uz_cyrl": "128¹-модда",
+    "ru": "ст. 128¹"
+   },
+   "facts": [
+    {
+     "label": {
+      "uz_latn": "Qo'shimcha",
+      "uz_cyrl": "Қўшимча",
+      "ru": "Дополнительно"
+     },
+     "value": {
+      "uz_latn": "Yoki ma'muriy ogohlantirish. Quloqchin yoki qo'lsiz ulanish orqali gaplashish mumkin",
+      "uz_cyrl": "Ёки маъмурий огоҳлантириш. Қулоқчин ёки қўлсиз уланиш орқали гаплашиш мумкин",
+      "ru": "Либо административное предупреждение. Разговор через гарнитуру или «громкую связь» разрешён"
+     }
+    }
+   ]
+  },
+  {
+   "id": "128-2",
+   "cat": "safety",
+   "title": {
+    "uz_latn": "Haydash paytida old monitorda video yoki teleko'rsatuv ko'rish",
+    "uz_cyrl": "Ҳайдаш пайтида олд мониторда видео ёки телекўрсатув кўриш",
+    "ru": "Просмотр видео или телепрограмм на переднем мониторе во время движения"
+   },
+   "bhmMin": 1,
+   "bhmMax": 1,
+   "article": {
+    "uz_latn": "128²-modda",
+    "uz_cyrl": "128²-модда",
+    "ru": "ст. 128²"
+   },
+   "facts": [
+    {
+     "label": {
+      "uz_latn": "Qo'shimcha",
+      "uz_cyrl": "Қўшимча",
+      "ru": "Дополнительно"
+     },
+     "value": {
+      "uz_latn": "Yoki ma'muriy ogohlantirish (jarimasiz)",
+      "uz_cyrl": "Ёки маъмурий огоҳлантириш (жаримасиз)",
+      "ru": "Либо административное предупреждение (без штрафа)"
+     }
+    }
+   ]
+  },
+  {
+   "id": "131-1",
+   "cat": "alcohol",
+   "title": {
+    "uz_latn": "Mast holda (alkogol, giyohvand yoki psixotrop modda ta'sirida) haydash",
+    "uz_cyrl": "Маст ҳолда (алкоголь, гиёҳванд ёки психотроп модда таъсирида) ҳайдаш",
+    "ru": "Управление в состоянии опьянения (алкоголь, наркотики, психотропные вещества)"
+   },
+   "bhmMin": 40,
+   "bhmMax": 40,
+   "article": {
+    "uz_latn": "131-modda, 1-qism",
+    "uz_cyrl": "131-модда, 1-қисм",
+    "ru": "ст. 131, ч. 1"
+   },
+   "facts": [
+    {
+     "label": {
+      "uz_latn": "Qo'shimcha",
+      "uz_cyrl": "Қўшимча",
+      "ru": "Дополнительно"
+     },
+     "value": {
+      "uz_latn": "Haydovchilik huquqidan 3 yilga mahrum qilish",
+      "uz_cyrl": "Ҳайдовчилик ҳуқуқидан 3 йилга маҳрум қилиш",
+      "ru": "Лишение права управления на 3 года"
+     }
+    }
+   ]
+  },
+  {
+   "id": "131-2",
+   "cat": "alcohol",
+   "title": {
+    "uz_latn": "Mast holda haydash — haydovchilik huquqi yo'q shaxs tomonidan",
+    "uz_cyrl": "Маст ҳолда ҳайдаш — ҳайдовчилик ҳуқуқи йўқ шахс томонидан",
+    "ru": "Управление в состоянии опьянения лицом без права управления"
+   },
+   "bhmMin": 50,
+   "bhmMax": 50,
+   "article": {
+    "uz_latn": "131-modda, 2-qism",
+    "uz_cyrl": "131-модда, 2-қисм",
+    "ru": "ст. 131, ч. 2"
+   },
+   "facts": [
+    {
+     "label": {
+      "uz_latn": "Qo'shimcha",
+      "uz_cyrl": "Қўшимча",
+      "ru": "Дополнительно"
+     },
+     "value": {
+      "uz_latn": "Yoki 15 sutkaga ma'muriy qamoq",
+      "uz_cyrl": "Ёки 15 суткага маъмурий қамоқ",
+      "ru": "Либо административный арест на 15 суток"
+     }
+    }
+   ]
+  },
+  {
+   "id": "136-1",
+   "cat": "alcohol",
+   "title": {
+    "uz_latn": "Mastlikni tekshirishdan bo'yin tovlash",
+    "uz_cyrl": "Мастликни текширишдан бўйин товлаш",
+    "ru": "Отказ от освидетельствования на состояние опьянения"
+   },
+   "bhmMin": 30,
+   "bhmMax": 30,
+   "article": {
+    "uz_latn": "136-modda, 1-qism",
+    "uz_cyrl": "136-модда, 1-қисм",
+    "ru": "ст. 136, ч. 1"
+   },
+   "facts": [
+    {
+     "label": {
+      "uz_latn": "Qo'shimcha",
+      "uz_cyrl": "Қўшимча",
+      "ru": "Дополнительно"
+     },
+     "value": {
+      "uz_latn": "Haydovchilik huquqidan 3 yilga mahrum qilish",
+      "uz_cyrl": "Ҳайдовчилик ҳуқуқидан 3 йилга маҳрум қилиш",
+      "ru": "Лишение права управления на 3 года"
+     }
+    }
+   ]
+  },
+  {
+   "id": "136-2",
+   "cat": "alcohol",
+   "title": {
+    "uz_latn": "Tekshiruvdan bo'yin tovlash — haydovchilik huquqi yo'q shaxs tomonidan",
+    "uz_cyrl": "Текширувдан бўйин товлаш — ҳайдовчилик ҳуқуқи йўқ шахс томонидан",
+    "ru": "Отказ от освидетельствования лицом без права управления"
+   },
+   "bhmMin": 50,
+   "bhmMax": 50,
+   "article": {
+    "uz_latn": "136-modda, 2-qism",
+    "uz_cyrl": "136-модда, 2-қисм",
+    "ru": "ст. 136, ч. 2"
+   },
+   "facts": [
+    {
+     "label": {
+      "uz_latn": "Qo'shimcha",
+      "uz_cyrl": "Қўшимча",
+      "ru": "Дополнительно"
+     },
+     "value": {
+      "uz_latn": "Yoki 15 sutkagacha ma'muriy qamoq",
+      "uz_cyrl": "Ёки 15 суткагача маъмурий қамоқ",
+      "ru": "Либо административный арест до 15 суток"
+     }
+    }
+   ]
+  },
+  {
+   "id": "135-1",
+   "cat": "docs",
+   "title": {
+    "uz_latn": "Haydovchilik guvohnomasi, texpasport, sug'urta polisi yoki boshqa majburiy hujjat yonida bo'lmasa",
+    "uz_cyrl": "Ҳайдовчилик гувоҳномаси, техпаспорт, суғурта полиси ёки бошқа мажбурий ҳужжат ёнида бўлмаса",
+    "ru": "Управление без водительского удостоверения, техпаспорта, страхового полиса или иных обязательных документов при себе"
+   },
+   "bhmMin": 1,
+   "bhmMax": 1,
+   "article": {
+    "uz_latn": "135-modda, 1-qism",
+    "uz_cyrl": "135-модда, 1-қисм",
+    "ru": "ст. 135, ч. 1"
+   },
+   "facts": [
+    {
+     "label": {
+      "uz_latn": "Qo'shimcha",
+      "uz_cyrl": "Қўшимча",
+      "ru": "Дополнительно"
+     },
+     "value": {
+      "uz_latn": "ID-karta yoki biometrik pasport yoningizda bo'lsa, guvohnoma, texpasport, polis va tonirovka ruxsatnomasini olib yurish shart emas",
+      "uz_cyrl": "ID-карта ёки биометрик паспорт ёнингизда бўлса, гувоҳнома, техпаспорт, полис ва тонировка рухсатномасини олиб юриш шарт эмас",
+      "ru": "При наличии ID-карты или биометрического паспорта удостоверение, техпаспорт, полис и разрешение на тонировку можно не возить"
+     }
+    }
+   ]
+  },
+  {
+   "id": "135-2",
+   "cat": "docs",
+   "title": {
+    "uz_latn": "Haydovchilik huquqisiz haydash yoki boshqaruvni huquqi yo'q shaxsga topshirish",
+    "uz_cyrl": "Ҳайдовчилик ҳуқуқисиз ҳайдаш ёки бошқарувни ҳуқуқи йўқ шахсга топшириш",
+    "ru": "Управление без права управления или передача управления лицу без такого права"
+   },
+   "bhmMin": 5,
+   "bhmMax": 5,
+   "article": {
+    "uz_latn": "135-modda, 2-qism",
+    "uz_cyrl": "135-модда, 2-қисм",
+    "ru": "ст. 135, ч. 2"
+   },
+   "facts": []
+  },
+  {
+   "id": "135-3",
+   "cat": "docs",
+   "title": {
+    "uz_latn": "Haydovchilik huquqidan mahrum qilingan shaxsning haydashi",
+    "uz_cyrl": "Ҳайдовчилик ҳуқуқидан маҳрум қилинган шахснинг ҳайдаши",
+    "ru": "Управление лицом, лишённым права управления"
+   },
+   "bhmMin": 50,
+   "bhmMax": 50,
+   "article": {
+    "uz_latn": "135-modda, 3-qism",
+    "uz_cyrl": "135-модда, 3-қисм",
+    "ru": "ст. 135, ч. 3"
+   },
+   "facts": []
+  },
+  {
+   "id": "135-1-osago",
+   "cat": "docs",
+   "title": {
+    "uz_latn": "Sug'urta polisida ko'rsatilmagan davrda yoki polisga kiritilmagan haydovchi bilan haydash",
+    "uz_cyrl": "Суғурта полисида кўрсатилмаган даврда ёки полисга киритилмаган ҳайдовчи билан ҳайдаш",
+    "ru": "Управление вне периода, указанного в полисе ОСАГО, или водителем, не вписанным в полис"
+   },
+   "bhmMin": 0.5,
+   "bhmMax": 0.5,
+   "article": {
+    "uz_latn": "135¹-modda",
+    "uz_cyrl": "135¹-модда",
+    "ru": "ст. 135¹"
+   },
+   "facts": [
+    {
+     "label": {
+      "uz_latn": "Qo'shimcha",
+      "uz_cyrl": "Қўшимча",
+      "ru": "Дополнительно"
+     },
+     "value": {
+      "uz_latn": "Yoki ma'muriy ogohlantirish (jarimasiz)",
+      "uz_cyrl": "Ёки маъмурий огоҳлантириш (жаримасиз)",
+      "ru": "Либо административное предупреждение (без штрафа)"
+     }
+    }
+   ]
+  },
+  {
+   "id": "125-2",
+   "cat": "vehicle",
+   "title": {
+    "uz_latn": "Ro'yxatdan yoki texnik ko'rikdan o'tmagan, taqiqlovchi nosozligi bor, o't o'chirgich, aptechka, avariya belgisi, nur qaytargichli kamzul yoki oyna sindirish bolg'achasi bo'lmagan avtomobilni haydash",
+    "uz_cyrl": "Рўйхатдан ёки техник кўрикдан ўтмаган, тақиқловчи носозлиги бор, ўт ўчиргич, аптечка, авария белгиси, нур қайтаргичли камзул ёки ойна синдириш болғачаси бўлмаган автомобилни ҳайдаш",
+    "ru": "Управление авто без регистрации или техосмотра, с запрещающей неисправностью, без огнетушителя, аптечки, знака аварийной остановки, светоотражающего жилета или молотка для стёкол"
+   },
+   "bhmMin": 0.5,
+   "bhmMax": 0.5,
+   "article": {
+    "uz_latn": "125-modda, 2-qism",
+    "uz_cyrl": "125-модда, 2-қисм",
+    "ru": "ст. 125, ч. 2"
+   },
+   "facts": [
+    {
+     "label": {
+      "uz_latn": "Qo'shimcha",
+      "uz_cyrl": "Қўшимча",
+      "ru": "Дополнительно"
+     },
+     "value": {
+      "uz_latn": "Yoki ma'muriy ogohlantirish (jarimasiz)",
+      "uz_cyrl": "Ёки маъмурий огоҳлантириш (жаримасиз)",
+      "ru": "Либо административное предупреждение (без штрафа)"
+     }
+    }
+   ]
+  },
+  {
+   "id": "125-3",
+   "cat": "vehicle",
+   "title": {
+    "uz_latn": "Tormoz, rul yoki shatak qurilmasi nosoz, ruxsatsiz qayta jihozlangan yoki shovqini me'yordan ortiq avtomobilni haydash",
+    "uz_cyrl": "Тормоз, руль ёки шатак қурилмаси носоз, рухсатсиз қайта жиҳозланган ёки шовқини меъёрдан ортиқ автомобилни ҳайдаш",
+    "ru": "Управление авто с неисправными тормозами, рулём или сцепкой, переоборудованным без разрешения или с превышением нормы шума"
+   },
+   "bhmMin": 1,
+   "bhmMax": 1,
+   "article": {
+    "uz_latn": "125-modda, 3-qism",
+    "uz_cyrl": "125-модда, 3-қисм",
+    "ru": "ст. 125, ч. 3"
+   },
+   "facts": []
+  },
+  {
+   "id": "125-5",
+   "cat": "vehicle",
+   "title": {
+    "uz_latn": "Foydalanish taqiqlangan yoki davlat raqami o'zboshimchalik bilan yechilgan avtomobilni haydash",
+    "uz_cyrl": "Фойдаланиш тақиқланган ёки давлат рақами ўзбошимчалик билан ечилган автомобилни ҳайдаш",
+    "ru": "Управление авто, эксплуатация которого запрещена, или со снятыми номерами"
+   },
+   "bhmMin": 5,
+   "bhmMax": 5,
+   "article": {
+    "uz_latn": "125-modda, 5-qism",
+    "uz_cyrl": "125-модда, 5-қисм",
+    "ru": "ст. 125, ч. 5"
+   },
+   "facts": []
+  },
+  {
+   "id": "125-6",
+   "cat": "vehicle",
+   "title": {
+    "uz_latn": "Boshqa transport vositasining davlat raqami bilan haydash",
+    "uz_cyrl": "Бошқа транспорт воситасининг давлат рақами билан ҳайдаш",
+    "ru": "Управление авто с чужими номерными знаками"
+   },
+   "bhmMin": 10,
+   "bhmMax": 10,
+   "article": {
+    "uz_latn": "125-modda, 6-qism",
+    "uz_cyrl": "125-модда, 6-қисм",
+    "ru": "ст. 125, ч. 6"
+   },
+   "facts": []
+  },
+  {
+   "id": "126",
+   "cat": "vehicle",
+   "title": {
+    "uz_latn": "Ruxsatnomasiz tonirovka (qoraytirilgan yoki ko'zgusimon oyna), ko'rishni cheklaydigan qoplama",
+    "uz_cyrl": "Рухсатномасиз тонировка (қорайтирилган ёки кўзгусимон ойна), кўришни чеклайдиган қоплама",
+    "ru": "Тонировка (затемнённые или зеркальные стёкла) без разрешения, покрытия, ограничивающие обзор"
+   },
+   "bhmMin": 25,
+   "bhmMax": 25,
+   "article": {
+    "uz_latn": "126-modda",
+    "uz_cyrl": "126-модда",
+    "ru": "ст. 126"
+   },
+   "facts": [
+    {
+     "label": {
+      "uz_latn": "Takroran (1 yil ichida)",
+      "uz_cyrl": "Такроран (1 йил ичида)",
+      "ru": "Повторно (в течение года)"
+     },
+     "value": {
+      "uz_latn": "17 600 000 so'm · 40 BHM",
+      "uz_cyrl": "17 600 000 сўм · 40 БҲМ",
+      "ru": "17 600 000 сум · 40 БРВ"
+     }
+    }
+   ]
+  },
+  {
+   "id": "127-1",
+   "cat": "vehicle",
+   "title": {
+    "uz_latn": "Sababsiz signal berish, zavod nazarda tutmagan tovush yoki yorug'lik qurilmasini o'rnatish",
+    "uz_cyrl": "Сабабсиз сигнал бериш, завод назарда тутмаган товуш ёки ёруғлик қурилмасини ўрнатиш",
+    "ru": "Подача звукового сигнала без причины, установка незаводских звуковых или световых устройств"
+   },
+   "bhmMin": 3,
+   "bhmMax": 3,
+   "article": {
+    "uz_latn": "127-modda, 1-qism",
+    "uz_cyrl": "127-модда, 1-қисм",
+    "ru": "ст. 127, ч. 1"
+   },
+   "facts": []
+  },
+  {
+   "id": "127-2",
+   "cat": "vehicle",
+   "title": {
+    "uz_latn": "Ruxsatsiz maxsus tovush yoki yorug'lik qurilmasi (mayoqcha, krya-krya), davlat raqamini to'suvchi narsa yoki qoplama",
+    "uz_cyrl": "Рухсатсиз махсус товуш ёки ёруғлик қурилмаси (маёқча, кря-кря), давлат рақамини тўсувчи нарса ёки қоплама",
+    "ru": "Спецсигналы (маячки, «крякалки») без разрешения, предметы или покрытия, мешающие читать номер"
+   },
+   "bhmMin": 1,
+   "bhmMax": 3,
+   "article": {
+    "uz_latn": "127-modda, 2-qism",
+    "uz_cyrl": "127-модда, 2-қисм",
+    "ru": "ст. 127, ч. 2"
+   },
+   "facts": [
+    {
+     "label": {
+      "uz_latn": "Qo'shimcha",
+      "uz_cyrl": "Қўшимча",
+      "ru": "Дополнительно"
+     },
+     "value": {
+      "uz_latn": "Qurilmalar musodara qilinadi",
+      "uz_cyrl": "Қурилмалар мусодара қилинади",
+      "ru": "Устройства конфискуются"
+     }
+    }
+   ]
+  },
+  {
+   "id": "125-3-gas",
+   "cat": "vehicle",
+   "title": {
+    "uz_latn": "Gazda (metan, propan) ishlaydigan avtomobildan foydalanishda xavfsizlik qoidalarini buzish",
+    "uz_cyrl": "Газда (метан, пропан) ишлайдиган автомобилдан фойдаланишда хавфсизлик қоидаларини бузиш",
+    "ru": "Нарушение правил безопасности при эксплуатации авто на газе (метан, пропан)"
+   },
+   "bhmMin": 5,
+   "bhmMax": 5,
+   "article": {
+    "uz_latn": "125³-modda",
+    "uz_cyrl": "125³-модда",
+    "ru": "ст. 125³"
+   },
+   "facts": []
+  },
+  {
+   "id": "128-8-1",
+   "cat": "cargo",
+   "title": {
+    "uz_latn": "Odam tashish qoidalarini buzish",
+    "uz_cyrl": "Одам ташиш қоидаларини бузиш",
+    "ru": "Нарушение правил перевозки людей"
+   },
+   "bhmMin": 2,
+   "bhmMax": 2,
+   "article": {
+    "uz_latn": "128⁸-modda, 1-qism",
+    "uz_cyrl": "128⁸-модда, 1-қисм",
+    "ru": "ст. 128⁸, ч. 1"
+   },
+   "facts": []
+  },
+  {
+   "id": "125-1-1",
+   "cat": "cargo",
+   "title": {
+    "uz_latn": "Yuk tashish yoki shatakka olish qoidalarini buzish",
+    "uz_cyrl": "Юк ташиш ёки шатакка олиш қоидаларини бузиш",
+    "ru": "Нарушение правил перевозки грузов или буксировки"
+   },
+   "bhmMin": 10,
+   "bhmMax": 10,
+   "article": {
+    "uz_latn": "125¹-modda, 1-qism",
+    "uz_cyrl": "125¹-модда, 1-қисм",
+    "ru": "ст. 125¹, ч. 1"
+   },
+   "facts": []
+  },
+  {
+   "id": "125-1-2",
+   "cat": "cargo",
+   "title": {
+    "uz_latn": "Gabarit yoki vazn me'yordan 10% gacha ortiq",
+    "uz_cyrl": "Габарит ёки вазн меъёрдан 10% гача ортиқ",
+    "ru": "Превышение габаритов или массы до 10%"
+   },
+   "bhmMin": 10,
+   "bhmMax": 10,
+   "article": {
+    "uz_latn": "125¹-modda, 2-qism",
+    "uz_cyrl": "125¹-модда, 2-қисм",
+    "ru": "ст. 125¹, ч. 2"
+   },
+   "facts": []
+  },
+  {
+   "id": "125-1-3",
+   "cat": "cargo",
+   "title": {
+    "uz_latn": "Gabarit yoki vazn me'yordan 10–20% ortiq",
+    "uz_cyrl": "Габарит ёки вазн меъёрдан 10–20% ортиқ",
+    "ru": "Превышение габаритов или массы на 10–20%"
+   },
+   "bhmMin": 15,
+   "bhmMax": 15,
+   "article": {
+    "uz_latn": "125¹-modda, 3-qism",
+    "uz_cyrl": "125¹-модда, 3-қисм",
+    "ru": "ст. 125¹, ч. 3"
+   },
+   "facts": []
+  },
+  {
+   "id": "125-1-4",
+   "cat": "cargo",
+   "title": {
+    "uz_latn": "Gabarit yoki vazn me'yordan 20% dan ortiq, og'ir, yirik yoki xavfli yukni ruxsatnomasiz tashish",
+    "uz_cyrl": "Габарит ёки вазн меъёрдан 20% дан ортиқ, оғир, йирик ёки хавфли юкни рухсатномасиз ташиш",
+    "ru": "Превышение габаритов или массы более 20%, перевозка тяжёлых, крупногабаритных или опасных грузов без разрешения"
+   },
+   "bhmMin": 20,
+   "bhmMax": 20,
+   "article": {
+    "uz_latn": "125¹-modda, 4-qism",
+    "uz_cyrl": "125¹-модда, 4-қисм",
+    "ru": "ст. 125¹, ч. 4"
+   },
+   "facts": []
+  },
+  {
+   "id": "133",
+   "cat": "accident",
+   "title": {
+    "uz_latn": "Qoidabuzarlik jabrlanuvchiga yengil tan jarohati yoki katta moddiy zarar (5 BHM dan ortiq) yetkazsa",
+    "uz_cyrl": "Қоидабузарлик жабрланувчига енгил тан жароҳати ёки катта моддий зарар (5 БҲМ дан ортиқ) етказса",
+    "ru": "Нарушение ПДД, повлёкшее лёгкий вред здоровью или значительный ущерб (более 5 БРВ)"
+   },
+   "bhmMin": 5,
+   "bhmMax": 7,
+   "article": {
+    "uz_latn": "133-modda",
+    "uz_cyrl": "133-модда",
+    "ru": "ст. 133"
+   },
+   "facts": [
+    {
+     "label": {
+      "uz_latn": "Qo'shimcha",
+      "uz_cyrl": "Қўшимча",
+      "ru": "Дополнительно"
+     },
+     "value": {
+      "uz_latn": "Yoki haydovchilik huquqidan 1–3 yilga mahrum qilish",
+      "uz_cyrl": "Ёки ҳайдовчилик ҳуқуқидан 1–3 йилга маҳрум қилиш",
+      "ru": "Либо лишение права управления на 1–3 года"
+     }
+    }
+   ]
+  },
+  {
+   "id": "134",
+   "cat": "accident",
+   "title": {
+    "uz_latn": "Qoidabuzarlik transport vositasi yoki boshqa mol-mulk shikastlanishiga olib kelsa",
+    "uz_cyrl": "Қоидабузарлик транспорт воситаси ёки бошқа мол-мулк шикастланишига олиб келса",
+    "ru": "Нарушение ПДД, повлёкшее повреждение транспортных средств или иного имущества"
+   },
+   "bhmMin": 2,
+   "bhmMax": 4,
+   "article": {
+    "uz_latn": "134-modda",
+    "uz_cyrl": "134-модда",
+    "ru": "ст. 134"
+   },
+   "facts": [
+    {
+     "label": {
+      "uz_latn": "Qo'shimcha",
+      "uz_cyrl": "Қўшимча",
+      "ru": "Дополнительно"
+     },
+     "value": {
+      "uz_latn": "Yoki haydovchilik huquqidan 6 oydan 1 yilgacha mahrum qilish. Ikki tomon YTH xabarnomasini (yevroprotokol) tuzsa — jarima yo'q",
+      "uz_cyrl": "Ёки ҳайдовчилик ҳуқуқидан 6 ойдан 1 йилгача маҳрум қилиш. Икки томон ЙТҲ хабарномасини (европротокол) тузса — жарима йўқ",
+      "ru": "Либо лишение права управления на срок от 6 месяцев до 1 года. Если участники оформили извещение о ДТП (европротокол) — штрафа нет"
+     }
+    }
+   ]
+  },
+  {
+   "id": "137-1",
+   "cat": "accident",
+   "title": {
+    "uz_latn": "Yo'l-transport hodisasi joyidan ketib qolish",
+    "uz_cyrl": "Йўл-транспорт ҳодисаси жойидан кетиб қолиш",
+    "ru": "Оставление места ДТП"
+   },
+   "bhmMin": 15,
+   "bhmMax": 15,
+   "article": {
+    "uz_latn": "137-modda, 1-qism",
+    "uz_cyrl": "137-модда, 1-қисм",
+    "ru": "ст. 137, ч. 1"
+   },
+   "facts": []
+  },
+  {
+   "id": "137-2",
+   "cat": "accident",
+   "title": {
+    "uz_latn": "Jarohat yoki katta zarar bo'lgan YTH joyidan ketib qolish",
+    "uz_cyrl": "Жароҳат ёки катта зарар бўлган ЙТҲ жойидан кетиб қолиш",
+    "ru": "Оставление места ДТП с пострадавшими или значительным ущербом"
+   },
+   "bhmMin": 30,
+   "bhmMax": 30,
+   "article": {
+    "uz_latn": "137-modda, 2-qism",
+    "uz_cyrl": "137-модда, 2-қисм",
+    "ru": "ст. 137, ч. 2"
+   },
+   "facts": [
+    {
+     "label": {
+      "uz_latn": "Qo'shimcha",
+      "uz_cyrl": "Қўшимча",
+      "ru": "Дополнительно"
+     },
+     "value": {
+      "uz_latn": "Yoki haydovchilik huquqidan 3 yilga mahrum qilish, yoki 15 sutkagacha ma'muriy qamoq",
+      "uz_cyrl": "Ёки ҳайдовчилик ҳуқуқидан 3 йилга маҳрум қилиш, ёки 15 суткагача маъмурий қамоқ",
+      "ru": "Либо лишение права управления на 3 года, либо административный арест до 15 суток"
+     }
+    }
+   ]
+  },
+  {
+   "id": "138-1",
+   "cat": "pedestrians",
+   "title": {
+    "uz_latn": "Piyodaning signalga bo'ysunmasligi, yo'lni belgilanmagan joydan kesib o'tishi, yo'lda telefon yoki boshqa qurilmaga chalg'ishi; velosiped, skuter va mopedda signal va belgilarga rioya qilmaslik",
+    "uz_cyrl": "Пиёданинг сигналга бўйсунмаслиги, йўлни белгиланмаган жойдан кесиб ўтиши, йўлда телефон ёки бошқа қурилмага чалғиши; велосипед, скутер ва мопедда сигнал ва белгиларга риоя қилмаслик",
+    "ru": "Пешеход: неподчинение сигналам, переход в неустановленном месте, телефон или другие гаджеты на проезжей части; велосипед, скутер, мопед — несоблюдение сигналов и знаков"
+   },
+   "bhmMin": 0.3333333333333333,
+   "bhmMax": 0.3333333333333333,
+   "article": {
+    "uz_latn": "138-modda, 1-qism",
+    "uz_cyrl": "138-модда, 1-қисм",
+    "ru": "ст. 138, ч. 1"
+   },
+   "facts": [
+    {
+     "label": {
+      "uz_latn": "Qo'shimcha",
+      "uz_cyrl": "Қўшимча",
+      "ru": "Дополнительно"
+     },
+     "value": {
+      "uz_latn": "Yoki ma'muriy ogohlantirish (jarimasiz)",
+      "uz_cyrl": "Ёки маъмурий огоҳлантириш (жаримасиз)",
+      "ru": "Либо административное предупреждение (без штрафа)"
+     }
+    }
+   ]
+  },
+  {
+   "id": "138-3",
+   "cat": "pedestrians",
+   "title": {
+    "uz_latn": "Piyoda yoki velosipedchining qoidabuzarligi avariya holatini yuzaga keltirsa",
+    "uz_cyrl": "Пиёда ёки велосипедчининг қоидабузарлиги авария ҳолатини юзага келтирса",
+    "ru": "Нарушение пешеходом или велосипедистом, создавшее аварийную ситуацию"
+   },
+   "bhmMin": 1,
+   "bhmMax": 1,
+   "article": {
+    "uz_latn": "138-modda, 3-qism",
+    "uz_cyrl": "138-модда, 3-қисм",
+    "ru": "ст. 138, ч. 3"
+   },
+   "facts": []
+  },
+  {
+   "id": "138-4",
+   "cat": "pedestrians",
+   "title": {
+    "uz_latn": "Yo'lovchining harakat paytida boshi yoki tanasini (qo'ldan tashqari) oynadan chiqarishi",
+    "uz_cyrl": "Йўловчининг ҳаракат пайтида боши ёки танасини (қўлдан ташқари) ойнадан чиқариши",
+    "ru": "Пассажир высовывается из окна во время движения (кроме руки)"
+   },
+   "bhmMin": 1,
+   "bhmMax": 1,
+   "article": {
+    "uz_latn": "138-modda, 4-qism",
+    "uz_cyrl": "138-модда, 4-қисм",
+    "ru": "ст. 138, ч. 4"
+   },
+   "facts": []
+  },
+  {
+   "id": "138-5",
+   "cat": "pedestrians",
+   "title": {
+    "uz_latn": "Nur qaytargich va chiroqsiz velosiped, skuter, mopedda yurish; skuterda odam tashish",
+    "uz_cyrl": "Нур қайтаргич ва чироқсиз велосипед, скутер, мопедда юриш; скутерда одам ташиш",
+    "ru": "Велосипед, скутер, мопед без световозвращателей и фонарей; перевозка людей на скутере"
+   },
+   "bhmMin": 0.5,
+   "bhmMax": 0.5,
+   "article": {
+    "uz_latn": "138-modda, 5-qism",
+    "uz_cyrl": "138-модда, 5-қисм",
+    "ru": "ст. 138, ч. 5"
+   },
+   "facts": []
+  },
+  {
+   "id": "138-6",
+   "cat": "pedestrians",
+   "title": {
+    "uz_latn": "Mast holda velosiped, skuter yoki mopedda qoidani buzish",
+    "uz_cyrl": "Маст ҳолда велосипед, скутер ёки мопедда қоидани бузиш",
+    "ru": "Нарушение ПДД в состоянии опьянения на велосипеде, скутере или мопеде"
+   },
+   "bhmMin": 3,
+   "bhmMax": 3,
+   "article": {
+    "uz_latn": "138-modda, 6-qism",
+    "uz_cyrl": "138-модда, 6-қисм",
+    "ru": "ст. 138, ч. 6"
+   },
+   "facts": []
+  },
+  {
+   "id": "136-3",
+   "cat": "pedestrians",
+   "title": {
+    "uz_latn": "Velosiped, skuter yoki moped haydovchisining mastlikni tekshirishdan bo'yin tovlashi",
+    "uz_cyrl": "Велосипед, скутер ёки мопед ҳайдовчисининг мастликни текширишдан бўйин товлаши",
+    "ru": "Отказ от освидетельствования водителем велосипеда, скутера или мопеда"
+   },
+   "bhmMin": 3,
+   "bhmMax": 3,
+   "article": {
+    "uz_latn": "136-modda, 3-qism",
+    "uz_cyrl": "136-модда, 3-қисм",
+    "ru": "ст. 136, ч. 3"
+   },
+   "facts": []
+  }
+ ]
+}

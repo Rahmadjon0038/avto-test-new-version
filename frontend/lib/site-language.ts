@@ -82,6 +82,16 @@ const translations: Record<LanguageCode, TranslationTree> = {
       telegramFailed: "Telegram orqali kirib bo‘lmadi",
       loginRegisterHint: "Kirishdan oldin ro‘yxatdan o‘tgan bo‘lishingiz kerak."
     },
+    fines: {
+      title: "Jarimalar",
+      count: "{n} ta qoidabuzarlik",
+      search: "Qoidabuzarlik yoki modda",
+      all: "Barchasi",
+      empty: "Hech narsa topilmadi",
+      currency: "so‘m",
+      bhm: "BHM",
+      bhmLine: "Jarimalar BHM asosida hisoblanadi: 1 BHM = {amount} ({date} dan)"
+    },
     roadSigns: {
       title: "Yo‘l belgilari",
       search: "Belgi nomi yoki raqamini kiriting...",
@@ -100,7 +110,7 @@ const translations: Record<LanguageCode, TranslationTree> = {
       memorizeHint: "Belgini bosing — nomi ochiladi. Avval o‘zingiz eslab ko‘ring.",
       revealAll: "Hammasini ochish",
       hideAll: "Hammasini yopish",
-      revealed: "Ochilgan: {n} / {total}",
+      revealed: "{n} / {total} ochildi",
       tapToReveal: "Eslang va bosing",
       quizIntro: "Belgilarni bilishingizni tekshiring: rasmga qarab nomini yoki nomiga qarab rasmini toping.",
       quizGroup: "Guruh",
@@ -123,7 +133,10 @@ const translations: Record<LanguageCode, TranslationTree> = {
       quizCorrect: "To‘g‘ri!",
       quizWrong: "Noto‘g‘ri",
       quizYourAnswer: "Sizning javobingiz",
-      quizKeysHint: "1–4 tugmalari bilan javob bering, Enter — keyingi"
+      quizKeysHint: "1–4 tugmalari bilan javob bering, Enter — keyingi",
+      gridLabel: "Ustunlar",
+      showNames: "Nomlarni ko‘rsatish",
+      hideNames: "Nomlarni yashirish"
     },
     home: {
       hero: "Prava olish endi biz bilan oson!",
@@ -134,6 +147,7 @@ const translations: Record<LanguageCode, TranslationTree> = {
       videosTitle: "Video darsliklar",
       videosDesc: "Mavzulashtirilgan video darsliklar.",
       roadSignsTitle: "Yo‘l belgilari",
+      finesTitle: "Jarimalar",
       theoryTitle: "Nazariya",
       roadSignsDesc: "Barcha belgilar rasmi, raqami va nomi bilan.",
       marathonTitle: "Marafon rejimi",
@@ -414,6 +428,16 @@ const translations: Record<LanguageCode, TranslationTree> = {
       telegramFailed: "Telegram орқали кириб бўлмади",
       loginRegisterHint: "Киришдан олдин рўйхатдан ўтган бўлишингиз керак."
     },
+    fines: {
+      title: "Жарималар",
+      count: "{n} та қоидабузарлик",
+      search: "Қоидабузарлик ёки модда",
+      all: "Барчаси",
+      empty: "Ҳеч нарса топилмади",
+      currency: "сўм",
+      bhm: "БҲМ",
+      bhmLine: "Жарималар БҲМ асосида ҳисобланади: 1 БҲМ = {amount} ({date} дан)"
+    },
     roadSigns: {
       title: "Йўл белгилари",
       search: "Белги номи ёки рақамини киритинг...",
@@ -432,7 +456,7 @@ const translations: Record<LanguageCode, TranslationTree> = {
       memorizeHint: "Белгини босинг — номи очилади. Аввал ўзингиз эслаб кўринг.",
       revealAll: "Ҳаммасини очиш",
       hideAll: "Ҳаммасини ёпиш",
-      revealed: "Очилган: {n} / {total}",
+      revealed: "{n} / {total} очилди",
       tapToReveal: "Эсланг ва босинг",
       quizIntro: "Белгиларни билишингизни текширинг: расмга қараб номини ёки номига қараб расмини топинг.",
       quizGroup: "Гуруҳ",
@@ -455,7 +479,10 @@ const translations: Record<LanguageCode, TranslationTree> = {
       quizCorrect: "Тўғри!",
       quizWrong: "Нотўғри",
       quizYourAnswer: "Сизнинг жавобингиз",
-      quizKeysHint: "1–4 тугмалари билан жавоб беринг, Enter — кейинги"
+      quizKeysHint: "1–4 тугмалари билан жавоб беринг, Enter — кейинги",
+      gridLabel: "Устунлар",
+      showNames: "Номларни кўрсатиш",
+      hideNames: "Номларни яшириш"
     },
     home: {
       hero: "Права олиш энди биз билан осон!",
@@ -466,6 +493,7 @@ const translations: Record<LanguageCode, TranslationTree> = {
       videosTitle: "Видео дарсликлар",
       videosDesc: "Мавзуллаштирилган видео дарсликлар.",
       roadSignsTitle: "Йўл белгилари",
+      finesTitle: "Жарималар",
       theoryTitle: "Назария",
       roadSignsDesc: "Барча белгилар расми, рақами ва номи билан.",
       marathonTitle: "Марафон режими",
@@ -742,6 +770,16 @@ const translations: Record<LanguageCode, TranslationTree> = {
       telegramFailed: "Не удалось войти через Telegram",
       loginRegisterHint: "Перед входом нужно зарегистрироваться."
     },
+    fines: {
+      title: "Штрафы",
+      count: "{n} нарушений",
+      search: "Нарушение или статья",
+      all: "Все",
+      empty: "Ничего не найдено",
+      currency: "сум",
+      bhm: "БРВ",
+      bhmLine: "Штрафы рассчитываются от БРВ: 1 БРВ = {amount} (с {date})"
+    },
     roadSigns: {
       title: "Дорожные знаки",
       search: "Введите название или номер знака...",
@@ -760,7 +798,7 @@ const translations: Record<LanguageCode, TranslationTree> = {
       memorizeHint: "Нажмите на знак — откроется название. Сначала попробуйте вспомнить сами.",
       revealAll: "Открыть все",
       hideAll: "Скрыть все",
-      revealed: "Открыто: {n} / {total}",
+      revealed: "Открыто {n} из {total}",
       tapToReveal: "Вспомните и нажмите",
       quizIntro: "Проверьте, как хорошо вы знаете знаки: найдите название по изображению или изображение по названию.",
       quizGroup: "Группа",
@@ -783,7 +821,10 @@ const translations: Record<LanguageCode, TranslationTree> = {
       quizCorrect: "Правильно!",
       quizWrong: "Неправильно",
       quizYourAnswer: "Ваш ответ",
-      quizKeysHint: "Отвечайте клавишами 1–4, Enter — далее"
+      quizKeysHint: "Отвечайте клавишами 1–4, Enter — далее",
+      gridLabel: "Колонки",
+      showNames: "Показать названия",
+      hideNames: "Скрыть названия"
     },
     home: {
       hero: "Получить права теперь легко вместе с нами!",
@@ -794,6 +835,7 @@ const translations: Record<LanguageCode, TranslationTree> = {
       videosTitle: "Видео уроки",
       videosDesc: "Тематические видеоуроки.",
       roadSignsTitle: "Дорожные знаки",
+      finesTitle: "Штрафы",
       theoryTitle: "Теория",
       roadSignsDesc: "Все знаки с изображением, номером и названием.",
       marathonTitle: "Режим марафона",
