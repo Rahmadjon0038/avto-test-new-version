@@ -8469,3 +8469,113 @@ a.authTelegramBtn {
   .finesAmount { grid-column: 1; grid-row: 2; }
   .finesChevron { grid-column: 2; grid-row: 1 / span 2; }
 }
+
+/* ---------- Shpargalka ---------- */
+.theoryCard[data-page="cheatsheets"] .lucide { color: #34d399; }
+
+.cheatPage { --tone: var(--primary); display: grid; gap: 14px; }
+.cheatHeader { display: flex; align-items: center; gap: 12px; }
+.cheatHeaderTitle { display: grid; gap: 2px; }
+
+.cheatGrid { display: grid; grid-template-columns: repeat(auto-fill, minmax(300px, 1fr)); gap: 10px; }
+.cheatCard {
+  --tone: var(--primary);
+  display: flex; gap: 12px; align-items: flex-start; text-align: left;
+  padding: 14px; border: 1px solid var(--border); border-radius: var(--radius);
+  background: var(--panel); color: var(--text); font: inherit; cursor: pointer;
+  transition: border-color 0.15s ease, transform 0.15s ease;
+}
+.cheatCard:hover { border-color: color-mix(in srgb, var(--tone) 60%, var(--border)); transform: translateY(-1px); }
+.cheatCardIcon {
+  display: inline-grid; place-items: center; flex: none; width: 40px; height: 40px; border-radius: 12px;
+  background: color-mix(in srgb, var(--tone) 18%, transparent); color: var(--tone);
+}
+.cheatCardIcon .lucide { width: 20px; height: 20px; }
+.cheatCardIcon.lg { width: 52px; height: 52px; border-radius: 14px; }
+.cheatCardIcon.lg .lucide { width: 26px; height: 26px; }
+.cheatCardText { display: grid; gap: 4px; min-width: 0; flex: 1; }
+.cheatCardTitle { display: flex; align-items: center; gap: 6px; font-weight: 800; font-size: 15px; }
+.cheatDone { width: 16px; height: 16px; color: #34d399; }
+.cheatCardDesc { font-size: 13px; line-height: 1.4; color: var(--muted, #94a3b8); }
+.cheatCardMeta { display: flex; align-items: center; gap: 10px; margin-top: 4px; font-size: 12px; font-weight: 650; color: var(--muted, #94a3b8); white-space: nowrap; }
+
+.cheatBar { position: relative; flex: 1; height: 6px; border-radius: 999px; background: color-mix(in srgb, var(--text) 10%, transparent); overflow: hidden; min-width: 60px; }
+.cheatBar > span { position: absolute; inset: 0 auto 0 0; border-radius: inherit; background: var(--tone); transition: width 0.25s ease; }
+
+.cheatHero { display: flex; gap: 14px; align-items: center; }
+.cheatHeroTitle { margin: 0; font-size: 22px; font-weight: 850; }
+.cheatHero p { margin: 2px 0 0; }
+.cheatProgress { display: flex; align-items: center; gap: 12px; font-size: 13px; font-weight: 650; color: var(--muted, #94a3b8); }
+
+.cheatTools { display: flex; flex-wrap: wrap; gap: 8px; }
+.cheatTool {
+  display: inline-flex; align-items: center; gap: 6px; padding: 8px 12px; border-radius: 10px;
+  border: 1px solid var(--border); background: var(--panel); color: var(--text); font: inherit; font-size: 13px; font-weight: 700; cursor: pointer;
+}
+.cheatTool .lucide { width: 16px; height: 16px; }
+.cheatTool.active { border-color: var(--tone); background: color-mix(in srgb, var(--tone) 16%, var(--panel)); }
+.cheatHint { margin: -4px 0 0; font-size: 13px; color: var(--muted, #94a3b8); }
+
+.cheatGroup { display: grid; gap: 8px; }
+.cheatGroupTitle { margin: 6px 0 0; font-size: 15px; font-weight: 800; color: var(--muted, #94a3b8); text-transform: uppercase; letter-spacing: 0.03em; }
+.cheatRows, .cheatResults { display: grid; gap: 6px; }
+
+.cheatRow {
+  --tone: inherit;
+  display: grid; grid-template-columns: 128px 1fr auto; gap: 14px; align-items: center;
+  padding: 12px 14px; border: 1px solid var(--border); border-radius: var(--radius); background: var(--panel);
+  transition: border-color 0.2s ease, background 0.2s ease;
+}
+.cheatRowLink { grid-template-columns: 128px 1fr; width: 100%; text-align: left; color: var(--text); font: inherit; cursor: pointer; }
+.cheatRow.learned { border-color: color-mix(in srgb, #34d399 45%, var(--border)); background: color-mix(in srgb, #34d399 6%, var(--panel)); }
+.cheatRow.flash { animation: cheatFlash 1.6s ease; }
+@keyframes cheatFlash { 0%, 40% { border-color: var(--tone); box-shadow: 0 0 0 3px color-mix(in srgb, var(--tone) 30%, transparent); } }
+
+.cheatValue { display: grid; justify-items: start; gap: 1px; line-height: 1.1; }
+.cheatNum { font-size: 22px; font-weight: 850; color: var(--tone); white-space: nowrap; }
+.cheatNum small { margin-left: 4px; font-size: 13px; font-weight: 700; }
+.cheatQ { font-size: 11.5px; font-weight: 700; color: var(--muted, #94a3b8); }
+.cheatValueHidden {
+  justify-items: center; width: 100%; height: 44px; border-radius: 10px; cursor: pointer;
+  border: 1px dashed color-mix(in srgb, var(--tone) 60%, var(--border));
+  background: color-mix(in srgb, var(--tone) 8%, transparent); color: var(--tone);
+  font-size: 20px; font-weight: 850;
+}
+.cheatRowBody { display: grid; gap: 4px; min-width: 0; }
+.cheatLabel { font-size: 14.5px; font-weight: 650; line-height: 1.35; }
+.cheatNote { font-size: 13px; line-height: 1.4; color: var(--muted, #94a3b8); }
+.cheatFrom { font-size: 12px; font-weight: 700; color: var(--tone); }
+.cheatRefs { display: flex; flex-wrap: wrap; gap: 6px; margin-top: 2px; }
+.cheatRef { padding: 2px 8px; border-radius: 6px; font-size: 11.5px; font-weight: 700; background: color-mix(in srgb, var(--text) 7%, transparent); color: var(--muted, #94a3b8); }
+
+.cheatCheck {
+  display: inline-grid; place-items: center; width: 34px; height: 34px; border-radius: 50%;
+  border: 1.5px solid var(--border); background: transparent; color: var(--muted, #94a3b8); cursor: pointer;
+}
+.cheatCheck .lucide { width: 18px; height: 18px; opacity: 0.4; }
+.cheatCheck:hover .lucide { opacity: 0.8; }
+.cheatCheck.on { border-color: #34d399; background: #34d399; color: #04130c; }
+.cheatCheck.on .lucide { opacity: 1; }
+
+.cheatTip {
+  display: flex; gap: 12px; padding: 14px; border-radius: var(--radius);
+  border: 1px solid color-mix(in srgb, #facc15 35%, var(--border)); background: color-mix(in srgb, #facc15 7%, var(--panel));
+}
+.cheatTip .lucide { flex: none; width: 20px; height: 20px; color: #facc15; margin-top: 2px; }
+.cheatTip p { margin: 4px 0 0; font-size: 14px; line-height: 1.5; }
+
+.cheatPager { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; }
+.cheatPagerBtn {
+  display: flex; align-items: center; gap: 8px; padding: 12px 14px; border-radius: var(--radius);
+  border: 1px solid var(--border); background: var(--panel); color: var(--text); font: inherit; font-weight: 700; cursor: pointer; text-align: left;
+}
+.cheatPagerBtn.next { justify-content: flex-end; text-align: right; grid-column: 2; }
+.cheatPagerBtn .lucide { flex: none; width: 18px; height: 18px; }
+
+@media (max-width: 640px) {
+  .cheatGrid { grid-template-columns: 1fr; }
+  .cheatRow { grid-template-columns: 96px 1fr auto; gap: 10px; padding: 10px 12px; }
+  .cheatRowLink { grid-template-columns: 96px 1fr; }
+  .cheatNum { font-size: 18px; }
+  .cheatPagerBtn span { overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+}

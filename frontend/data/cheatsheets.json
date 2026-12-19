@@ -1,0 +1,5918 @@
+{
+ "source": "ptest.uz/cheatsheets",
+ "fetchedAt": "2026-12-19T02:16:23.886Z",
+ "sheets": [
+  {
+   "slug": "speed-limits",
+   "tone": "red",
+   "title": {
+    "uz_latn": "Ruxsat etilgan tezlik",
+    "uz_cyrl": "Рухсат этилган тезлик",
+    "ru": "Разрешённая скорость"
+   },
+   "desc": {
+    "uz_latn": "Aholi punktida, tashqarida va har qanday yo‘lda eng yuqori tezlik",
+    "uz_cyrl": "Аҳоли пунктида, ташқарида ва ҳар қандай йўлда энг юқори тезлик",
+    "ru": "Максимальная скорость в населённом пункте, вне его и на любых дорогах"
+   },
+   "groups": [
+    {
+     "id": "speed-limits-settlement",
+     "title": {
+      "uz_latn": "Aholi punktida",
+      "uz_cyrl": "Аҳоли пунктида",
+      "ru": "В населённом пункте"
+     },
+     "rows": [
+      {
+       "id": "speed-limits.settlement.general",
+       "num": "70",
+       "unit": {
+        "uz_latn": "km/soat",
+        "uz_cyrl": "км/соат",
+        "ru": "км/ч"
+       },
+       "qPre": {
+        "uz_latn": "",
+        "uz_cyrl": "",
+        "ru": ""
+       },
+       "qPost": {
+        "uz_latn": "",
+        "uz_cyrl": "",
+        "ru": ""
+       },
+       "label": {
+        "uz_latn": "Aholi punktlarida",
+        "uz_cyrl": "Аҳоли пунктларида",
+        "ru": "В населённых пунктах"
+       },
+       "note": {
+        "uz_latn": "",
+        "uz_cyrl": "",
+        "ru": ""
+       },
+       "refs": [
+        {
+         "uz_latn": "YHQ 78-band",
+         "uz_cyrl": "ЙҲҚ 78-банд",
+         "ru": "ПДД, п. 78"
+        },
+        {
+         "uz_latn": "Qaror 1-band «a»",
+         "uz_cyrl": "Қарор 1-банд «a»",
+         "ru": "Постановление, п. 1 «a»"
+        }
+       ]
+      },
+      {
+       "id": "speed-limits.settlement.cities",
+       "num": "60",
+       "unit": {
+        "uz_latn": "km/soat",
+        "uz_cyrl": "км/соат",
+        "ru": "км/ч"
+       },
+       "qPre": {
+        "uz_latn": "",
+        "uz_cyrl": "",
+        "ru": ""
+       },
+       "qPost": {
+        "uz_latn": "",
+        "uz_cyrl": "",
+        "ru": ""
+       },
+       "label": {
+        "uz_latn": "Toshkent, Nukus, viloyat va tuman markazlarida",
+        "uz_cyrl": "Тошкент, Нукус, вилоят ва туман марказларида",
+        "ru": "В Ташкенте, Нукусе, областных и районных центрах"
+       },
+       "note": {
+        "uz_latn": "shuningdek, shaharlar hududida",
+        "uz_cyrl": "шунингдек, шаҳарлар ҳудудида",
+        "ru": "а также на территориях городов"
+       },
+       "refs": [
+        {
+         "uz_latn": "YHQ 78-band",
+         "uz_cyrl": "ЙҲҚ 78-банд",
+         "ru": "ПДД, п. 78"
+        }
+       ]
+      },
+      {
+       "id": "speed-limits.settlement.school",
+       "num": "30",
+       "unit": {
+        "uz_latn": "km/soat",
+        "uz_cyrl": "км/соат",
+        "ru": "км/ч"
+       },
+       "qPre": {
+        "uz_latn": "",
+        "uz_cyrl": "",
+        "ru": ""
+       },
+       "qPost": {
+        "uz_latn": "",
+        "uz_cyrl": "",
+        "ru": ""
+       },
+       "label": {
+        "uz_latn": "Maktab va bog‘cha yonida",
+        "uz_cyrl": "Мактаб ва боғча ёнида",
+        "ru": "Возле школ и детских садов"
+       },
+       "note": {
+        "uz_latn": "tegishli belgi o‘rnatilgan bo‘lsa — undan oldin va keyin 300 m dan kam masofada",
+        "uz_cyrl": "тегишли белги ўрнатилган бўлса — ундан олдин ва кейин 300 м дан кам масофада",
+        "ru": "если установлены знаки — ближе 300 м до и после учреждения"
+       },
+       "refs": [
+        {
+         "uz_latn": "YHQ 78-band",
+         "uz_cyrl": "ЙҲҚ 78-банд",
+         "ru": "ПДД, п. 78"
+        },
+        {
+         "uz_latn": "Qaror 1-band «a»",
+         "uz_cyrl": "Қарор 1-банд «a»",
+         "ru": "Постановление, п. 1 «a»"
+        }
+       ]
+      },
+      {
+       "id": "speed-limits.settlement.school-zone",
+       "num": "300",
+       "unit": {
+        "uz_latn": "m",
+        "uz_cyrl": "м",
+        "ru": "м"
+       },
+       "qPre": {
+        "uz_latn": "",
+        "uz_cyrl": "",
+        "ru": "менее"
+       },
+       "qPost": {
+        "uz_latn": "dan kam",
+        "uz_cyrl": "дан кам",
+        "ru": ""
+       },
+       "label": {
+        "uz_latn": "Maktab oldidagi 30 km/soat zonasi",
+        "uz_cyrl": "Мактаб олдидаги 30 км/соат зонаси",
+        "ru": "Зона 30 км/ч у школы"
+       },
+       "note": {
+        "uz_latn": "ta’lim tashkilotiga yetmasdan va o‘tib ketib",
+        "uz_cyrl": "таълим ташкилотига етмасдан ва ўтиб кетиб",
+        "ru": "перед учреждением и после него"
+       },
+       "refs": [
+        {
+         "uz_latn": "YHQ 78-band",
+         "uz_cyrl": "ЙҲҚ 78-банд",
+         "ru": "ПДД, п. 78"
+        }
+       ]
+      },
+      {
+       "id": "speed-limits.settlement.residential",
+       "num": "20",
+       "unit": {
+        "uz_latn": "km/soat",
+        "uz_cyrl": "км/соат",
+        "ru": "км/ч"
+       },
+       "qPre": {
+        "uz_latn": "",
+        "uz_cyrl": "",
+        "ru": ""
+       },
+       "qPost": {
+        "uz_latn": "",
+        "uz_cyrl": "",
+        "ru": ""
+       },
+       "label": {
+        "uz_latn": "Turar joy dahalari va hovlilarda",
+        "uz_cyrl": "Турар жой даҳалари ва ҳовлиларда",
+        "ru": "В жилых зонах и дворах"
+       },
+       "note": {
+        "uz_latn": "uy-joy binolari orasidagi hududda ham",
+        "uz_cyrl": "уй-жой бинолари орасидаги ҳудудда ҳам",
+        "ru": "в том числе между жилыми домами"
+       },
+       "refs": [
+        {
+         "uz_latn": "YHQ 78-band",
+         "uz_cyrl": "ЙҲҚ 78-банд",
+         "ru": "ПДД, п. 78"
+        },
+        {
+         "uz_latn": "Qaror 1-band «a»",
+         "uz_cyrl": "Қарор 1-банд «a»",
+         "ru": "Постановление, п. 1 «a»"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "id": "speed-limits-outside",
+     "title": {
+      "uz_latn": "Aholi punktidan tashqarida",
+      "uz_cyrl": "Аҳоли пунктидан ташқарида",
+      "ru": "Вне населённых пунктов"
+     },
+     "rows": [
+      {
+       "id": "speed-limits.outside.car",
+       "num": "100",
+       "unit": {
+        "uz_latn": "km/soat",
+        "uz_cyrl": "км/соат",
+        "ru": "км/ч"
+       },
+       "qPre": {
+        "uz_latn": "",
+        "uz_cyrl": "",
+        "ru": ""
+       },
+       "qPost": {
+        "uz_latn": "",
+        "uz_cyrl": "",
+        "ru": ""
+       },
+       "label": {
+        "uz_latn": "Yengil avtomobil",
+        "uz_cyrl": "Енгил автомобиль",
+        "ru": "Легковой автомобиль"
+       },
+       "note": {
+        "uz_latn": "shuningdek, to‘liq vazni 3,5 t dan oshmaydigan yuk avtomobili",
+        "uz_cyrl": "шунингдек, тўлиқ вазни 3,5 т дан ошмайдиган юк автомобили",
+        "ru": "а также грузовой автомобиль массой не более 3,5 т"
+       },
+       "refs": [
+        {
+         "uz_latn": "YHQ 79-band",
+         "uz_cyrl": "ЙҲҚ 79-банд",
+         "ru": "ПДД, п. 79"
+        }
+       ]
+      },
+      {
+       "id": "speed-limits.outside.intercity-bus",
+       "num": "90",
+       "unit": {
+        "uz_latn": "km/soat",
+        "uz_cyrl": "км/соат",
+        "ru": "км/ч"
+       },
+       "qPre": {
+        "uz_latn": "",
+        "uz_cyrl": "",
+        "ru": ""
+       },
+       "qPost": {
+        "uz_latn": "",
+        "uz_cyrl": "",
+        "ru": ""
+       },
+       "label": {
+        "uz_latn": "Shaharlararo avtobus va mikroavtobus",
+        "uz_cyrl": "Шаҳарлараро автобус ва микроавтобус",
+        "ru": "Междугородный автобус и микроавтобус"
+       },
+       "note": {
+        "uz_latn": "",
+        "uz_cyrl": "",
+        "ru": ""
+       },
+       "refs": [
+        {
+         "uz_latn": "YHQ 79-band",
+         "uz_cyrl": "ЙҲҚ 79-банд",
+         "ru": "ПДД, п. 79"
+        }
+       ]
+      },
+      {
+       "id": "speed-limits.outside.other-bus",
+       "num": "80",
+       "unit": {
+        "uz_latn": "km/soat",
+        "uz_cyrl": "км/соат",
+        "ru": "км/ч"
+       },
+       "qPre": {
+        "uz_latn": "",
+        "uz_cyrl": "",
+        "ru": ""
+       },
+       "qPost": {
+        "uz_latn": "",
+        "uz_cyrl": "",
+        "ru": ""
+       },
+       "label": {
+        "uz_latn": "Boshqa avtobuslar",
+        "uz_cyrl": "Бошқа автобуслар",
+        "ru": "Другие автобусы"
+       },
+       "note": {
+        "uz_latn": "",
+        "uz_cyrl": "",
+        "ru": ""
+       },
+       "refs": [
+        {
+         "uz_latn": "YHQ 79-band",
+         "uz_cyrl": "ЙҲҚ 79-банд",
+         "ru": "ПДД, п. 79"
+        }
+       ]
+      },
+      {
+       "id": "speed-limits.outside.motorcycle",
+       "num": "80",
+       "unit": {
+        "uz_latn": "km/soat",
+        "uz_cyrl": "км/соат",
+        "ru": "км/ч"
+       },
+       "qPre": {
+        "uz_latn": "",
+        "uz_cyrl": "",
+        "ru": ""
+       },
+       "qPost": {
+        "uz_latn": "",
+        "uz_cyrl": "",
+        "ru": ""
+       },
+       "label": {
+        "uz_latn": "Mototsikl va elektromototsikl",
+        "uz_cyrl": "Мотоцикл ва электромотоцикл",
+        "ru": "Мотоцикл и электромотоцикл"
+       },
+       "note": {
+        "uz_latn": "",
+        "uz_cyrl": "",
+        "ru": ""
+       },
+       "refs": [
+        {
+         "uz_latn": "YHQ 79-band",
+         "uz_cyrl": "ЙҲҚ 79-банд",
+         "ru": "ПДД, п. 79"
+        }
+       ]
+      },
+      {
+       "id": "speed-limits.outside.car-trailer",
+       "num": "80",
+       "unit": {
+        "uz_latn": "km/soat",
+        "uz_cyrl": "км/соат",
+        "ru": "км/ч"
+       },
+       "qPre": {
+        "uz_latn": "",
+        "uz_cyrl": "",
+        "ru": ""
+       },
+       "qPost": {
+        "uz_latn": "",
+        "uz_cyrl": "",
+        "ru": ""
+       },
+       "label": {
+        "uz_latn": "Tirkamali yengil avtomobil",
+        "uz_cyrl": "Тиркамали енгил автомобиль",
+        "ru": "Легковой автомобиль с прицепом"
+       },
+       "note": {
+        "uz_latn": "",
+        "uz_cyrl": "",
+        "ru": ""
+       },
+       "refs": [
+        {
+         "uz_latn": "YHQ 79-band",
+         "uz_cyrl": "ЙҲҚ 79-банд",
+         "ru": "ПДД, п. 79"
+        }
+       ]
+      },
+      {
+       "id": "speed-limits.outside.heavy-truck",
+       "num": "80",
+       "unit": {
+        "uz_latn": "km/soat",
+        "uz_cyrl": "км/соат",
+        "ru": "км/ч"
+       },
+       "qPre": {
+        "uz_latn": "",
+        "uz_cyrl": "",
+        "ru": ""
+       },
+       "qPost": {
+        "uz_latn": "",
+        "uz_cyrl": "",
+        "ru": ""
+       },
+       "label": {
+        "uz_latn": "Yuk avtomobili (3,5 t dan og‘ir)",
+        "uz_cyrl": "Юк автомобили (3,5 т дан оғир)",
+        "ru": "Грузовой автомобиль (тяжелее 3,5 т)"
+       },
+       "note": {
+        "uz_latn": "ruxsat etilgan to‘liq vazni bo‘yicha",
+        "uz_cyrl": "рухсат этилган тўлиқ вазни бўйича",
+        "ru": "по разрешённой максимальной массе"
+       },
+       "refs": [
+        {
+         "uz_latn": "YHQ 79-band",
+         "uz_cyrl": "ЙҲҚ 79-банд",
+         "ru": "ПДД, п. 79"
+        }
+       ]
+      },
+      {
+       "id": "speed-limits.outside.truck-trailer",
+       "num": "70",
+       "unit": {
+        "uz_latn": "km/soat",
+        "uz_cyrl": "км/соат",
+        "ru": "км/ч"
+       },
+       "qPre": {
+        "uz_latn": "",
+        "uz_cyrl": "",
+        "ru": ""
+       },
+       "qPost": {
+        "uz_latn": "",
+        "uz_cyrl": "",
+        "ru": ""
+       },
+       "label": {
+        "uz_latn": "Tirkamali yuk avtomobili",
+        "uz_cyrl": "Тиркамали юк автомобили",
+        "ru": "Грузовой автомобиль с прицепом"
+       },
+       "note": {
+        "uz_latn": "",
+        "uz_cyrl": "",
+        "ru": ""
+       },
+       "refs": [
+        {
+         "uz_latn": "YHQ 79-band",
+         "uz_cyrl": "ЙҲҚ 79-банд",
+         "ru": "ПДД, п. 79"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "id": "speed-limits-any-road",
+     "title": {
+      "uz_latn": "Har qanday yo‘lda",
+      "uz_cyrl": "Ҳар қандай йўлда",
+      "ru": "На любых дорогах"
+     },
+     "rows": [
+      {
+       "id": "speed-limits.any-road.people-in-truck",
+       "num": "60",
+       "unit": {
+        "uz_latn": "km/soat",
+        "uz_cyrl": "км/соат",
+        "ru": "км/ч"
+       },
+       "qPre": {
+        "uz_latn": "",
+        "uz_cyrl": "",
+        "ru": ""
+       },
+       "qPost": {
+        "uz_latn": "",
+        "uz_cyrl": "",
+        "ru": ""
+       },
+       "label": {
+        "uz_latn": "Yukxonasida odam tashiyotgan yuk avtomobili",
+        "uz_cyrl": "Юкхонасида одам ташиётган юк автомобили",
+        "ru": "Грузовик, перевозящий людей в кузове"
+       },
+       "note": {
+        "uz_latn": "",
+        "uz_cyrl": "",
+        "ru": ""
+       },
+       "refs": [
+        {
+         "uz_latn": "YHQ 80-band",
+         "uz_cyrl": "ЙҲҚ 80-банд",
+         "ru": "ПДД, п. 80"
+        }
+       ]
+      },
+      {
+       "id": "speed-limits.any-road.children",
+       "num": "60",
+       "unit": {
+        "uz_latn": "km/soat",
+        "uz_cyrl": "км/соат",
+        "ru": "км/ч"
+       },
+       "qPre": {
+        "uz_latn": "",
+        "uz_cyrl": "",
+        "ru": ""
+       },
+       "qPost": {
+        "uz_latn": "",
+        "uz_cyrl": "",
+        "ru": ""
+       },
+       "label": {
+        "uz_latn": "Bolalar guruhini tashkiliy tashish",
+        "uz_cyrl": "Болалар гуруҳини ташкилий ташиш",
+        "ru": "Организованная перевозка группы детей"
+       },
+       "note": {
+        "uz_latn": "",
+        "uz_cyrl": "",
+        "ru": ""
+       },
+       "refs": [
+        {
+         "uz_latn": "YHQ 80-band",
+         "uz_cyrl": "ЙҲҚ 80-банд",
+         "ru": "ПДД, п. 80"
+        }
+       ]
+      },
+      {
+       "id": "speed-limits.any-road.towing",
+       "num": "50",
+       "unit": {
+        "uz_latn": "km/soat",
+        "uz_cyrl": "км/соат",
+        "ru": "км/ч"
+       },
+       "qPre": {
+        "uz_latn": "",
+        "uz_cyrl": "",
+        "ru": ""
+       },
+       "qPost": {
+        "uz_latn": "",
+        "uz_cyrl": "",
+        "ru": ""
+       },
+       "label": {
+        "uz_latn": "Mexanik transport vositasini shatakka olganda",
+        "uz_cyrl": "Механик транспорт воситасини шатакка олганда",
+        "ru": "При буксировке механического транспортного средства"
+       },
+       "note": {
+        "uz_latn": "",
+        "uz_cyrl": "",
+        "ru": ""
+       },
+       "refs": [
+        {
+         "uz_latn": "YHQ 80-band",
+         "uz_cyrl": "ЙҲҚ 80-банд",
+         "ru": "ПДД, п. 80"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "id": "speed-limits-motorway",
+     "title": {
+      "uz_latn": "Avtomagistralda",
+      "uz_cyrl": "Автомагистралда",
+      "ru": "На автомагистрали"
+     },
+     "rows": [
+      {
+       "id": "speed-limits.motorway.min-capability",
+       "num": "40",
+       "unit": {
+        "uz_latn": "km/soat",
+        "uz_cyrl": "км/соат",
+        "ru": "км/ч"
+       },
+       "qPre": {
+        "uz_latn": "",
+        "uz_cyrl": "",
+        "ru": "менее"
+       },
+       "qPost": {
+        "uz_latn": "dan kam",
+        "uz_cyrl": "дан кам",
+        "ru": ""
+       },
+       "label": {
+        "uz_latn": "Kira olmaydi: tezligi shundan past transport",
+        "uz_cyrl": "Кира олмайди: тезлиги ундан паст транспорт",
+        "ru": "Запрещено ТС, чья скорость ниже"
+       },
+       "note": {
+        "uz_latn": "texnik tavsifnomasi yoki holatiga ko‘ra",
+        "uz_cyrl": "техник тавсифномаси ёки ҳолатига кўра",
+        "ru": "по технической характеристике или состоянию"
+       },
+       "refs": [
+        {
+         "uz_latn": "YHQ 121-band",
+         "uz_cyrl": "ЙҲҚ 121-банд",
+         "ru": "ПДД, п. 121"
+        }
+       ]
+      }
+     ]
+    }
+   ],
+   "tip": {
+    "title": {
+     "uz_latn": "Eslab qolish uchun",
+     "uz_cyrl": "Эслаб қолиш учун",
+     "ru": "Чтобы запомнить"
+    },
+    "body": {
+     "uz_latn": "Aholi punktida 70 dan boshlang: shahar markazlari — 60, maktab yonida — 30, hovlida — 20. Tashqarida yengil avtomobil 100, keyin 10 tadan kamayadi: shaharlararo avtobus 90, mototsikl 80, tirkamali yuk avtomobili 70.",
+     "uz_cyrl": "Аҳоли пунктида 70 дан бошланг: шаҳар марказлари — 60, мактаб ёнида — 30, ҳовлида — 20. Ташқарида енгил автомобиль 100, кейин 10 тадан камаяди: шаҳарлараро автобус 90, мотоцикл 80, тиркамали юк автомобили 70.",
+     "ru": "В населённом пункте начните с 70: центры городов — 60, у школы — 30, во дворе — 20. Вне населённых пунктов легковой автомобиль — 100, дальше шагом 10: междугородный автобус 90, мотоцикл 80, грузовик с прицепом 70."
+    }
+   },
+   "source": {
+    "uz_latn": "Manba: Yo'l harakati qoidalari (VM 172-son qarori), 30.03.2026 holatiga",
+    "uz_cyrl": "Манба: Йўл ҳаракати қоидалари (ВМ 172-сон қарори), 30.03.2026 ҳолатига",
+    "ru": "Источник: Правила дорожного движения (постановление КМ № 172), по состоянию на 30.03.2026"
+   }
+  },
+  {
+   "slug": "no-stopping",
+   "tone": "blue",
+   "title": {
+    "uz_latn": "To‘xtash va to‘xtab turish",
+    "uz_cyrl": "Тўхташ ва тўхтаб туриш",
+    "ru": "Остановка и стоянка"
+   },
+   "desc": {
+    "uz_latn": "Qayerda va qancha masofada to‘xtash taqiqlanadi",
+    "uz_cyrl": "Қаерда ва қанча масофада тўхташ тақиқланади",
+    "ru": "Где и на каком расстоянии запрещено останавливаться"
+   },
+   "groups": [
+    {
+     "id": "no-stopping-terms",
+     "title": {
+      "uz_latn": "Atamalar",
+      "uz_cyrl": "Атамалар",
+      "ru": "Термины"
+     },
+     "rows": [
+      {
+       "id": "no-stopping.terms.stop",
+       "num": "10",
+       "unit": {
+        "uz_latn": "daq.",
+        "uz_cyrl": "дақ.",
+        "ru": "мин"
+       },
+       "qPre": {
+        "uz_latn": "",
+        "uz_cyrl": "",
+        "ru": "до"
+       },
+       "qPost": {
+        "uz_latn": "gacha",
+        "uz_cyrl": "гача",
+        "ru": ""
+       },
+       "label": {
+        "uz_latn": "To‘xtash",
+        "uz_cyrl": "Тўхташ",
+        "ru": "Остановка"
+       },
+       "note": {
+        "uz_latn": "harakatni shu muddatgacha to‘xtatish",
+        "uz_cyrl": "ҳаракатни шу муддатгача тўхтатиш",
+        "ru": "прекращение движения на это время"
+       },
+       "refs": [
+        {
+         "uz_latn": "YHQ 6-band",
+         "uz_cyrl": "ЙҲҚ 6-банд",
+         "ru": "ПДД, п. 6"
+        }
+       ]
+      },
+      {
+       "id": "no-stopping.terms.parking",
+       "num": "10",
+       "unit": {
+        "uz_latn": "daq.",
+        "uz_cyrl": "дақ.",
+        "ru": "мин"
+       },
+       "qPre": {
+        "uz_latn": "",
+        "uz_cyrl": "",
+        "ru": "более"
+       },
+       "qPost": {
+        "uz_latn": "dan ortiq",
+        "uz_cyrl": "дан ортиқ",
+        "ru": ""
+       },
+       "label": {
+        "uz_latn": "To‘xtab turish",
+        "uz_cyrl": "Тўхтаб туриш",
+        "ru": "Стоянка"
+       },
+       "note": {
+        "uz_latn": "yo‘lovchi yoki yuk bilan bog‘liq bo‘lmagan atayin to‘xtash",
+        "uz_cyrl": "йўловчи ёки юк билан боғлиқ бўлмаган атайин тўхташ",
+        "ru": "преднамеренная остановка, не связанная с пассажирами или грузом"
+       },
+       "refs": [
+        {
+         "uz_latn": "YHQ 6-band",
+         "uz_cyrl": "ЙҲҚ 6-банд",
+         "ru": "ПДД, п. 6"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "id": "no-stopping-stopping",
+     "title": {
+      "uz_latn": "To‘xtash taqiqlanadi",
+      "uz_cyrl": "Тўхташ тақиқланади",
+      "ru": "Остановка запрещена"
+     },
+     "rows": [
+      {
+       "id": "no-stopping.stopping.crosswalk",
+       "num": "10",
+       "unit": {
+        "uz_latn": "m",
+        "uz_cyrl": "м",
+        "ru": "м"
+       },
+       "qPre": {
+        "uz_latn": "",
+        "uz_cyrl": "",
+        "ru": "менее"
+       },
+       "qPost": {
+        "uz_latn": "dan kam",
+        "uz_cyrl": "дан кам",
+        "ru": ""
+       },
+       "label": {
+        "uz_latn": "Piyodalar o‘tish joyidan oldin",
+        "uz_cyrl": "Пиёдалар ўтиш жойидан олдин",
+        "ru": "Перед пешеходным переходом"
+       },
+       "note": {
+        "uz_latn": "o‘tish joyining o‘zida ham",
+        "uz_cyrl": "ўтиш жойининг ўзида ҳам",
+        "ru": "и на самом переходе"
+       },
+       "refs": [
+        {
+         "uz_latn": "YHQ 91-band",
+         "uz_cyrl": "ЙҲҚ 91-банд",
+         "ru": "ПДД, п. 91"
+        }
+       ]
+      },
+      {
+       "id": "no-stopping.stopping.bike-crossing",
+       "num": "10",
+       "unit": {
+        "uz_latn": "m",
+        "uz_cyrl": "м",
+        "ru": "м"
+       },
+       "qPre": {
+        "uz_latn": "",
+        "uz_cyrl": "",
+        "ru": "менее"
+       },
+       "qPost": {
+        "uz_latn": "dan kam",
+        "uz_cyrl": "дан кам",
+        "ru": ""
+       },
+       "label": {
+        "uz_latn": "Velosiped yo‘lkasi bilan kesishuvdan oldin",
+        "uz_cyrl": "Велосипед йўлкаси билан кесишувдан олдин",
+        "ru": "Перед пересечением с велодорожкой"
+       },
+       "note": {
+        "uz_latn": "",
+        "uz_cyrl": "",
+        "ru": ""
+       },
+       "refs": [
+        {
+         "uz_latn": "YHQ 91-band",
+         "uz_cyrl": "ЙҲҚ 91-банд",
+         "ru": "ПДД, п. 91"
+        }
+       ]
+      },
+      {
+       "id": "no-stopping.stopping.bus-stop",
+       "num": "15",
+       "unit": {
+        "uz_latn": "m",
+        "uz_cyrl": "м",
+        "ru": "м"
+       },
+       "qPre": {
+        "uz_latn": "",
+        "uz_cyrl": "",
+        "ru": "менее"
+       },
+       "qPost": {
+        "uz_latn": "dan kam",
+        "uz_cyrl": "дан кам",
+        "ru": ""
+       },
+       "label": {
+        "uz_latn": "Bekat belgisidan oldin va keyin",
+        "uz_cyrl": "Бекат белгисидан олдин ва кейин",
+        "ru": "До и после знака остановки"
+       },
+       "note": {
+        "uz_latn": "bekat maydonchasi yoki 1.17 chizig‘i bo‘lmasa; yo‘lovchi chiqarish-tushirish mumkin",
+        "uz_cyrl": "бекат майдончаси ёки 1.17 чизиғи бўлмаса; йўловчи чиқариш-тушириш мумкин",
+        "ru": "если нет остановочной площадки или разметки 1.17; посадка и высадка разрешены"
+       },
+       "refs": [
+        {
+         "uz_latn": "YHQ 91-band",
+         "uz_cyrl": "ЙҲҚ 91-банд",
+         "ru": "ПДД, п. 91"
+        }
+       ]
+      },
+      {
+       "id": "no-stopping.stopping.intersection",
+       "num": "30",
+       "unit": {
+        "uz_latn": "m",
+        "uz_cyrl": "м",
+        "ru": "м"
+       },
+       "qPre": {
+        "uz_latn": "",
+        "uz_cyrl": "",
+        "ru": "менее"
+       },
+       "qPost": {
+        "uz_latn": "dan kam",
+        "uz_cyrl": "дан кам",
+        "ru": ""
+       },
+       "label": {
+        "uz_latn": "Chorrahada — kesishayotgan qatnov qismi chetigacha",
+        "uz_cyrl": "Чорраҳада — кесишаётган қатнов қисми четигача",
+        "ru": "На перекрёстке — до края пересекаемой проезжей части"
+       },
+       "note": {
+        "uz_latn": "uch tomonlama chorrahada yon yo‘lning qarshi tomoni (sidirg‘a chiziq bo‘lsa) bundan mustasno",
+        "uz_cyrl": "уч томонлама чорраҳада ён йўлнинг қарши томони (сидирға чизиқ бўлса) бундан мустасно",
+        "ru": "кроме стороны напротив бокового проезда на Т-образном перекрёстке со сплошной линией"
+       },
+       "refs": [
+        {
+         "uz_latn": "YHQ 91-band",
+         "uz_cyrl": "ЙҲҚ 91-банд",
+         "ru": "ПДД, п. 91"
+        }
+       ]
+      },
+      {
+       "id": "no-stopping.stopping.u-turn",
+       "num": "30",
+       "unit": {
+        "uz_latn": "m",
+        "uz_cyrl": "м",
+        "ru": "м"
+       },
+       "qPre": {
+        "uz_latn": "",
+        "uz_cyrl": "",
+        "ru": "менее"
+       },
+       "qPost": {
+        "uz_latn": "dan kam",
+        "uz_cyrl": "дан кам",
+        "ru": ""
+       },
+       "label": {
+        "uz_latn": "Qayrilib olish joyidan oldin va keyin",
+        "uz_cyrl": "Қайрилиб олиш жойидан олдин ва кейин",
+        "ru": "До и после места разворота"
+       },
+       "note": {
+        "uz_latn": "",
+        "uz_cyrl": "",
+        "ru": ""
+       },
+       "refs": [
+        {
+         "uz_latn": "YHQ 91-band",
+         "uz_cyrl": "ЙҲҚ 91-банд",
+         "ru": "ПДД, п. 91"
+        },
+        {
+         "uz_latn": "Qaror 1-band «g»",
+         "uz_cyrl": "Қарор 1-банд «g»",
+         "ru": "Постановление, п. 1 «g»"
+        }
+       ]
+      },
+      {
+       "id": "no-stopping.stopping.solid-line",
+       "num": "3",
+       "unit": {
+        "uz_latn": "m",
+        "uz_cyrl": "м",
+        "ru": "м"
+       },
+       "qPre": {
+        "uz_latn": "",
+        "uz_cyrl": "",
+        "ru": "менее"
+       },
+       "qPost": {
+        "uz_latn": "dan kam",
+        "uz_cyrl": "дан кам",
+        "ru": ""
+       },
+       "label": {
+        "uz_latn": "Sidirg‘a chiziqqacha qolgan kenglik",
+        "uz_cyrl": "Сидирға чизиққача қолган кенглик",
+        "ru": "Расстояние до сплошной линии разметки"
+       },
+       "note": {
+        "uz_latn": "yoki ajratuvchi mintaqa, qarama-qarshi chetgacha; chet chizig‘i hisobga olinmaydi",
+        "uz_cyrl": "ёки ажратувчи минтақа, қарама-қарши четгача; чет чизиғи ҳисобга олинмайди",
+        "ru": "или до разделительной полосы, противоположного края; линия края проезжей части не в счёт"
+       },
+       "refs": [
+        {
+         "uz_latn": "YHQ 91-band",
+         "uz_cyrl": "ЙҲҚ 91-банд",
+         "ru": "ПДД, п. 91"
+        }
+       ]
+      },
+      {
+       "id": "no-stopping.stopping.visibility",
+       "num": "100",
+       "unit": {
+        "uz_latn": "m",
+        "uz_cyrl": "м",
+        "ru": "м"
+       },
+       "qPre": {
+        "uz_latn": "",
+        "uz_cyrl": "",
+        "ru": "менее"
+       },
+       "qPost": {
+        "uz_latn": "dan kam",
+        "uz_cyrl": "дан кам",
+        "ru": ""
+       },
+       "label": {
+        "uz_latn": "Yo‘l do‘ngligi yaqinida — ko‘rinish masofasi",
+        "uz_cyrl": "Йўл дўнглиги яқинида — кўриниш масофаси",
+        "ru": "У перелома профиля дороги — видимость"
+       },
+       "note": {
+        "uz_latn": "xavfli burilishlarda ham",
+        "uz_cyrl": "хавфли бурилишларда ҳам",
+        "ru": "а также на опасных поворотах"
+       },
+       "refs": [
+        {
+         "uz_latn": "YHQ 91-band",
+         "uz_cyrl": "ЙҲҚ 91-банд",
+         "ru": "ПДД, п. 91"
+        }
+       ]
+      },
+      {
+       "id": "no-stopping.stopping.bridge-lanes",
+       "num": "3",
+       "unit": {
+        "uz_latn": "tasma",
+        "uz_cyrl": "тасма",
+        "ru": "полос"
+       },
+       "qPre": {
+        "uz_latn": "",
+        "uz_cyrl": "",
+        "ru": "менее"
+       },
+       "qPost": {
+        "uz_latn": "dan kam",
+        "uz_cyrl": "дан кам",
+        "ru": ""
+       },
+       "label": {
+        "uz_latn": "Ko‘prik, estakada ustida — bir yo‘nalishdagi tasmalar",
+        "uz_cyrl": "Кўприк, эстакада устида — бир йўналишдаги тасмалар",
+        "ru": "На мосту, эстакаде — полос в одном направлении"
+       },
+       "note": {
+        "uz_latn": "",
+        "uz_cyrl": "",
+        "ru": ""
+       },
+       "refs": [
+        {
+         "uz_latn": "YHQ 91-band",
+         "uz_cyrl": "ЙҲҚ 91-банд",
+         "ru": "ПДД, п. 91"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "id": "no-stopping-parking",
+     "title": {
+      "uz_latn": "To‘xtab turish taqiqlanadi",
+      "uz_cyrl": "Тўхтаб туриш тақиқланади",
+      "ru": "Стоянка запрещена"
+     },
+     "rows": [
+      {
+       "id": "no-stopping.parking.railway",
+       "num": "50",
+       "unit": {
+        "uz_latn": "m",
+        "uz_cyrl": "м",
+        "ru": "м"
+       },
+       "qPre": {
+        "uz_latn": "",
+        "uz_cyrl": "",
+        "ru": "менее"
+       },
+       "qPost": {
+        "uz_latn": "dan kam",
+        "uz_cyrl": "дан кам",
+        "ru": ""
+       },
+       "label": {
+        "uz_latn": "Temir yo‘l kesishmasidan",
+        "uz_cyrl": "Темир йўл кесишмасидан",
+        "ru": "От железнодорожного переезда"
+       },
+       "note": {
+        "uz_latn": "har ikkala tomonda",
+        "uz_cyrl": "ҳар иккала томонда",
+        "ru": "с обеих сторон"
+       },
+       "refs": [
+        {
+         "uz_latn": "YHQ 92-band",
+         "uz_cyrl": "ЙҲҚ 92-банд",
+         "ru": "ПДД, п. 92"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "id": "no-stopping-trucks",
+     "title": {
+      "uz_latn": "Og‘ir yuk avtomobillari",
+      "uz_cyrl": "Оғир юк автомобиллари",
+      "ru": "Тяжёлые грузовые автомобили"
+     },
+     "rows": [
+      {
+       "id": "no-stopping.trucks.one-way-left",
+       "num": "3,5",
+       "unit": {
+        "uz_latn": "t",
+        "uz_cyrl": "т",
+        "ru": "т"
+       },
+       "qPre": {
+        "uz_latn": "",
+        "uz_cyrl": "",
+        "ru": "более"
+       },
+       "qPost": {
+        "uz_latn": "dan ortiq",
+        "uz_cyrl": "дан ортиқ",
+        "ru": ""
+       },
+       "label": {
+        "uz_latn": "Bir tomonlama yo‘lning chap tomonida — faqat yuk ortish-tushirish uchun",
+        "uz_cyrl": "Бир томонлама йўлнинг чап томонида — фақат юк ортиш-тушириш учун",
+        "ru": "Слева на дороге с односторонним движением — только для погрузки-разгрузки"
+       },
+       "note": {
+        "uz_latn": "ruxsat etilgan to‘liq vazni",
+        "uz_cyrl": "рухсат этилган тўлиқ вазни",
+        "ru": "разрешённая максимальная масса"
+       },
+       "refs": [
+        {
+         "uz_latn": "YHQ 88-band",
+         "uz_cyrl": "ЙҲҚ 88-банд",
+         "ru": "ПДД, п. 88"
+        }
+       ]
+      },
+      {
+       "id": "no-stopping.trucks.residential",
+       "num": "3,5",
+       "unit": {
+        "uz_latn": "t",
+        "uz_cyrl": "т",
+        "ru": "т"
+       },
+       "qPre": {
+        "uz_latn": "",
+        "uz_cyrl": "",
+        "ru": "более"
+       },
+       "qPost": {
+        "uz_latn": "dan ortiq",
+        "uz_cyrl": "дан ортиқ",
+        "ru": ""
+       },
+       "label": {
+        "uz_latn": "Turar joy dahasida — faqat maxsus belgilangan joyda to‘xtab turadi",
+        "uz_cyrl": "Турар жой даҳасида — фақат махсус белгиланган жойда тўхтаб туради",
+        "ru": "В жилой зоне — стоянка только в специально обозначенных местах"
+       },
+       "note": {
+        "uz_latn": "",
+        "uz_cyrl": "",
+        "ru": ""
+       },
+       "refs": [
+        {
+         "uz_latn": "YHQ 124-band",
+         "uz_cyrl": "ЙҲҚ 124-банд",
+         "ru": "ПДД, п. 124"
+        }
+       ]
+      }
+     ]
+    }
+   ],
+   "tip": {
+    "title": {
+     "uz_latn": "Eslab qolish uchun",
+     "uz_cyrl": "Эслаб қолиш учун",
+     "ru": "Чтобы запомнить"
+    },
+    "body": {
+     "uz_latn": "10 m — piyoda va velosiped o‘tish joyi, 15 m — bekat, 30 m — chorraha va qayrilish joyi, 50 m — temir yo‘l (faqat to‘xtab turish). To‘xtash taqiqlangan joyda to‘xtab turish ham taqiqlangan.",
+     "uz_cyrl": "10 м — пиёда ва велосипед ўтиш жойи, 15 м — бекат, 30 м — чорраҳа ва қайрилиш жойи, 50 м — темир йўл (фақат тўхтаб туриш). Тўхташ тақиқланган жойда тўхтаб туриш ҳам тақиқланган.",
+     "ru": "10 м — пешеходный и велопереход, 15 м — остановка, 30 м — перекрёсток и место разворота, 50 м — ж/д переезд (только стоянка). Где запрещена остановка, запрещена и стоянка."
+    }
+   },
+   "source": {
+    "uz_latn": "Manba: Yo'l harakati qoidalari (VM 172-son qarori), 30.03.2026 holatiga",
+    "uz_cyrl": "Манба: Йўл ҳаракати қоидалари (ВМ 172-сон қарори), 30.03.2026 ҳолатига",
+    "ru": "Источник: Правила дорожного движения (постановление КМ № 172), по состоянию на 30.03.2026"
+   }
+  },
+  {
+   "slug": "cargo-placement",
+   "tone": "orange",
+   "title": {
+    "uz_latn": "Yuk tashish o‘lchamlari",
+    "uz_cyrl": "Юк ташиш ўлчамлари",
+    "ru": "Габариты груза"
+   },
+   "desc": {
+    "uz_latn": "Tomdagi yuk, chiqib turgan yuk va katta o‘lchamli transport",
+    "uz_cyrl": "Томдаги юк, чиқиб турган юк ва катта ўлчамли транспорт",
+    "ru": "Груз на крыше, выступающий груз и крупногабаритный транспорт"
+   },
+   "groups": [
+    {
+     "id": "cargo-placement-roof",
+     "title": {
+      "uz_latn": "Yengil avtomobil tomidagi yukxonada",
+      "uz_cyrl": "Енгил автомобиль томидаги юкхонада",
+      "ru": "В багажнике на крыше легкового автомобиля"
+     },
+     "rows": [
+      {
+       "id": "cargo-placement.roof.height",
+       "num": "1",
+       "unit": {
+        "uz_latn": "m",
+        "uz_cyrl": "м",
+        "ru": "м"
+       },
+       "qPre": {
+        "uz_latn": "ko'pi bilan",
+        "uz_cyrl": "кўпи билан",
+        "ru": "не более"
+       },
+       "qPost": {
+        "uz_latn": "",
+        "uz_cyrl": "",
+        "ru": ""
+       },
+       "label": {
+        "uz_latn": "Yuk balandligi",
+        "uz_cyrl": "Юк баландлиги",
+        "ru": "Высота груза"
+       },
+       "note": {
+        "uz_latn": "maxsus moslamada mahkamlangan velosiped va individual harakatlanish vositasi bundan mustasno",
+        "uz_cyrl": "махсус мосламада маҳкамланган велосипед ва индивидуал ҳаракатланиш воситаси бундан мустасно",
+        "ru": "кроме велосипедов и средств индивидуальной мобильности на спецкреплениях"
+       },
+       "refs": [
+        {
+         "uz_latn": "YHQ 162-band",
+         "uz_cyrl": "ЙҲҚ 162-банд",
+         "ru": "ПДД, п. 162"
+        },
+        {
+         "uz_latn": "Qaror 1-band «b»",
+         "uz_cyrl": "Қарор 1-банд «b»",
+         "ru": "Постановление, п. 1 «b»"
+        }
+       ]
+      },
+      {
+       "id": "cargo-placement.roof.length",
+       "num": "0,5",
+       "unit": {
+        "uz_latn": "m",
+        "uz_cyrl": "м",
+        "ru": "м"
+       },
+       "qPre": {
+        "uz_latn": "ko'pi bilan",
+        "uz_cyrl": "кўпи билан",
+        "ru": "не более"
+       },
+       "qPost": {
+        "uz_latn": "",
+        "uz_cyrl": "",
+        "ru": ""
+       },
+       "label": {
+        "uz_latn": "Avtomobil gabaritidan uzunasiga chiqishi",
+        "uz_cyrl": "Автомобиль габаритидан узунасига чиқиши",
+        "ru": "Выступ за габарит автомобиля по длине"
+       },
+       "note": {
+        "uz_latn": "",
+        "uz_cyrl": "",
+        "ru": ""
+       },
+       "refs": [
+        {
+         "uz_latn": "YHQ 162-band",
+         "uz_cyrl": "ЙҲҚ 162-банд",
+         "ru": "ПДД, п. 162"
+        },
+        {
+         "uz_latn": "Qaror 1-band «b»",
+         "uz_cyrl": "Қарор 1-банд «b»",
+         "ru": "Постановление, п. 1 «b»"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "id": "cargo-placement-oversize-sign",
+     "title": {
+      "uz_latn": "\"Katta o‘lchamli yuk\" belgisi qo‘yiladi",
+      "uz_cyrl": "«Катта ўлчамли юк» белгиси қўйилади",
+      "ru": "Нужен знак «Крупногабаритный груз»"
+     },
+     "rows": [
+      {
+       "id": "cargo-placement.oversize-sign.front-rear",
+       "num": "1",
+       "unit": {
+        "uz_latn": "m",
+        "uz_cyrl": "м",
+        "ru": "м"
+       },
+       "qPre": {
+        "uz_latn": "",
+        "uz_cyrl": "",
+        "ru": "более"
+       },
+       "qPost": {
+        "uz_latn": "dan ortiq",
+        "uz_cyrl": "дан ортиқ",
+        "ru": ""
+       },
+       "label": {
+        "uz_latn": "Yuk oldi yoki orqaga chiqib tursa",
+        "uz_cyrl": "Юк олди ёки орқага чиқиб турса",
+        "ru": "Груз выступает спереди или сзади"
+       },
+       "note": {
+        "uz_latn": "qorong‘ida: oldida oq, orqasida qizil chiroq yoki yorug‘lik qaytargich",
+        "uz_cyrl": "қоронғида: олдида оқ, орқасида қизил чироқ ёки ёруғлик қайтаргич",
+        "ru": "в темноте: спереди белый, сзади красный фонарь или световозвращатель"
+       },
+       "refs": [
+        {
+         "uz_latn": "YHQ 163-band",
+         "uz_cyrl": "ЙҲҚ 163-банд",
+         "ru": "ПДД, п. 163"
+        }
+       ]
+      },
+      {
+       "id": "cargo-placement.oversize-sign.side",
+       "num": "0,4",
+       "unit": {
+        "uz_latn": "m",
+        "uz_cyrl": "м",
+        "ru": "м"
+       },
+       "qPre": {
+        "uz_latn": "",
+        "uz_cyrl": "",
+        "ru": "более"
+       },
+       "qPost": {
+        "uz_latn": "dan ortiq",
+        "uz_cyrl": "дан ортиқ",
+        "ru": ""
+       },
+       "label": {
+        "uz_latn": "Yuk yon tomonga chiqib tursa",
+        "uz_cyrl": "Юк ён томонга чиқиб турса",
+        "ru": "Груз выступает сбоку"
+       },
+       "note": {
+        "uz_latn": "gabaritning chetki qismidan",
+        "uz_cyrl": "габаритнинг четки қисмидан",
+        "ru": "от внешнего края габарита"
+       },
+       "refs": [
+        {
+         "uz_latn": "YHQ 163-band",
+         "uz_cyrl": "ЙҲҚ 163-банд",
+         "ru": "ПДД, п. 163"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "id": "cargo-placement-approval",
+     "title": {
+      "uz_latn": "Harakat DYHXX bilan kelishiladi",
+      "uz_cyrl": "Ҳаракат ДЙҲХХ билан келишилади",
+      "ru": "Движение согласуется с ГСБДД"
+     },
+     "rows": [
+      {
+       "id": "cargo-placement.approval.width",
+       "num": "2,55",
+       "unit": {
+        "uz_latn": "m",
+        "uz_cyrl": "м",
+        "ru": "м"
+       },
+       "qPre": {
+        "uz_latn": "",
+        "uz_cyrl": "",
+        "ru": "более"
+       },
+       "qPost": {
+        "uz_latn": "dan ortiq",
+        "uz_cyrl": "дан ортиқ",
+        "ru": ""
+       },
+       "label": {
+        "uz_latn": "Eni",
+        "uz_cyrl": "Эни",
+        "ru": "Ширина"
+       },
+       "note": {
+        "uz_latn": "yukli yoki yuksiz holda",
+        "uz_cyrl": "юкли ёки юксиз ҳолда",
+        "ru": "с грузом или без груза"
+       },
+       "refs": [
+        {
+         "uz_latn": "YHQ 164-band",
+         "uz_cyrl": "ЙҲҚ 164-банд",
+         "ru": "ПДД, п. 164"
+        }
+       ]
+      },
+      {
+       "id": "cargo-placement.approval.width-reefer",
+       "num": "2,6",
+       "unit": {
+        "uz_latn": "m",
+        "uz_cyrl": "м",
+        "ru": "м"
+       },
+       "qPre": {
+        "uz_latn": "",
+        "uz_cyrl": "",
+        "ru": "более"
+       },
+       "qPost": {
+        "uz_latn": "dan ortiq",
+        "uz_cyrl": "дан ортиқ",
+        "ru": ""
+       },
+       "label": {
+        "uz_latn": "Eni — refrijerator va izotermik kuzov",
+        "uz_cyrl": "Эни — рефрижератор ва изотермик кузов",
+        "ru": "Ширина — рефрижератор и изотермический кузов"
+       },
+       "note": {
+        "uz_latn": "",
+        "uz_cyrl": "",
+        "ru": ""
+       },
+       "refs": [
+        {
+         "uz_latn": "YHQ 164-band",
+         "uz_cyrl": "ЙҲҚ 164-банд",
+         "ru": "ПДД, п. 164"
+        }
+       ]
+      },
+      {
+       "id": "cargo-placement.approval.height",
+       "num": "4",
+       "unit": {
+        "uz_latn": "m",
+        "uz_cyrl": "м",
+        "ru": "м"
+       },
+       "qPre": {
+        "uz_latn": "",
+        "uz_cyrl": "",
+        "ru": "более"
+       },
+       "qPost": {
+        "uz_latn": "dan ortiq",
+        "uz_cyrl": "дан ортиқ",
+        "ru": ""
+       },
+       "label": {
+        "uz_latn": "Balandligi",
+        "uz_cyrl": "Баландлиги",
+        "ru": "Высота"
+       },
+       "note": {
+        "uz_latn": "yo‘l sathidan",
+        "uz_cyrl": "йўл сатҳидан",
+        "ru": "от поверхности проезжей части"
+       },
+       "refs": [
+        {
+         "uz_latn": "YHQ 164-band",
+         "uz_cyrl": "ЙҲҚ 164-банд",
+         "ru": "ПДД, п. 164"
+        }
+       ]
+      },
+      {
+       "id": "cargo-placement.approval.length-single",
+       "num": "12",
+       "unit": {
+        "uz_latn": "m",
+        "uz_cyrl": "м",
+        "ru": "м"
+       },
+       "qPre": {
+        "uz_latn": "",
+        "uz_cyrl": "",
+        "ru": "более"
+       },
+       "qPost": {
+        "uz_latn": "dan ortiq",
+        "uz_cyrl": "дан ортиқ",
+        "ru": ""
+       },
+       "label": {
+        "uz_latn": "Uzunligi — yakka transport vositasi",
+        "uz_cyrl": "Узунлиги — якка транспорт воситаси",
+        "ru": "Длина — одиночное транспортное средство"
+       },
+       "note": {
+        "uz_latn": "",
+        "uz_cyrl": "",
+        "ru": ""
+       },
+       "refs": [
+        {
+         "uz_latn": "YHQ 164-band",
+         "uz_cyrl": "ЙҲҚ 164-банд",
+         "ru": "ПДД, п. 164"
+        }
+       ]
+      },
+      {
+       "id": "cargo-placement.approval.length-train",
+       "num": "20",
+       "unit": {
+        "uz_latn": "m",
+        "uz_cyrl": "м",
+        "ru": "м"
+       },
+       "qPre": {
+        "uz_latn": "",
+        "uz_cyrl": "",
+        "ru": "более"
+       },
+       "qPost": {
+        "uz_latn": "dan ortiq",
+        "uz_cyrl": "дан ортиқ",
+        "ru": ""
+       },
+       "label": {
+        "uz_latn": "Uzunligi — tirkamali avtopoyezd",
+        "uz_cyrl": "Узунлиги — тиркамали автопоезд",
+        "ru": "Длина — автопоезд с прицепом"
+       },
+       "note": {
+        "uz_latn": "yarim tirkamali ham",
+        "uz_cyrl": "ярим тиркамали ҳам",
+        "ru": "или с полуприцепом"
+       },
+       "refs": [
+        {
+         "uz_latn": "YHQ 164-band",
+         "uz_cyrl": "ЙҲҚ 164-банд",
+         "ru": "ПДД, п. 164"
+        }
+       ]
+      },
+      {
+       "id": "cargo-placement.approval.overhang",
+       "num": "2",
+       "unit": {
+        "uz_latn": "m",
+        "uz_cyrl": "м",
+        "ru": "м"
+       },
+       "qPre": {
+        "uz_latn": "",
+        "uz_cyrl": "",
+        "ru": "более"
+       },
+       "qPost": {
+        "uz_latn": "dan ortiq",
+        "uz_cyrl": "дан ортиқ",
+        "ru": ""
+       },
+       "label": {
+        "uz_latn": "Yuk oldi yoki orqa nuqtadan chiqib tursa",
+        "uz_cyrl": "Юк олди ёки орқа нуқтадан чиқиб турса",
+        "ru": "Груз выступает за переднюю или заднюю точку"
+       },
+       "note": {
+        "uz_latn": "",
+        "uz_cyrl": "",
+        "ru": ""
+       },
+       "refs": [
+        {
+         "uz_latn": "YHQ 164-band",
+         "uz_cyrl": "ЙҲҚ 164-банд",
+         "ru": "ПДД, п. 164"
+        }
+       ]
+      }
+     ]
+    }
+   ],
+   "tip": {
+    "title": {
+     "uz_latn": "Eslab qolish uchun",
+     "uz_cyrl": "Эслаб қолиш учун",
+     "ru": "Чтобы запомнить"
+    },
+    "body": {
+     "uz_latn": "Tomda: balandligi 1 m, uzunasiga 0,5 m. \"Katta o‘lchamli yuk\" belgisi: oldi-orqasi 1 m, yoni 0,4 m dan ortiq. DYHXX bilan kelishiladi: eni 2,55 m, balandligi 4 m, uzunligi 12 / 20 m.",
+     "uz_cyrl": "Томда: баландлиги 1 м, узунасига 0,5 м. «Катта ўлчамли юк» белгиси: олди-орқаси 1 м, ёни 0,4 м дан ортиқ. ДЙҲХХ билан келишилади: эни 2,55 м, баландлиги 4 м, узунлиги 12 / 20 м.",
+     "ru": "На крыше: высота 1 м, по длине 0,5 м. Знак «Крупногабаритный груз»: спереди-сзади более 1 м, сбоку более 0,4 м. Согласование с ГСБДД: ширина 2,55 м, высота 4 м, длина 12 / 20 м."
+    }
+   },
+   "source": {
+    "uz_latn": "Manba: Yo'l harakati qoidalari (VM 172-son qarori), 30.03.2026 holatiga",
+    "uz_cyrl": "Манба: Йўл ҳаракати қоидалари (ВМ 172-сон қарори), 30.03.2026 ҳолатига",
+    "ru": "Источник: Правила дорожного движения (постановление КМ № 172), по состоянию на 30.03.2026"
+   }
+  },
+  {
+   "slug": "towing",
+   "tone": "purple",
+   "title": {
+    "uz_latn": "Shatakka olish",
+    "uz_cyrl": "Шатакка олиш",
+    "ru": "Буксировка"
+   },
+   "desc": {
+    "uz_latn": "Ulagich uzunligi, tezlik va shatakka olish taqiqlari",
+    "uz_cyrl": "Улагич узунлиги, тезлик ва шатакка олиш тақиқлари",
+    "ru": "Длина сцепки, скорость и запреты при буксировке"
+   },
+   "groups": [
+    {
+     "id": "towing-hitch",
+     "title": {
+      "uz_latn": "Ulagich",
+      "uz_cyrl": "Улагич",
+      "ru": "Сцепка"
+     },
+     "rows": [
+      {
+       "id": "towing.hitch.flexible",
+       "num": "4–6",
+       "unit": {
+        "uz_latn": "m",
+        "uz_cyrl": "м",
+        "ru": "м"
+       },
+       "qPre": {
+        "uz_latn": "",
+        "uz_cyrl": "",
+        "ru": ""
+       },
+       "qPost": {
+        "uz_latn": "",
+        "uz_cyrl": "",
+        "ru": ""
+       },
+       "label": {
+        "uz_latn": "Egiluvchan ulagich",
+        "uz_cyrl": "Эгилувчан улагич",
+        "ru": "Гибкая сцепка"
+       },
+       "note": {
+        "uz_latn": "shatakchi va shatakdagi TV orasidagi masofa",
+        "uz_cyrl": "шатакчи ва шатакдаги ТВ орасидаги масофа",
+        "ru": "расстояние между буксирующим и буксируемым ТС"
+       },
+       "refs": [
+        {
+         "uz_latn": "YHQ 144-band",
+         "uz_cyrl": "ЙҲҚ 144-банд",
+         "ru": "ПДД, п. 144"
+        }
+       ]
+      },
+      {
+       "id": "towing.hitch.rigid",
+       "num": "4",
+       "unit": {
+        "uz_latn": "m",
+        "uz_cyrl": "м",
+        "ru": "м"
+       },
+       "qPre": {
+        "uz_latn": "ko'pi bilan",
+        "uz_cyrl": "кўпи билан",
+        "ru": "не более"
+       },
+       "qPost": {
+        "uz_latn": "",
+        "uz_cyrl": "",
+        "ru": ""
+       },
+       "label": {
+        "uz_latn": "Qattiq ulagich",
+        "uz_cyrl": "Қаттиқ улагич",
+        "ru": "Жёсткая сцепка"
+       },
+       "note": {
+        "uz_latn": "",
+        "uz_cyrl": "",
+        "ru": ""
+       },
+       "refs": [
+        {
+         "uz_latn": "YHQ 144-band",
+         "uz_cyrl": "ЙҲҚ 144-банд",
+         "ru": "ПДД, п. 144"
+        }
+       ]
+      },
+      {
+       "id": "towing.hitch.flag",
+       "num": "200",
+       "unit": {
+        "uz_latn": "mm",
+        "uz_cyrl": "мм",
+        "ru": "мм"
+       },
+       "qPre": {
+        "uz_latn": "",
+        "uz_cyrl": "",
+        "ru": ""
+       },
+       "qPost": {
+        "uz_latn": "",
+        "uz_cyrl": "",
+        "ru": ""
+       },
+       "label": {
+        "uz_latn": "Egiluvchan ulagichdagi ogohlantiruvchi belgi",
+        "uz_cyrl": "Эгилувчан улагичдаги огоҳлантирувчи белги",
+        "ru": "Предупреждающий знак на гибкой сцепке"
+       },
+       "note": {
+        "uz_latn": "200×200 mm, qizil-oq diagonal chiziqlar (50 mm), nur qaytaradi",
+        "uz_cyrl": "200×200 мм, қизил-оқ диагонал чизиқлар (50 мм), нур қайтаради",
+        "ru": "200×200 мм, красно-белые диагональные полосы (50 мм), световозвращающий"
+       },
+       "refs": [
+        {
+         "uz_latn": "YHQ 177-band",
+         "uz_cyrl": "ЙҲҚ 177-банд",
+         "ru": "ПДД, п. 177"
+        },
+        {
+         "uz_latn": "YHQ 144-band",
+         "uz_cyrl": "ЙҲҚ 144-банд",
+         "ru": "ПДД, п. 144"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "id": "towing-limits",
+     "title": {
+      "uz_latn": "Tezlik va taqiqlar",
+      "uz_cyrl": "Тезлик ва тақиқлар",
+      "ru": "Скорость и запреты"
+     },
+     "rows": [
+      {
+       "id": "towing.limits.speed",
+       "num": "50",
+       "unit": {
+        "uz_latn": "km/soat",
+        "uz_cyrl": "км/соат",
+        "ru": "км/ч"
+       },
+       "qPre": {
+        "uz_latn": "",
+        "uz_cyrl": "",
+        "ru": ""
+       },
+       "qPost": {
+        "uz_latn": "",
+        "uz_cyrl": "",
+        "ru": ""
+       },
+       "label": {
+        "uz_latn": "Eng yuqori tezlik",
+        "uz_cyrl": "Энг юқори тезлик",
+        "ru": "Максимальная скорость"
+       },
+       "note": {
+        "uz_latn": "mexanik TVni shatakka olgan transport uchun, har qanday yo‘lda",
+        "uz_cyrl": "механик ТВни шатакка олган транспорт учун, ҳар қандай йўлда",
+        "ru": "для ТС, буксирующего механическое ТС, на любых дорогах"
+       },
+       "refs": [
+        {
+         "uz_latn": "YHQ 80-band",
+         "uz_cyrl": "ЙҲҚ 80-банд",
+         "ru": "ПДД, п. 80"
+        }
+       ]
+      },
+      {
+       "id": "towing.limits.total-length",
+       "num": "20",
+       "unit": {
+        "uz_latn": "m",
+        "uz_cyrl": "м",
+        "ru": "м"
+       },
+       "qPre": {
+        "uz_latn": "",
+        "uz_cyrl": "",
+        "ru": "более"
+       },
+       "qPost": {
+        "uz_latn": "dan ortiq",
+        "uz_cyrl": "дан ортиқ",
+        "ru": ""
+       },
+       "label": {
+        "uz_latn": "Taqiqlanadi: ulagich bilan umumiy uzunlik",
+        "uz_cyrl": "Тақиқланади: улагич билан умумий узунлик",
+        "ru": "Запрещено: общая длина вместе со сцепкой"
+       },
+       "note": {
+        "uz_latn": "",
+        "uz_cyrl": "",
+        "ru": ""
+       },
+       "refs": [
+        {
+         "uz_latn": "YHQ 145-band",
+         "uz_cyrl": "ЙҲҚ 145-банд",
+         "ru": "ПДД, п. 145"
+        }
+       ]
+      },
+      {
+       "id": "towing.limits.count",
+       "num": "2",
+       "unit": {
+        "uz_latn": "ta",
+        "uz_cyrl": "та",
+        "ru": "шт."
+       },
+       "qPre": {
+        "uz_latn": "kamida",
+        "uz_cyrl": "камида",
+        "ru": "не менее"
+       },
+       "qPost": {
+        "uz_latn": "",
+        "uz_cyrl": "",
+        "ru": ""
+       },
+       "label": {
+        "uz_latn": "Taqiqlanadi: bir vaqtda shatakdagi TV soni",
+        "uz_cyrl": "Тақиқланади: бир вақтда шатакдаги ТВ сони",
+        "ru": "Запрещено: одновременно буксируемых ТС"
+       },
+       "note": {
+        "uz_latn": "",
+        "uz_cyrl": "",
+        "ru": ""
+       },
+       "refs": [
+        {
+         "uz_latn": "YHQ 145-band",
+         "uz_cyrl": "ЙҲҚ 145-банд",
+         "ru": "ПДД, п. 145"
+        }
+       ]
+      },
+      {
+       "id": "towing.limits.brake-mass",
+       "num": "50",
+       "unit": {
+        "uz_latn": "%",
+        "uz_cyrl": "%",
+        "ru": "%"
+       },
+       "qPre": {
+        "uz_latn": "",
+        "uz_cyrl": "",
+        "ru": "более"
+       },
+       "qPost": {
+        "uz_latn": "dan ortiq",
+        "uz_cyrl": "дан ортиқ",
+        "ru": ""
+       },
+       "label": {
+        "uz_latn": "Ishchi tormozi ishlamaydigan TV vazni",
+        "uz_cyrl": "Ишчи тормози ишламайдиган ТВ вазни",
+        "ru": "Масса ТС с неисправной рабочей тормозной системой"
+       },
+       "note": {
+        "uz_latn": "shatakchining haqiqiy vazniga nisbatan; bunda faqat qattiq ulagich yoki qisman ortish usuli",
+        "uz_cyrl": "шатакчининг ҳақиқий вазнига нисбатан; бунда фақат қаттиқ улагич ёки қисман ортиш усули",
+        "ru": "от фактической массы буксирующего; тогда только жёсткая сцепка или частичная погрузка"
+       },
+       "refs": [
+        {
+         "uz_latn": "YHQ 145-band",
+         "uz_cyrl": "ЙҲҚ 145-банд",
+         "ru": "ПДД, п. 145"
+        }
+       ]
+      }
+     ]
+    }
+   ],
+   "tip": {
+    "title": {
+     "uz_latn": "Eslab qolish uchun",
+     "uz_cyrl": "Эслаб қолиш учун",
+     "ru": "Чтобы запомнить"
+    },
+    "body": {
+     "uz_latn": "Egiluvchan ulagich — 4 dan 6 m gacha, qattiq — 4 m gacha. Tezlik 50 km/soat. Umumiy uzunlik 20 m dan oshsa yoki ikkita va undan ko‘p TV bo‘lsa — taqiqlanadi.",
+     "uz_cyrl": "Эгилувчан улагич — 4 дан 6 м гача, қаттиқ — 4 м гача. Тезлик 50 км/соат. Умумий узунлик 20 м дан ошса ёки иккита ва ундан кўп ТВ бўлса — тақиқланади.",
+     "ru": "Гибкая сцепка — от 4 до 6 м, жёсткая — до 4 м. Скорость 50 км/ч. Общая длина больше 20 м или два и более ТС — запрещено."
+    }
+   },
+   "source": {
+    "uz_latn": "Manba: Yo'l harakati qoidalari (VM 172-son qarori), 30.03.2026 holatiga",
+    "uz_cyrl": "Манба: Йўл ҳаракати қоидалари (ВМ 172-сон қарори), 30.03.2026 ҳолатига",
+    "ru": "Источник: Правила дорожного движения (постановление КМ № 172), по состоянию на 30.03.2026"
+   }
+  },
+  {
+   "slug": "people-transport",
+   "tone": "blue",
+   "title": {
+    "uz_latn": "Odam va bolalar tashish",
+    "uz_cyrl": "Одам ва болалар ташиш",
+    "ru": "Перевозка людей и детей"
+   },
+   "desc": {
+    "uz_latn": "Yuk avtomobilida odam tashish, bolalar yoshi va o‘rindiqlar",
+    "uz_cyrl": "Юк автомобилида одам ташиш, болалар ёши ва ўриндиқлар",
+    "ru": "Люди в кузове грузовика, возраст детей и места"
+   },
+   "groups": [
+    {
+     "id": "people-transport-truck-body",
+     "title": {
+      "uz_latn": "Yuk avtomobili yukxonasida",
+      "uz_cyrl": "Юк автомобили юкхонасида",
+      "ru": "В кузове грузового автомобиля"
+     },
+     "rows": [
+      {
+       "id": "people-transport.truck-body.max-people",
+       "num": "8",
+       "unit": {
+        "uz_latn": "kishi",
+        "uz_cyrl": "киши",
+        "ru": "чел."
+       },
+       "qPre": {
+        "uz_latn": "ko'pi bilan",
+        "uz_cyrl": "кўпи билан",
+        "ru": "не более"
+       },
+       "qPost": {
+        "uz_latn": "",
+        "uz_cyrl": "",
+        "ru": ""
+       },
+       "label": {
+        "uz_latn": "\"C\" toifasi bilan tashish mumkin",
+        "uz_cyrl": "«C» тоифаси билан ташиш мумкин",
+        "ru": "Можно перевозить с категорией «C»"
+       },
+       "note": {
+        "uz_latn": "kabinadagilar bilan birga; ko‘p bo‘lsa — \"D\" toifasi ham kerak",
+        "uz_cyrl": "кабинадагилар билан бирга; кўп бўлса — «D» тоифаси ҳам керак",
+        "ru": "вместе с пассажирами в кабине; если больше — нужна и категория «D»"
+       },
+       "refs": [
+        {
+         "uz_latn": "YHQ 152-band",
+         "uz_cyrl": "ЙҲҚ 152-банд",
+         "ru": "ПДД, п. 152"
+        }
+       ]
+      },
+      {
+       "id": "people-transport.truck-body.experience",
+       "num": "3",
+       "unit": {
+        "uz_latn": "yil",
+        "uz_cyrl": "йил",
+        "ru": "лет"
+       },
+       "qPre": {
+        "uz_latn": "kamida",
+        "uz_cyrl": "камида",
+        "ru": "не менее"
+       },
+       "qPost": {
+        "uz_latn": "",
+        "uz_cyrl": "",
+        "ru": ""
+       },
+       "label": {
+        "uz_latn": "Haydovchining \"C\" toifadagi staji",
+        "uz_cyrl": "Ҳайдовчининг «C» тоифадаги стажи",
+        "ru": "Стаж водителя по категории «C»"
+       },
+       "note": {
+        "uz_latn": "",
+        "uz_cyrl": "",
+        "ru": ""
+       },
+       "refs": [
+        {
+         "uz_latn": "YHQ 152-band",
+         "uz_cyrl": "ЙҲҚ 152-банд",
+         "ru": "ПДД, п. 152"
+        }
+       ]
+      },
+      {
+       "id": "people-transport.truck-body.board",
+       "num": "1,3",
+       "unit": {
+        "uz_latn": "m",
+        "uz_cyrl": "м",
+        "ru": "м"
+       },
+       "qPre": {
+        "uz_latn": "kamida",
+        "uz_cyrl": "камида",
+        "ru": "не менее"
+       },
+       "qPost": {
+        "uz_latn": "",
+        "uz_cyrl": "",
+        "ru": ""
+       },
+       "label": {
+        "uz_latn": "Yukxona bortining balandligi",
+        "uz_cyrl": "Юкхона бортининг баландлиги",
+        "ru": "Высота борта кузова"
+       },
+       "note": {
+        "uz_latn": "",
+        "uz_cyrl": "",
+        "ru": ""
+       },
+       "refs": [
+        {
+         "uz_latn": "YHQ 153-band",
+         "uz_cyrl": "ЙҲҚ 153-банд",
+         "ru": "ПДД, п. 153"
+        }
+       ]
+      },
+      {
+       "id": "people-transport.truck-body.seats",
+       "num": "0,3–0,5",
+       "unit": {
+        "uz_latn": "m",
+        "uz_cyrl": "м",
+        "ru": "м"
+       },
+       "qPre": {
+        "uz_latn": "",
+        "uz_cyrl": "",
+        "ru": ""
+       },
+       "qPost": {
+        "uz_latn": "",
+        "uz_cyrl": "",
+        "ru": ""
+       },
+       "label": {
+        "uz_latn": "O‘rindiqlar balandligi",
+        "uz_cyrl": "Ўриндиқлар баландлиги",
+        "ru": "Высота сидений"
+       },
+       "note": {
+        "uz_latn": "yukxona polidan",
+        "uz_cyrl": "юкхона полидан",
+        "ru": "от пола кузова"
+       },
+       "refs": [
+        {
+         "uz_latn": "YHQ 153-band",
+         "uz_cyrl": "ЙҲҚ 153-банд",
+         "ru": "ПДД, п. 153"
+        }
+       ]
+      },
+      {
+       "id": "people-transport.truck-body.speed",
+       "num": "60",
+       "unit": {
+        "uz_latn": "km/soat",
+        "uz_cyrl": "км/соат",
+        "ru": "км/ч"
+       },
+       "qPre": {
+        "uz_latn": "",
+        "uz_cyrl": "",
+        "ru": ""
+       },
+       "qPost": {
+        "uz_latn": "",
+        "uz_cyrl": "",
+        "ru": ""
+       },
+       "label": {
+        "uz_latn": "Eng yuqori tezlik",
+        "uz_cyrl": "Энг юқори тезлик",
+        "ru": "Максимальная скорость"
+       },
+       "note": {
+        "uz_latn": "",
+        "uz_cyrl": "",
+        "ru": ""
+       },
+       "refs": [
+        {
+         "uz_latn": "YHQ 80-band",
+         "uz_cyrl": "ЙҲҚ 80-банд",
+         "ru": "ПДД, п. 80"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "id": "people-transport-children",
+     "title": {
+      "uz_latn": "Bolalar",
+      "uz_cyrl": "Болалар",
+      "ru": "Дети"
+     },
+     "rows": [
+      {
+       "id": "people-transport.children.moto-rear",
+       "num": "12",
+       "unit": {
+        "uz_latn": "yosh",
+        "uz_cyrl": "ёш",
+        "ru": "лет"
+       },
+       "qPre": {
+        "uz_latn": "",
+        "uz_cyrl": "",
+        "ru": "менее"
+       },
+       "qPost": {
+        "uz_latn": "dan kam",
+        "uz_cyrl": "дан кам",
+        "ru": ""
+       },
+       "label": {
+        "uz_latn": "Mototsikl, moped, skuter orqa o‘rindig‘ida tashish taqiqlanadi",
+        "uz_cyrl": "Мотоцикл, мопед, скутер орқа ўриндиғида ташиш тақиқланади",
+        "ru": "Запрещено везти на заднем сиденье мотоцикла, мопеда, скутера"
+       },
+       "note": {
+        "uz_latn": "",
+        "uz_cyrl": "",
+        "ru": ""
+       },
+       "refs": [
+        {
+         "uz_latn": "YHQ 159-band",
+         "uz_cyrl": "ЙҲҚ 159-банд",
+         "ru": "ПДД, п. 159"
+        }
+       ]
+      },
+      {
+       "id": "people-transport.children.front-seat",
+       "num": "12",
+       "unit": {
+        "uz_latn": "yosh",
+        "uz_cyrl": "ёш",
+        "ru": "лет"
+       },
+       "qPre": {
+        "uz_latn": "",
+        "uz_cyrl": "",
+        "ru": "менее"
+       },
+       "qPost": {
+        "uz_latn": "dan kam",
+        "uz_cyrl": "дан кам",
+        "ru": ""
+       },
+       "label": {
+        "uz_latn": "Old o‘rindiqda — faqat maxsus ushlab turuvchi qurilmada",
+        "uz_cyrl": "Олд ўриндиқда — фақат махсус ушлаб турувчи қурилмада",
+        "ru": "На переднем сиденье — только в детском удерживающем устройстве"
+       },
+       "note": {
+        "uz_latn": "",
+        "uz_cyrl": "",
+        "ru": ""
+       },
+       "refs": [
+        {
+         "uz_latn": "YHQ 159-band",
+         "uz_cyrl": "ЙҲҚ 159-банд",
+         "ru": "ПДД, п. 159"
+        }
+       ]
+      },
+      {
+       "id": "people-transport.children.belt",
+       "num": "12",
+       "unit": {
+        "uz_latn": "yosh",
+        "uz_cyrl": "ёш",
+        "ru": "лет"
+       },
+       "qPre": {
+        "uz_latn": "",
+        "uz_cyrl": "",
+        "ru": "до"
+       },
+       "qPost": {
+        "uz_latn": "gacha",
+        "uz_cyrl": "гача",
+        "ru": ""
+       },
+       "label": {
+        "uz_latn": "Orqa o‘rindiqda kamar taqmasa bo‘ladi",
+        "uz_cyrl": "Орқа ўриндиқда камар тақмаса бўлади",
+        "ru": "На заднем сиденье можно без ремня"
+       },
+       "note": {
+        "uz_latn": "159-band talablariga muvofiq",
+        "uz_cyrl": "159-банд талабларига мувофиқ",
+        "ru": "с учётом требований пункта 159"
+       },
+       "refs": [
+        {
+         "uz_latn": "YHQ 9-band",
+         "uz_cyrl": "ЙҲҚ 9-банд",
+         "ru": "ПДД, п. 9"
+        },
+        {
+         "uz_latn": "YHQ 159-band",
+         "uz_cyrl": "ЙҲҚ 159-банд",
+         "ru": "ПДД, п. 159"
+        }
+       ]
+      },
+      {
+       "id": "people-transport.children.bike-seat",
+       "num": "7",
+       "unit": {
+        "uz_latn": "yosh",
+        "uz_cyrl": "ёш",
+        "ru": "лет"
+       },
+       "qPre": {
+        "uz_latn": "",
+        "uz_cyrl": "",
+        "ru": "до"
+       },
+       "qPost": {
+        "uz_latn": "gacha",
+        "uz_cyrl": "гача",
+        "ru": ""
+       },
+       "label": {
+        "uz_latn": "Velosipedda qo‘shimcha o‘rindiqda tashish mumkin",
+        "uz_cyrl": "Велосипедда қўшимча ўриндиқда ташиш мумкин",
+        "ru": "Можно везти на дополнительном сиденье велосипеда"
+       },
+       "note": {
+        "uz_latn": "ishonchli oyoq qo‘ygich bo‘lsa",
+        "uz_cyrl": "ишончли оёқ қўйгич бўлса",
+        "ru": "при надёжных подножках"
+       },
+       "refs": [
+        {
+         "uz_latn": "YHQ 168-band",
+         "uz_cyrl": "ЙҲҚ 168-банд",
+         "ru": "ПДД, п. 168"
+        }
+       ]
+      },
+      {
+       "id": "people-transport.children.group-speed",
+       "num": "60",
+       "unit": {
+        "uz_latn": "km/soat",
+        "uz_cyrl": "км/соат",
+        "ru": "км/ч"
+       },
+       "qPre": {
+        "uz_latn": "",
+        "uz_cyrl": "",
+        "ru": ""
+       },
+       "qPost": {
+        "uz_latn": "",
+        "uz_cyrl": "",
+        "ru": ""
+       },
+       "label": {
+        "uz_latn": "Bolalar guruhini tashkiliy tashish",
+        "uz_cyrl": "Болалар гуруҳини ташкилий ташиш",
+        "ru": "Организованная перевозка группы детей"
+       },
+       "note": {
+        "uz_latn": "eng yuqori tezlik",
+        "uz_cyrl": "энг юқори тезлик",
+        "ru": "максимальная скорость"
+       },
+       "refs": [
+        {
+         "uz_latn": "YHQ 80-band",
+         "uz_cyrl": "ЙҲҚ 80-банд",
+         "ru": "ПДД, п. 80"
+        }
+       ]
+      }
+     ]
+    }
+   ],
+   "tip": {
+    "title": {
+     "uz_latn": "Eslab qolish uchun",
+     "uz_cyrl": "Эслаб қолиш учун",
+     "ru": "Чтобы запомнить"
+    },
+    "body": {
+     "uz_latn": "Yukxonada: 8 kishigacha, 3 yil C staji, bort kamida 1,3 m, tezlik 60. Bolalar: 12 yoshgacha — mototsikl orqasida mumkin emas, 7 yoshgacha — velosiped o‘rindig‘ida mumkin.",
+     "uz_cyrl": "Юкхонада: 8 кишигача, 3 йил C стажи, борт камида 1,3 м, тезлик 60. Болалар: 12 ёшгача — мотоцикл орқасида мумкин эмас, 7 ёшгача — велосипед ўриндиғида мумкин.",
+     "ru": "В кузове: до 8 человек, стаж категории C 3 года, борт не ниже 1,3 м, скорость 60. Дети: до 12 лет — нельзя на заднем сиденье мотоцикла, до 7 лет — можно в велокресле."
+    }
+   },
+   "source": {
+    "uz_latn": "Manba: Yo'l harakati qoidalari (VM 172-son qarori), 30.03.2026 holatiga",
+    "uz_cyrl": "Манба: Йўл ҳаракати қоидалари (ВМ 172-сон қарори), 30.03.2026 ҳолатига",
+    "ru": "Источник: Правила дорожного движения (постановление КМ № 172), по состоянию на 30.03.2026"
+   }
+  },
+  {
+   "slug": "ages-licenses",
+   "tone": "green",
+   "title": {
+    "uz_latn": "Yosh va toifalar",
+    "uz_cyrl": "Ёш ва тоифалар",
+    "ru": "Возраст и категории"
+   },
+   "desc": {
+    "uz_latn": "Guvohnoma olish yoshi, boshqarish yoshi va toifa chegaralari",
+    "uz_cyrl": "Гувоҳнома олиш ёши, бошқариш ёши ва тоифа чегаралари",
+    "ru": "Возраст получения прав, возраст управления и границы категорий"
+   },
+   "groups": [
+    {
+     "id": "ages-licenses-license-age",
+     "title": {
+      "uz_latn": "O‘qish yakunida to‘lishi kerak bo‘lgan yosh",
+      "uz_cyrl": "Ўқиш якунида тўлиши керак бўлган ёш",
+      "ru": "Возраст к концу обучения"
+     },
+     "rows": [
+      {
+       "id": "ages-licenses.license-age.a",
+       "num": "16",
+       "unit": {
+        "uz_latn": "yosh",
+        "uz_cyrl": "ёш",
+        "ru": "лет"
+       },
+       "qPre": {
+        "uz_latn": "kamida",
+        "uz_cyrl": "камида",
+        "ru": "не менее"
+       },
+       "qPost": {
+        "uz_latn": "",
+        "uz_cyrl": "",
+        "ru": ""
+       },
+       "label": {
+        "uz_latn": "\"A\" toifasi",
+        "uz_cyrl": "«A» тоифаси",
+        "ru": "Категория «A»"
+       },
+       "note": {
+        "uz_latn": "",
+        "uz_cyrl": "",
+        "ru": ""
+       },
+       "refs": [
+        {
+         "uz_latn": "YHQ 149-band",
+         "uz_cyrl": "ЙҲҚ 149-банд",
+         "ru": "ПДД, п. 149"
+        }
+       ]
+      },
+      {
+       "id": "ages-licenses.license-age.b-c",
+       "num": "18",
+       "unit": {
+        "uz_latn": "yosh",
+        "uz_cyrl": "ёш",
+        "ru": "лет"
+       },
+       "qPre": {
+        "uz_latn": "kamida",
+        "uz_cyrl": "камида",
+        "ru": "не менее"
+       },
+       "qPost": {
+        "uz_latn": "",
+        "uz_cyrl": "",
+        "ru": ""
+       },
+       "label": {
+        "uz_latn": "\"B\" va \"C\" toifalari",
+        "uz_cyrl": "«B» ва «C» тоифалари",
+        "ru": "Категории «B» и «C»"
+       },
+       "note": {
+        "uz_latn": "",
+        "uz_cyrl": "",
+        "ru": ""
+       },
+       "refs": [
+        {
+         "uz_latn": "YHQ 149-band",
+         "uz_cyrl": "ЙҲҚ 149-банд",
+         "ru": "ПДД, п. 149"
+        }
+       ]
+      },
+      {
+       "id": "ages-licenses.license-age.be-ce",
+       "num": "19",
+       "unit": {
+        "uz_latn": "yosh",
+        "uz_cyrl": "ёш",
+        "ru": "лет"
+       },
+       "qPre": {
+        "uz_latn": "kamida",
+        "uz_cyrl": "камида",
+        "ru": "не менее"
+       },
+       "qPost": {
+        "uz_latn": "",
+        "uz_cyrl": "",
+        "ru": ""
+       },
+       "label": {
+        "uz_latn": "\"BE\" va \"CE\" toifalari",
+        "uz_cyrl": "«BE» ва «CE» тоифалари",
+        "ru": "Категории «BE» и «CE»"
+       },
+       "note": {
+        "uz_latn": "",
+        "uz_cyrl": "",
+        "ru": ""
+       },
+       "refs": [
+        {
+         "uz_latn": "YHQ 149-band",
+         "uz_cyrl": "ЙҲҚ 149-банд",
+         "ru": "ПДД, п. 149"
+        }
+       ]
+      },
+      {
+       "id": "ages-licenses.license-age.d",
+       "num": "21",
+       "unit": {
+        "uz_latn": "yosh",
+        "uz_cyrl": "ёш",
+        "ru": "лет"
+       },
+       "qPre": {
+        "uz_latn": "kamida",
+        "uz_cyrl": "камида",
+        "ru": "не менее"
+       },
+       "qPost": {
+        "uz_latn": "",
+        "uz_cyrl": "",
+        "ru": ""
+       },
+       "label": {
+        "uz_latn": "\"D\", \"DE\", tramvay va trolleybus",
+        "uz_cyrl": "«D», «DE», трамвай ва троллейбус",
+        "ru": "«D», «DE», трамвай и троллейбус"
+       },
+       "note": {
+        "uz_latn": "",
+        "uz_cyrl": "",
+        "ru": ""
+       },
+       "refs": [
+        {
+         "uz_latn": "YHQ 149-band",
+         "uz_cyrl": "ЙҲҚ 149-банд",
+         "ru": "ПДД, п. 149"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "id": "ages-licenses-riding-age",
+     "title": {
+      "uz_latn": "Yo‘lda boshqarish yoshi",
+      "uz_cyrl": "Йўлда бошқариш ёши",
+      "ru": "Возраст управления на дороге"
+     },
+     "rows": [
+      {
+       "id": "ages-licenses.riding-age.bicycle",
+       "num": "14",
+       "unit": {
+        "uz_latn": "yosh",
+        "uz_cyrl": "ёш",
+        "ru": "лет"
+       },
+       "qPre": {
+        "uz_latn": "kamida",
+        "uz_cyrl": "камида",
+        "ru": "не менее"
+       },
+       "qPost": {
+        "uz_latn": "",
+        "uz_cyrl": "",
+        "ru": ""
+       },
+       "label": {
+        "uz_latn": "Velosiped, individual harakatlanish vositasi, arava",
+        "uz_cyrl": "Велосипед, индивидуал ҳаракатланиш воситаси, арава",
+        "ru": "Велосипед, средство индивидуальной мобильности, повозка"
+       },
+       "note": {
+        "uz_latn": "hayvonlarni haydab o‘tish ham",
+        "uz_cyrl": "ҳайвонларни ҳайдаб ўтиш ҳам",
+        "ru": "а также прогон животных"
+       },
+       "refs": [
+        {
+         "uz_latn": "YHQ 165-band",
+         "uz_cyrl": "ЙҲҚ 165-банд",
+         "ru": "ПДД, п. 165"
+        },
+        {
+         "uz_latn": "YHQ 12¹-band",
+         "uz_cyrl": "ЙҲҚ 12¹-банд",
+         "ru": "ПДД, п. 12¹"
+        }
+       ]
+      },
+      {
+       "id": "ages-licenses.riding-age.moped",
+       "num": "16",
+       "unit": {
+        "uz_latn": "yosh",
+        "uz_cyrl": "ёш",
+        "ru": "лет"
+       },
+       "qPre": {
+        "uz_latn": "kamida",
+        "uz_cyrl": "камида",
+        "ru": "не менее"
+       },
+       "qPost": {
+        "uz_latn": "",
+        "uz_cyrl": "",
+        "ru": ""
+       },
+       "label": {
+        "uz_latn": "Moped, skuter, kichik hajmdagi mototransport",
+        "uz_cyrl": "Мопед, скутер, кичик ҳажмдаги мототранспорт",
+        "ru": "Мопед, скутер, маломерное мототранспортное средство"
+       },
+       "note": {
+        "uz_latn": "",
+        "uz_cyrl": "",
+        "ru": ""
+       },
+       "refs": [
+        {
+         "uz_latn": "YHQ 165-band",
+         "uz_cyrl": "ЙҲҚ 165-банд",
+         "ru": "ПДД, п. 165"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "id": "ages-licenses-categories",
+     "title": {
+      "uz_latn": "Toifa chegaralari",
+      "uz_cyrl": "Тоифа чегаралари",
+      "ru": "Границы категорий"
+     },
+     "rows": [
+      {
+       "id": "ages-licenses.categories.b-mass",
+       "num": "3500",
+       "unit": {
+        "uz_latn": "kg",
+        "uz_cyrl": "кг",
+        "ru": "кг"
+       },
+       "qPre": {
+        "uz_latn": "ko'pi bilan",
+        "uz_cyrl": "кўпи билан",
+        "ru": "не более"
+       },
+       "qPost": {
+        "uz_latn": "",
+        "uz_cyrl": "",
+        "ru": ""
+       },
+       "label": {
+        "uz_latn": "\"B\" — ruxsat etilgan to‘liq vazn",
+        "uz_cyrl": "«B» — рухсат этилган тўлиқ вазн",
+        "ru": "«B» — разрешённая максимальная масса"
+       },
+       "note": {
+        "uz_latn": "",
+        "uz_cyrl": "",
+        "ru": ""
+       },
+       "refs": [
+        {
+         "uz_latn": "YHQ 8-band",
+         "uz_cyrl": "ЙҲҚ 8-банд",
+         "ru": "ПДД, п. 8"
+        }
+       ]
+      },
+      {
+       "id": "ages-licenses.categories.b-seats",
+       "num": "8",
+       "unit": {
+        "uz_latn": "ta",
+        "uz_cyrl": "та",
+        "ru": "шт."
+       },
+       "qPre": {
+        "uz_latn": "ko'pi bilan",
+        "uz_cyrl": "кўпи билан",
+        "ru": "не более"
+       },
+       "qPost": {
+        "uz_latn": "",
+        "uz_cyrl": "",
+        "ru": ""
+       },
+       "label": {
+        "uz_latn": "\"B\" — o‘rindiqlar soni",
+        "uz_cyrl": "«B» — ўриндиқлар сони",
+        "ru": "«B» — число сидячих мест"
+       },
+       "note": {
+        "uz_latn": "haydovchi o‘rindig‘idan tashqari",
+        "uz_cyrl": "ҳайдовчи ўриндиғидан ташқари",
+        "ru": "кроме места водителя"
+       },
+       "refs": [
+        {
+         "uz_latn": "YHQ 8-band",
+         "uz_cyrl": "ЙҲҚ 8-банд",
+         "ru": "ПДД, п. 8"
+        }
+       ]
+      },
+      {
+       "id": "ages-licenses.categories.c-mass",
+       "num": "3500",
+       "unit": {
+        "uz_latn": "kg",
+        "uz_cyrl": "кг",
+        "ru": "кг"
+       },
+       "qPre": {
+        "uz_latn": "",
+        "uz_cyrl": "",
+        "ru": "более"
+       },
+       "qPost": {
+        "uz_latn": "dan ortiq",
+        "uz_cyrl": "дан ортиқ",
+        "ru": ""
+       },
+       "label": {
+        "uz_latn": "\"C\" — ruxsat etilgan to‘liq vazn",
+        "uz_cyrl": "«C» — рухсат этилган тўлиқ вазн",
+        "ru": "«C» — разрешённая максимальная масса"
+       },
+       "note": {
+        "uz_latn": "",
+        "uz_cyrl": "",
+        "ru": ""
+       },
+       "refs": [
+        {
+         "uz_latn": "YHQ 8-band",
+         "uz_cyrl": "ЙҲҚ 8-банд",
+         "ru": "ПДД, п. 8"
+        }
+       ]
+      },
+      {
+       "id": "ages-licenses.categories.d-seats",
+       "num": "8",
+       "unit": {
+        "uz_latn": "ta",
+        "uz_cyrl": "та",
+        "ru": "шт."
+       },
+       "qPre": {
+        "uz_latn": "",
+        "uz_cyrl": "",
+        "ru": "более"
+       },
+       "qPost": {
+        "uz_latn": "dan ortiq",
+        "uz_cyrl": "дан ортиқ",
+        "ru": ""
+       },
+       "label": {
+        "uz_latn": "\"D\" — o‘rindiqlar soni",
+        "uz_cyrl": "«D» — ўриндиқлар сони",
+        "ru": "«D» — число сидячих мест"
+       },
+       "note": {
+        "uz_latn": "haydovchi o‘rindig‘idan tashqari",
+        "uz_cyrl": "ҳайдовчи ўриндиғидан ташқари",
+        "ru": "кроме места водителя"
+       },
+       "refs": [
+        {
+         "uz_latn": "YHQ 8-band",
+         "uz_cyrl": "ЙҲҚ 8-банд",
+         "ru": "ПДД, п. 8"
+        }
+       ]
+      },
+      {
+       "id": "ages-licenses.categories.trailer",
+       "num": "750",
+       "unit": {
+        "uz_latn": "kg",
+        "uz_cyrl": "кг",
+        "ru": "кг"
+       },
+       "qPre": {
+        "uz_latn": "ko'pi bilan",
+        "uz_cyrl": "кўпи билан",
+        "ru": "не более"
+       },
+       "qPost": {
+        "uz_latn": "",
+        "uz_cyrl": "",
+        "ru": ""
+       },
+       "label": {
+        "uz_latn": "\"B\", \"C\", \"D\" bilan tortiladigan tirkama",
+        "uz_cyrl": "«B», «C», «D» билан тортиладиган тиркама",
+        "ru": "Прицеп для категорий «B», «C», «D»"
+       },
+       "note": {
+        "uz_latn": "ruxsat etilgan to‘liq vazni",
+        "uz_cyrl": "рухсат этилган тўлиқ вазни",
+        "ru": "разрешённая максимальная масса"
+       },
+       "refs": [
+        {
+         "uz_latn": "YHQ 8-band",
+         "uz_cyrl": "ЙҲҚ 8-банд",
+         "ru": "ПДД, п. 8"
+        }
+       ]
+      },
+      {
+       "id": "ages-licenses.categories.trailer-e",
+       "num": "750",
+       "unit": {
+        "uz_latn": "kg",
+        "uz_cyrl": "кг",
+        "ru": "кг"
+       },
+       "qPre": {
+        "uz_latn": "",
+        "uz_cyrl": "",
+        "ru": "более"
+       },
+       "qPost": {
+        "uz_latn": "dan ortiq",
+        "uz_cyrl": "дан ортиқ",
+        "ru": ""
+       },
+       "label": {
+        "uz_latn": "\"BE\", \"CE\", \"DE\" — tirkama vazni",
+        "uz_cyrl": "«BE», «CE», «DE» — тиркама вазни",
+        "ru": "«BE», «CE», «DE» — масса прицепа"
+       },
+       "note": {
+        "uz_latn": "",
+        "uz_cyrl": "",
+        "ru": ""
+       },
+       "refs": [
+        {
+         "uz_latn": "YHQ 8-band",
+         "uz_cyrl": "ЙҲҚ 8-банд",
+         "ru": "ПДД, п. 8"
+        }
+       ]
+      }
+     ]
+    }
+   ],
+   "tip": {
+    "title": {
+     "uz_latn": "Eslab qolish uchun",
+     "uz_cyrl": "Эслаб қолиш учун",
+     "ru": "Чтобы запомнить"
+    },
+    "body": {
+     "uz_latn": "Guvohnoma: A — 16, B va C — 18, BE va CE — 19, D va DE — 21. Velosiped — 14, moped va skuter — 16. B toifasi: 3500 kg gacha, 8 o‘rindiqgacha; tirkama 750 kg gacha.",
+     "uz_cyrl": "Гувоҳнома: A — 16, B ва C — 18, BE ва CE — 19, D ва DE — 21. Велосипед — 14, мопед ва скутер — 16. B тоифаси: 3500 кг гача, 8 ўриндиқгача; тиркама 750 кг гача.",
+     "ru": "Права: A — 16, B и C — 18, BE и CE — 19, D и DE — 21. Велосипед — 14, мопед и скутер — 16. Категория B: до 3500 кг, до 8 мест; прицеп до 750 кг."
+    }
+   },
+   "source": {
+    "uz_latn": "Manba: Yo'l harakati qoidalari (VM 172-son qarori), 30.03.2026 holatiga",
+    "uz_cyrl": "Манба: Йўл ҳаракати қоидалари (ВМ 172-сон қарори), 30.03.2026 ҳолатига",
+    "ru": "Источник: Правила дорожного движения (постановление КМ № 172), по состоянию на 30.03.2026"
+   }
+  },
+  {
+   "slug": "vehicle-types",
+   "tone": "yellow",
+   "title": {
+    "uz_latn": "Transport turlari",
+    "uz_cyrl": "Транспорт турлари",
+    "ru": "Виды транспорта"
+   },
+   "desc": {
+    "uz_latn": "Velosiped, moped, skuter, mototsikl chegaralari va M/N/O toifalari",
+    "uz_cyrl": "Велосипед, мопед, скутер, мотоцикл чегаралари ва M/N/O тоифалари",
+    "ru": "Границы велосипеда, мопеда, скутера, мотоцикла и категории M/N/O"
+   },
+   "groups": [
+    {
+     "id": "vehicle-types-bicycle",
+     "title": {
+      "uz_latn": "Velosiped",
+      "uz_cyrl": "Велосипед",
+      "ru": "Велосипед"
+     },
+     "rows": [
+      {
+       "id": "vehicle-types.bicycle.power",
+       "num": "0,25",
+       "unit": {
+        "uz_latn": "kVt",
+        "uz_cyrl": "кВт",
+        "ru": "кВт"
+       },
+       "qPre": {
+        "uz_latn": "ko'pi bilan",
+        "uz_cyrl": "кўпи билан",
+        "ru": "не более"
+       },
+       "qPost": {
+        "uz_latn": "",
+        "uz_cyrl": "",
+        "ru": ""
+       },
+       "label": {
+        "uz_latn": "Dvigatel quvvati",
+        "uz_cyrl": "Двигатель қуввати",
+        "ru": "Мощность двигателя"
+       },
+       "note": {
+        "uz_latn": "dvigatel bo‘lishi mumkin",
+        "uz_cyrl": "двигатель бўлиши мумкин",
+        "ru": "если двигатель есть"
+       },
+       "refs": [
+        {
+         "uz_latn": "YHQ 6-band",
+         "uz_cyrl": "ЙҲҚ 6-банд",
+         "ru": "ПДД, п. 6"
+        }
+       ]
+      },
+      {
+       "id": "vehicle-types.bicycle.speed",
+       "num": "25",
+       "unit": {
+        "uz_latn": "km/soat",
+        "uz_cyrl": "км/соат",
+        "ru": "км/ч"
+       },
+       "qPre": {
+        "uz_latn": "ko'pi bilan",
+        "uz_cyrl": "кўпи билан",
+        "ru": "не более"
+       },
+       "qPost": {
+        "uz_latn": "",
+        "uz_cyrl": "",
+        "ru": ""
+       },
+       "label": {
+        "uz_latn": "Dvigatel bilan tezligi",
+        "uz_cyrl": "Двигатель билан тезлиги",
+        "ru": "Скорость с двигателем"
+       },
+       "note": {
+        "uz_latn": "",
+        "uz_cyrl": "",
+        "ru": ""
+       },
+       "refs": [
+        {
+         "uz_latn": "YHQ 6-band",
+         "uz_cyrl": "ЙҲҚ 6-банд",
+         "ru": "ПДД, п. 6"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "id": "vehicle-types-small-moto",
+     "title": {
+      "uz_latn": "Kichik hajmdagi mototransport",
+      "uz_cyrl": "Кичик ҳажмдаги мототранспорт",
+      "ru": "Маломерное мототранспортное средство"
+     },
+     "rows": [
+      {
+       "id": "vehicle-types.small-moto.speed",
+       "num": "25",
+       "unit": {
+        "uz_latn": "km/soat",
+        "uz_cyrl": "км/соат",
+        "ru": "км/ч"
+       },
+       "qPre": {
+        "uz_latn": "ko'pi bilan",
+        "uz_cyrl": "кўпи билан",
+        "ru": "не более"
+       },
+       "qPost": {
+        "uz_latn": "",
+        "uz_cyrl": "",
+        "ru": ""
+       },
+       "label": {
+        "uz_latn": "Eng yuqori konstruktiv tezlik",
+        "uz_cyrl": "Энг юқори конструктив тезлик",
+        "ru": "Максимальная конструктивная скорость"
+       },
+       "note": {
+        "uz_latn": "",
+        "uz_cyrl": "",
+        "ru": ""
+       },
+       "refs": [
+        {
+         "uz_latn": "YHQ 6-band",
+         "uz_cyrl": "ЙҲҚ 6-банд",
+         "ru": "ПДД, п. 6"
+        }
+       ]
+      },
+      {
+       "id": "vehicle-types.small-moto.volume",
+       "num": "25",
+       "unit": {
+        "uz_latn": "sm³",
+        "uz_cyrl": "см³",
+        "ru": "см³"
+       },
+       "qPre": {
+        "uz_latn": "",
+        "uz_cyrl": "",
+        "ru": "до"
+       },
+       "qPost": {
+        "uz_latn": "gacha",
+        "uz_cyrl": "гача",
+        "ru": ""
+       },
+       "label": {
+        "uz_latn": "Dvigatelning ish hajmi",
+        "uz_cyrl": "Двигателнинг иш ҳажми",
+        "ru": "Рабочий объём двигателя"
+       },
+       "note": {
+        "uz_latn": "yoki quvvati 0,25 kVt gacha",
+        "uz_cyrl": "ёки қуввати 0,25 кВт гача",
+        "ru": "или мощность до 0,25 кВт"
+       },
+       "refs": [
+        {
+         "uz_latn": "YHQ 6-band",
+         "uz_cyrl": "ЙҲҚ 6-банд",
+         "ru": "ПДД, п. 6"
+        },
+        {
+         "uz_latn": "YHQ 8-band",
+         "uz_cyrl": "ЙҲҚ 8-банд",
+         "ru": "ПДД, п. 8"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "id": "vehicle-types-moped-scooter",
+     "title": {
+      "uz_latn": "Moped va skuter",
+      "uz_cyrl": "Мопед ва скутер",
+      "ru": "Мопед и скутер"
+     },
+     "rows": [
+      {
+       "id": "vehicle-types.moped-scooter.moped-volume",
+       "num": "25–50",
+       "unit": {
+        "uz_latn": "sm³",
+        "uz_cyrl": "см³",
+        "ru": "см³"
+       },
+       "qPre": {
+        "uz_latn": "",
+        "uz_cyrl": "",
+        "ru": ""
+       },
+       "qPost": {
+        "uz_latn": "",
+        "uz_cyrl": "",
+        "ru": ""
+       },
+       "label": {
+        "uz_latn": "Moped — dvigatel hajmi",
+        "uz_cyrl": "Мопед — двигатель ҳажми",
+        "ru": "Мопед — объём двигателя"
+       },
+       "note": {
+        "uz_latn": "",
+        "uz_cyrl": "",
+        "ru": ""
+       },
+       "refs": [
+        {
+         "uz_latn": "YHQ 6-band",
+         "uz_cyrl": "ЙҲҚ 6-банд",
+         "ru": "ПДД, п. 6"
+        }
+       ]
+      },
+      {
+       "id": "vehicle-types.moped-scooter.moped-speed",
+       "num": "25–50",
+       "unit": {
+        "uz_latn": "km/soat",
+        "uz_cyrl": "км/соат",
+        "ru": "км/ч"
+       },
+       "qPre": {
+        "uz_latn": "",
+        "uz_cyrl": "",
+        "ru": ""
+       },
+       "qPost": {
+        "uz_latn": "",
+        "uz_cyrl": "",
+        "ru": ""
+       },
+       "label": {
+        "uz_latn": "Moped — konstruktiv tezlik",
+        "uz_cyrl": "Мопед — конструктив тезлик",
+        "ru": "Мопед — конструктивная скорость"
+       },
+       "note": {
+        "uz_latn": "",
+        "uz_cyrl": "",
+        "ru": ""
+       },
+       "refs": [
+        {
+         "uz_latn": "YHQ 6-band",
+         "uz_cyrl": "ЙҲҚ 6-банд",
+         "ru": "ПДД, п. 6"
+        }
+       ]
+      },
+      {
+       "id": "vehicle-types.moped-scooter.scooter-power",
+       "num": "0,25–4",
+       "unit": {
+        "uz_latn": "kVt",
+        "uz_cyrl": "кВт",
+        "ru": "кВт"
+       },
+       "qPre": {
+        "uz_latn": "",
+        "uz_cyrl": "",
+        "ru": ""
+       },
+       "qPost": {
+        "uz_latn": "",
+        "uz_cyrl": "",
+        "ru": ""
+       },
+       "label": {
+        "uz_latn": "Skuter — elektrodvigatel quvvati",
+        "uz_cyrl": "Скутер — электродвигатель қуввати",
+        "ru": "Скутер — мощность электродвигателя"
+       },
+       "note": {
+        "uz_latn": "",
+        "uz_cyrl": "",
+        "ru": ""
+       },
+       "refs": [
+        {
+         "uz_latn": "YHQ 6-band",
+         "uz_cyrl": "ЙҲҚ 6-банд",
+         "ru": "ПДД, п. 6"
+        }
+       ]
+      },
+      {
+       "id": "vehicle-types.moped-scooter.scooter-speed",
+       "num": "25–50",
+       "unit": {
+        "uz_latn": "km/soat",
+        "uz_cyrl": "км/соат",
+        "ru": "км/ч"
+       },
+       "qPre": {
+        "uz_latn": "",
+        "uz_cyrl": "",
+        "ru": ""
+       },
+       "qPost": {
+        "uz_latn": "",
+        "uz_cyrl": "",
+        "ru": ""
+       },
+       "label": {
+        "uz_latn": "Skuter — konstruktiv tezlik",
+        "uz_cyrl": "Скутер — конструктив тезлик",
+        "ru": "Скутер — конструктивная скорость"
+       },
+       "note": {
+        "uz_latn": "25 dan ortiq, 50 gacha",
+        "uz_cyrl": "25 дан ортиқ, 50 гача",
+        "ru": "больше 25, до 50"
+       },
+       "refs": [
+        {
+         "uz_latn": "YHQ 6-band",
+         "uz_cyrl": "ЙҲҚ 6-банд",
+         "ru": "ПДД, п. 6"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "id": "vehicle-types-motorcycle",
+     "title": {
+      "uz_latn": "Mototsikl va elektromototsikl",
+      "uz_cyrl": "Мотоцикл ва электромотоцикл",
+      "ru": "Мотоцикл и электромотоцикл"
+     },
+     "rows": [
+      {
+       "id": "vehicle-types.motorcycle.volume",
+       "num": "50",
+       "unit": {
+        "uz_latn": "sm³",
+        "uz_cyrl": "см³",
+        "ru": "см³"
+       },
+       "qPre": {
+        "uz_latn": "kamida",
+        "uz_cyrl": "камида",
+        "ru": "не менее"
+       },
+       "qPost": {
+        "uz_latn": "",
+        "uz_cyrl": "",
+        "ru": ""
+       },
+       "label": {
+        "uz_latn": "Mototsikl — dvigatel hajmi",
+        "uz_cyrl": "Мотоцикл — двигатель ҳажми",
+        "ru": "Мотоцикл — объём двигателя"
+       },
+       "note": {
+        "uz_latn": "",
+        "uz_cyrl": "",
+        "ru": ""
+       },
+       "refs": [
+        {
+         "uz_latn": "YHQ 6-band",
+         "uz_cyrl": "ЙҲҚ 6-банд",
+         "ru": "ПДД, п. 6"
+        }
+       ]
+      },
+      {
+       "id": "vehicle-types.motorcycle.speed",
+       "num": "50",
+       "unit": {
+        "uz_latn": "km/soat",
+        "uz_cyrl": "км/соат",
+        "ru": "км/ч"
+       },
+       "qPre": {
+        "uz_latn": "kamida",
+        "uz_cyrl": "камида",
+        "ru": "не менее"
+       },
+       "qPost": {
+        "uz_latn": "",
+        "uz_cyrl": "",
+        "ru": ""
+       },
+       "label": {
+        "uz_latn": "Mototsikl — konstruktiv tezlik",
+        "uz_cyrl": "Мотоцикл — конструктив тезлик",
+        "ru": "Мотоцикл — конструктивная скорость"
+       },
+       "note": {
+        "uz_latn": "",
+        "uz_cyrl": "",
+        "ru": ""
+       },
+       "refs": [
+        {
+         "uz_latn": "YHQ 6-band",
+         "uz_cyrl": "ЙҲҚ 6-банд",
+         "ru": "ПДД, п. 6"
+        }
+       ]
+      },
+      {
+       "id": "vehicle-types.motorcycle.e-power",
+       "num": "4",
+       "unit": {
+        "uz_latn": "kVt",
+        "uz_cyrl": "кВт",
+        "ru": "кВт"
+       },
+       "qPre": {
+        "uz_latn": "kamida",
+        "uz_cyrl": "камида",
+        "ru": "не менее"
+       },
+       "qPost": {
+        "uz_latn": "",
+        "uz_cyrl": "",
+        "ru": ""
+       },
+       "label": {
+        "uz_latn": "Elektromototsikl — dvigatel quvvati",
+        "uz_cyrl": "Электромотоцикл — двигатель қуввати",
+        "ru": "Электромотоцикл — мощность двигателя"
+       },
+       "note": {
+        "uz_latn": "tezligi ham 50 km/soat va undan yuqori",
+        "uz_cyrl": "тезлиги ҳам 50 км/соат ва ундан юқори",
+        "ru": "и скорость от 50 км/ч"
+       },
+       "refs": [
+        {
+         "uz_latn": "YHQ 6-band",
+         "uz_cyrl": "ЙҲҚ 6-банд",
+         "ru": "ПДД, п. 6"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "id": "vehicle-types-mobility",
+     "title": {
+      "uz_latn": "Individual harakatlanish vositasi",
+      "uz_cyrl": "Индивидуал ҳаракатланиш воситаси",
+      "ru": "Средство индивидуальной мобильности"
+     },
+     "rows": [
+      {
+       "id": "vehicle-types.mobility.sidewalk",
+       "num": "10",
+       "unit": {
+        "uz_latn": "km/soat",
+        "uz_cyrl": "км/соат",
+        "ru": "км/ч"
+       },
+       "qPre": {
+        "uz_latn": "ko'pi bilan",
+        "uz_cyrl": "кўпи билан",
+        "ru": "не более"
+       },
+       "qPost": {
+        "uz_latn": "",
+        "uz_cyrl": "",
+        "ru": ""
+       },
+       "label": {
+        "uz_latn": "Trotuar va piyoda yo‘lkalarida",
+        "uz_cyrl": "Тротуар ва пиёда йўлкаларида",
+        "ru": "По тротуарам и пешеходным дорожкам"
+       },
+       "note": {
+        "uz_latn": "",
+        "uz_cyrl": "",
+        "ru": ""
+       },
+       "refs": [
+        {
+         "uz_latn": "YHQ 12²-band",
+         "uz_cyrl": "ЙҲҚ 12²-банд",
+         "ru": "ПДД, п. 12²"
+        }
+       ]
+      },
+      {
+       "id": "vehicle-types.mobility.road-edge",
+       "num": "20",
+       "unit": {
+        "uz_latn": "km/soat",
+        "uz_cyrl": "км/соат",
+        "ru": "км/ч"
+       },
+       "qPre": {
+        "uz_latn": "ko'pi bilan",
+        "uz_cyrl": "кўпи билан",
+        "ru": "не более"
+       },
+       "qPost": {
+        "uz_latn": "",
+        "uz_cyrl": "",
+        "ru": ""
+       },
+       "label": {
+        "uz_latn": "Yo‘lning o‘ng chetida",
+        "uz_cyrl": "Йўлнинг ўнг четида",
+        "ru": "По правому краю дороги"
+       },
+       "note": {
+        "uz_latn": "trotuar va yo‘lkalar bo‘lmaganda",
+        "uz_cyrl": "тротуар ва йўлкалар бўлмаганда",
+        "ru": "если нет тротуаров и дорожек"
+       },
+       "refs": [
+        {
+         "uz_latn": "YHQ 12²-band",
+         "uz_cyrl": "ЙҲҚ 12²-банд",
+         "ru": "ПДД, п. 12²"
+        }
+       ]
+      },
+      {
+       "id": "vehicle-types.mobility.cargo",
+       "num": "0,5",
+       "unit": {
+        "uz_latn": "m",
+        "uz_cyrl": "м",
+        "ru": "м"
+       },
+       "qPre": {
+        "uz_latn": "",
+        "uz_cyrl": "",
+        "ru": "более"
+       },
+       "qPost": {
+        "uz_latn": "dan ortiq",
+        "uz_cyrl": "дан ортиқ",
+        "ru": ""
+       },
+       "label": {
+        "uz_latn": "Taqiqlanadi: yukning tashqariga chiqishi",
+        "uz_cyrl": "Тақиқланади: юкнинг ташқарига чиқиши",
+        "ru": "Запрещено: груз выступает"
+       },
+       "note": {
+        "uz_latn": "uzunasiga yoki eniga",
+        "uz_cyrl": "узунасига ёки энига",
+        "ru": "по длине или ширине"
+       },
+       "refs": [
+        {
+         "uz_latn": "YHQ 12¹-band",
+         "uz_cyrl": "ЙҲҚ 12¹-банд",
+         "ru": "ПДД, п. 12¹"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "id": "vehicle-types-classes",
+     "title": {
+      "uz_latn": "Toifalar tasnifi (M, N, O)",
+      "uz_cyrl": "Тоифалар таснифи (M, N, O)",
+      "ru": "Классификация (M, N, O)"
+     },
+     "rows": [
+      {
+       "id": "vehicle-types.classes.m1",
+       "num": "8",
+       "unit": {
+        "uz_latn": "ta",
+        "uz_cyrl": "та",
+        "ru": "шт."
+       },
+       "qPre": {
+        "uz_latn": "ko'pi bilan",
+        "uz_cyrl": "кўпи билан",
+        "ru": "не более"
+       },
+       "qPost": {
+        "uz_latn": "",
+        "uz_cyrl": "",
+        "ru": ""
+       },
+       "label": {
+        "uz_latn": "M1 — o‘rindiqlar soni",
+        "uz_cyrl": "M1 — ўриндиқлар сони",
+        "ru": "M1 — число сидячих мест"
+       },
+       "note": {
+        "uz_latn": "haydovchi o‘rindig‘idan tashqari",
+        "uz_cyrl": "ҳайдовчи ўриндиғидан ташқари",
+        "ru": "кроме места водителя"
+       },
+       "refs": [
+        {
+         "uz_latn": "YHQ 3-ilova",
+         "uz_cyrl": "ЙҲҚ 3-илова",
+         "ru": "ПДД, приложение 3"
+        }
+       ]
+      },
+      {
+       "id": "vehicle-types.classes.m2",
+       "num": "5",
+       "unit": {
+        "uz_latn": "t",
+        "uz_cyrl": "т",
+        "ru": "т"
+       },
+       "qPre": {
+        "uz_latn": "",
+        "uz_cyrl": "",
+        "ru": "до"
+       },
+       "qPost": {
+        "uz_latn": "gacha",
+        "uz_cyrl": "гача",
+        "ru": ""
+       },
+       "label": {
+        "uz_latn": "M2 — eng katta vazni",
+        "uz_cyrl": "M2 — энг катта вазни",
+        "ru": "M2 — максимальная масса"
+       },
+       "note": {
+        "uz_latn": "o‘rindiqlar 8 tadan ko‘p",
+        "uz_cyrl": "ўриндиқлар 8 тадан кўп",
+        "ru": "мест больше 8"
+       },
+       "refs": [
+        {
+         "uz_latn": "YHQ 3-ilova",
+         "uz_cyrl": "ЙҲҚ 3-илова",
+         "ru": "ПДД, приложение 3"
+        }
+       ]
+      },
+      {
+       "id": "vehicle-types.classes.m3",
+       "num": "5",
+       "unit": {
+        "uz_latn": "t",
+        "uz_cyrl": "т",
+        "ru": "т"
+       },
+       "qPre": {
+        "uz_latn": "",
+        "uz_cyrl": "",
+        "ru": "более"
+       },
+       "qPost": {
+        "uz_latn": "dan ortiq",
+        "uz_cyrl": "дан ортиқ",
+        "ru": ""
+       },
+       "label": {
+        "uz_latn": "M3 — eng katta vazni",
+        "uz_cyrl": "M3 — энг катта вазни",
+        "ru": "M3 — максимальная масса"
+       },
+       "note": {
+        "uz_latn": "o‘rindiqlar 8 tadan ko‘p",
+        "uz_cyrl": "ўриндиқлар 8 тадан кўп",
+        "ru": "мест больше 8"
+       },
+       "refs": [
+        {
+         "uz_latn": "YHQ 3-ilova",
+         "uz_cyrl": "ЙҲҚ 3-илова",
+         "ru": "ПДД, приложение 3"
+        }
+       ]
+      },
+      {
+       "id": "vehicle-types.classes.minibus",
+       "num": "16",
+       "unit": {
+        "uz_latn": "ta",
+        "uz_cyrl": "та",
+        "ru": "шт."
+       },
+       "qPre": {
+        "uz_latn": "",
+        "uz_cyrl": "",
+        "ru": "до"
+       },
+       "qPost": {
+        "uz_latn": "gacha",
+        "uz_cyrl": "гача",
+        "ru": ""
+       },
+       "label": {
+        "uz_latn": "Mikroavtobus — o‘tiradigan yo‘lovchi o‘rni",
+        "uz_cyrl": "Микроавтобус — ўтирадиган йўловчи ўрни",
+        "ru": "Микроавтобус — сидячих пассажирских мест"
+       },
+       "note": {
+        "uz_latn": "haydovchidan tashqari",
+        "uz_cyrl": "ҳайдовчидан ташқари",
+        "ru": "кроме водителя"
+       },
+       "refs": [
+        {
+         "uz_latn": "YHQ 3-ilova",
+         "uz_cyrl": "ЙҲҚ 3-илова",
+         "ru": "ПДД, приложение 3"
+        }
+       ]
+      },
+      {
+       "id": "vehicle-types.classes.n1",
+       "num": "3,5",
+       "unit": {
+        "uz_latn": "t",
+        "uz_cyrl": "т",
+        "ru": "т"
+       },
+       "qPre": {
+        "uz_latn": "ko'pi bilan",
+        "uz_cyrl": "кўпи билан",
+        "ru": "не более"
+       },
+       "qPost": {
+        "uz_latn": "",
+        "uz_cyrl": "",
+        "ru": ""
+       },
+       "label": {
+        "uz_latn": "N1 — eng katta vazni",
+        "uz_cyrl": "N1 — энг катта вазни",
+        "ru": "N1 — максимальная масса"
+       },
+       "note": {
+        "uz_latn": "",
+        "uz_cyrl": "",
+        "ru": ""
+       },
+       "refs": [
+        {
+         "uz_latn": "YHQ 3-ilova",
+         "uz_cyrl": "ЙҲҚ 3-илова",
+         "ru": "ПДД, приложение 3"
+        }
+       ]
+      },
+      {
+       "id": "vehicle-types.classes.n2",
+       "num": "3,5–12",
+       "unit": {
+        "uz_latn": "t",
+        "uz_cyrl": "т",
+        "ru": "т"
+       },
+       "qPre": {
+        "uz_latn": "",
+        "uz_cyrl": "",
+        "ru": ""
+       },
+       "qPost": {
+        "uz_latn": "",
+        "uz_cyrl": "",
+        "ru": ""
+       },
+       "label": {
+        "uz_latn": "N2 — eng katta vazni",
+        "uz_cyrl": "N2 — энг катта вазни",
+        "ru": "N2 — максимальная масса"
+       },
+       "note": {
+        "uz_latn": "3,5 t dan ortiq, 12 t gacha",
+        "uz_cyrl": "3,5 т дан ортиқ, 12 т гача",
+        "ru": "больше 3,5 т, до 12 т"
+       },
+       "refs": [
+        {
+         "uz_latn": "YHQ 3-ilova",
+         "uz_cyrl": "ЙҲҚ 3-илова",
+         "ru": "ПДД, приложение 3"
+        }
+       ]
+      },
+      {
+       "id": "vehicle-types.classes.n3",
+       "num": "12",
+       "unit": {
+        "uz_latn": "t",
+        "uz_cyrl": "т",
+        "ru": "т"
+       },
+       "qPre": {
+        "uz_latn": "",
+        "uz_cyrl": "",
+        "ru": "более"
+       },
+       "qPost": {
+        "uz_latn": "dan ortiq",
+        "uz_cyrl": "дан ортиқ",
+        "ru": ""
+       },
+       "label": {
+        "uz_latn": "N3 — eng katta vazni",
+        "uz_cyrl": "N3 — энг катта вазни",
+        "ru": "N3 — максимальная масса"
+       },
+       "note": {
+        "uz_latn": "",
+        "uz_cyrl": "",
+        "ru": ""
+       },
+       "refs": [
+        {
+         "uz_latn": "YHQ 3-ilova",
+         "uz_cyrl": "ЙҲҚ 3-илова",
+         "ru": "ПДД, приложение 3"
+        }
+       ]
+      },
+      {
+       "id": "vehicle-types.classes.o1",
+       "num": "0,75",
+       "unit": {
+        "uz_latn": "t",
+        "uz_cyrl": "т",
+        "ru": "т"
+       },
+       "qPre": {
+        "uz_latn": "ko'pi bilan",
+        "uz_cyrl": "кўпи билан",
+        "ru": "не более"
+       },
+       "qPost": {
+        "uz_latn": "",
+        "uz_cyrl": "",
+        "ru": ""
+       },
+       "label": {
+        "uz_latn": "O1 tirkama — eng katta vazni",
+        "uz_cyrl": "O1 тиркама — энг катта вазни",
+        "ru": "Прицеп O1 — максимальная масса"
+       },
+       "note": {
+        "uz_latn": "",
+        "uz_cyrl": "",
+        "ru": ""
+       },
+       "refs": [
+        {
+         "uz_latn": "YHQ 3-ilova",
+         "uz_cyrl": "ЙҲҚ 3-илова",
+         "ru": "ПДД, приложение 3"
+        }
+       ]
+      },
+      {
+       "id": "vehicle-types.classes.o2",
+       "num": "0,75–3,5",
+       "unit": {
+        "uz_latn": "t",
+        "uz_cyrl": "т",
+        "ru": "т"
+       },
+       "qPre": {
+        "uz_latn": "",
+        "uz_cyrl": "",
+        "ru": ""
+       },
+       "qPost": {
+        "uz_latn": "",
+        "uz_cyrl": "",
+        "ru": ""
+       },
+       "label": {
+        "uz_latn": "O2 tirkama — eng katta vazni",
+        "uz_cyrl": "O2 тиркама — энг катта вазни",
+        "ru": "Прицеп O2 — максимальная масса"
+       },
+       "note": {
+        "uz_latn": "0,75 t dan ortiq",
+        "uz_cyrl": "0,75 т дан ортиқ",
+        "ru": "больше 0,75 т"
+       },
+       "refs": [
+        {
+         "uz_latn": "YHQ 3-ilova",
+         "uz_cyrl": "ЙҲҚ 3-илова",
+         "ru": "ПДД, приложение 3"
+        }
+       ]
+      },
+      {
+       "id": "vehicle-types.classes.o3",
+       "num": "3,5–10",
+       "unit": {
+        "uz_latn": "t",
+        "uz_cyrl": "т",
+        "ru": "т"
+       },
+       "qPre": {
+        "uz_latn": "",
+        "uz_cyrl": "",
+        "ru": ""
+       },
+       "qPost": {
+        "uz_latn": "",
+        "uz_cyrl": "",
+        "ru": ""
+       },
+       "label": {
+        "uz_latn": "O3 tirkama — eng katta vazni",
+        "uz_cyrl": "O3 тиркама — энг катта вазни",
+        "ru": "Прицеп O3 — максимальная масса"
+       },
+       "note": {
+        "uz_latn": "3,5 t dan ortiq",
+        "uz_cyrl": "3,5 т дан ортиқ",
+        "ru": "больше 3,5 т"
+       },
+       "refs": [
+        {
+         "uz_latn": "YHQ 3-ilova",
+         "uz_cyrl": "ЙҲҚ 3-илова",
+         "ru": "ПДД, приложение 3"
+        }
+       ]
+      },
+      {
+       "id": "vehicle-types.classes.o4",
+       "num": "10",
+       "unit": {
+        "uz_latn": "t",
+        "uz_cyrl": "т",
+        "ru": "т"
+       },
+       "qPre": {
+        "uz_latn": "",
+        "uz_cyrl": "",
+        "ru": "более"
+       },
+       "qPost": {
+        "uz_latn": "dan ortiq",
+        "uz_cyrl": "дан ортиқ",
+        "ru": ""
+       },
+       "label": {
+        "uz_latn": "O4 tirkama — eng katta vazni",
+        "uz_cyrl": "O4 тиркама — энг катта вазни",
+        "ru": "Прицеп O4 — максимальная масса"
+       },
+       "note": {
+        "uz_latn": "",
+        "uz_cyrl": "",
+        "ru": ""
+       },
+       "refs": [
+        {
+         "uz_latn": "YHQ 3-ilova",
+         "uz_cyrl": "ЙҲҚ 3-илова",
+         "ru": "ПДД, приложение 3"
+        }
+       ]
+      }
+     ]
+    }
+   ],
+   "tip": {
+    "title": {
+     "uz_latn": "Eslab qolish uchun",
+     "uz_cyrl": "Эслаб қолиш учун",
+     "ru": "Чтобы запомнить"
+    },
+    "body": {
+     "uz_latn": "Chegara raqamlari: 25 va 50. 25 km/soat va 25 sm³ gacha — kichik mototransport; 25–50 — moped va skuter; 50 dan boshlab — mototsikl. Elektrda: 0,25 va 4 kVt.",
+     "uz_cyrl": "Чегара рақамлари: 25 ва 50. 25 км/соат ва 25 см³ гача — кичик мототранспорт; 25–50 — мопед ва скутер; 50 дан бошлаб — мотоцикл. Электрда: 0,25 ва 4 кВт.",
+     "ru": "Пограничные числа: 25 и 50. До 25 км/ч и 25 см³ — маломерное мототранспортное средство; 25–50 — мопед и скутер; от 50 — мотоцикл. Для электро: 0,25 и 4 кВт."
+    }
+   },
+   "source": {
+    "uz_latn": "Manba: Yo'l harakati qoidalari (VM 172-son qarori), 30.03.2026 holatiga",
+    "uz_cyrl": "Манба: Йўл ҳаракати қоидалари (ВМ 172-сон қарори), 30.03.2026 ҳолатига",
+    "ru": "Источник: Правила дорожного движения (постановление КМ № 172), по состоянию на 30.03.2026"
+   }
+  },
+  {
+   "slug": "railway",
+   "tone": "yellow",
+   "title": {
+    "uz_latn": "Temir yo‘l kesishmasi",
+    "uz_cyrl": "Темир йўл кесишмаси",
+    "ru": "Железнодорожный переезд"
+   },
+   "desc": {
+    "uz_latn": "Qayerda to‘xtash, nima taqiqlangan va majburiy to‘xtaganda nima qilish",
+    "uz_cyrl": "Қаерда тўхташ, нима тақиқланган ва мажбурий тўхтаганда нима қилиш",
+    "ru": "Где остановиться, что запрещено и что делать при вынужденной остановке"
+   },
+   "groups": [
+    {
+     "id": "railway-stop",
+     "title": {
+      "uz_latn": "Harakat taqiqlanganda to‘xtash joyi",
+      "uz_cyrl": "Ҳаракат тақиқланганда тўхташ жойи",
+      "ru": "Где остановиться, если движение запрещено"
+     },
+     "rows": [
+      {
+       "id": "railway.stop.barrier",
+       "num": "5",
+       "unit": {
+        "uz_latn": "m",
+        "uz_cyrl": "м",
+        "ru": "м"
+       },
+       "qPre": {
+        "uz_latn": "kamida",
+        "uz_cyrl": "камида",
+        "ru": "не менее"
+       },
+       "qPost": {
+        "uz_latn": "",
+        "uz_cyrl": "",
+        "ru": ""
+       },
+       "label": {
+        "uz_latn": "Shlagbaumgacha",
+        "uz_cyrl": "Шлагбаумгача",
+        "ru": "До шлагбаума"
+       },
+       "note": {
+        "uz_latn": "to‘xtash chizig‘i, 2.5 belgisi yoki svetofor bo‘lmasa",
+        "uz_cyrl": "тўхташ чизиғи, 2.5 белгиси ёки светофор бўлмаса",
+        "ru": "если нет стоп-линии, знака 2.5 или светофора"
+       },
+       "refs": [
+        {
+         "uz_latn": "YHQ 119-band",
+         "uz_cyrl": "ЙҲҚ 119-банд",
+         "ru": "ПДД, п. 119"
+        }
+       ]
+      },
+      {
+       "id": "railway.stop.rail",
+       "num": "10",
+       "unit": {
+        "uz_latn": "m",
+        "uz_cyrl": "м",
+        "ru": "м"
+       },
+       "qPre": {
+        "uz_latn": "kamida",
+        "uz_cyrl": "камида",
+        "ru": "не менее"
+       },
+       "qPost": {
+        "uz_latn": "",
+        "uz_cyrl": "",
+        "ru": ""
+       },
+       "label": {
+        "uz_latn": "Birinchi relsgacha (shlagbaum bo‘lmasa)",
+        "uz_cyrl": "Биринчи релсгача (шлагбаум бўлмаса)",
+        "ru": "До ближайшего рельса (если нет шлагбаума)"
+       },
+       "note": {
+        "uz_latn": "",
+        "uz_cyrl": "",
+        "ru": ""
+       },
+       "refs": [
+        {
+         "uz_latn": "YHQ 119-band",
+         "uz_cyrl": "ЙҲҚ 119-банд",
+         "ru": "ПДД, п. 119"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "id": "railway-bans",
+     "title": {
+      "uz_latn": "Taqiqlar",
+      "uz_cyrl": "Тақиқлар",
+      "ru": "Запреты"
+     },
+     "rows": [
+      {
+       "id": "railway.bans.overtaking",
+       "num": "100",
+       "unit": {
+        "uz_latn": "m",
+        "uz_cyrl": "м",
+        "ru": "м"
+       },
+       "qPre": {
+        "uz_latn": "",
+        "uz_cyrl": "",
+        "ru": "менее"
+       },
+       "qPost": {
+        "uz_latn": "dan kam",
+        "uz_cyrl": "дан кам",
+        "ru": ""
+       },
+       "label": {
+        "uz_latn": "Quvib o‘tish — kesishmagacha",
+        "uz_cyrl": "Қувиб ўтиш — кесишмагача",
+        "ru": "Обгон — до переезда"
+       },
+       "note": {
+        "uz_latn": "kesishmaning o‘zida ham",
+        "uz_cyrl": "кесишманинг ўзида ҳам",
+        "ru": "и на самом переезде"
+       },
+       "refs": [
+        {
+         "uz_latn": "YHQ 86-band",
+         "uz_cyrl": "ЙҲҚ 86-банд",
+         "ru": "ПДД, п. 86"
+        }
+       ]
+      },
+      {
+       "id": "railway.bans.parking",
+       "num": "50",
+       "unit": {
+        "uz_latn": "m",
+        "uz_cyrl": "м",
+        "ru": "м"
+       },
+       "qPre": {
+        "uz_latn": "",
+        "uz_cyrl": "",
+        "ru": "менее"
+       },
+       "qPost": {
+        "uz_latn": "dan kam",
+        "uz_cyrl": "дан кам",
+        "ru": ""
+       },
+       "label": {
+        "uz_latn": "To‘xtab turish",
+        "uz_cyrl": "Тўхтаб туриш",
+        "ru": "Стоянка"
+       },
+       "note": {
+        "uz_latn": "kesishmaning har ikkala tomonida",
+        "uz_cyrl": "кесишманинг ҳар иккала томонида",
+        "ru": "с обеих сторон переезда"
+       },
+       "refs": [
+        {
+         "uz_latn": "YHQ 92-band",
+         "uz_cyrl": "ЙҲҚ 92-банд",
+         "ru": "ПДД, п. 92"
+        }
+       ]
+      },
+      {
+       "id": "railway.bans.slow",
+       "num": "8",
+       "unit": {
+        "uz_latn": "km/soat",
+        "uz_cyrl": "км/соат",
+        "ru": "км/ч"
+       },
+       "qPre": {
+        "uz_latn": "",
+        "uz_cyrl": "",
+        "ru": "менее"
+       },
+       "qPost": {
+        "uz_latn": "dan kam",
+        "uz_cyrl": "дан кам",
+        "ru": ""
+       },
+       "label": {
+        "uz_latn": "Sekin TV — faqat distansiya boshlig‘i ruxsati bilan",
+        "uz_cyrl": "Секин ТВ — фақат дистанция бошлиғи рухсати билан",
+        "ru": "Тихоходные ТС — только с разрешения начальника дистанции"
+       },
+       "note": {
+        "uz_latn": "",
+        "uz_cyrl": "",
+        "ru": ""
+       },
+       "refs": [
+        {
+         "uz_latn": "YHQ 118-band",
+         "uz_cyrl": "ЙҲҚ 118-банд",
+         "ru": "ПДД, п. 118"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "id": "railway-forced-stop",
+     "title": {
+      "uz_latn": "Kesishmada majburan to‘xtaganda",
+      "uz_cyrl": "Кесишмада мажбуран тўхтаганда",
+      "ru": "Вынужденная остановка на переезде"
+     },
+     "rows": [
+      {
+       "id": "railway.forced-stop.distance",
+       "num": "1000",
+       "unit": {
+        "uz_latn": "m",
+        "uz_cyrl": "м",
+        "ru": "м"
+       },
+       "qPre": {
+        "uz_latn": "",
+        "uz_cyrl": "",
+        "ru": ""
+       },
+       "qPost": {
+        "uz_latn": "",
+        "uz_cyrl": "",
+        "ru": ""
+       },
+       "label": {
+        "uz_latn": "Ikki kishini ikkala tomonga yuborish",
+        "uz_cyrl": "Икки кишини иккала томонга юбориш",
+        "ru": "Направить двух человек в обе стороны"
+       },
+       "note": {
+        "uz_latn": "bir kishi bo‘lsa — yo‘l yaxshi ko‘rinmaydigan tomonga",
+        "uz_cyrl": "бир киши бўлса — йўл яхши кўринмайдиган томонга",
+        "ru": "если один — в сторону худшей видимости"
+       },
+       "refs": [
+        {
+         "uz_latn": "YHQ 120-band",
+         "uz_cyrl": "ЙҲҚ 120-банд",
+         "ru": "ПДД, п. 120"
+        }
+       ]
+      },
+      {
+       "id": "railway.forced-stop.signal",
+       "num": "3",
+       "unit": {
+        "uz_latn": "ta",
+        "uz_cyrl": "та",
+        "ru": "шт."
+       },
+       "qPre": {
+        "uz_latn": "",
+        "uz_cyrl": "",
+        "ru": ""
+       },
+       "qPost": {
+        "uz_latn": "",
+        "uz_cyrl": "",
+        "ru": ""
+       },
+       "label": {
+        "uz_latn": "Umumiy xatar ishorasi — qisqa signallar",
+        "uz_cyrl": "Умумий хатар ишораси — қисқа сигналлар",
+        "ru": "Сигнал общей тревоги — коротких сигналов"
+       },
+       "note": {
+        "uz_latn": "bitta uzun va uchta qisqa",
+        "uz_cyrl": "битта узун ва учта қисқа",
+        "ru": "один длинный и три коротких"
+       },
+       "refs": [
+        {
+         "uz_latn": "YHQ 120-band",
+         "uz_cyrl": "ЙҲҚ 120-банд",
+         "ru": "ПДД, п. 120"
+        }
+       ]
+      }
+     ]
+    }
+   ],
+   "tip": {
+    "title": {
+     "uz_latn": "Eslab qolish uchun",
+     "uz_cyrl": "Эслаб қолиш учун",
+     "ru": "Чтобы запомнить"
+    },
+    "body": {
+     "uz_latn": "Shlagbaumgacha 5 m, relsgacha 10 m. Quvib o‘tish — 100 m gacha taqiq, to‘xtab turish — 50 m. Majburan to‘xtasang — ikki kishini 1000 m ga yubor.",
+     "uz_cyrl": "Шлагбаумгача 5 м, релсгача 10 м. Қувиб ўтиш — 100 м гача тақиқ, тўхтаб туриш — 50 м. Мажбуран тўхтасанг — икки кишини 1000 м га юбор.",
+     "ru": "До шлагбаума 5 м, до рельса 10 м. Обгон запрещён за 100 м, стоянка — ближе 50 м. При вынужденной остановке — двух человек на 1000 м."
+    }
+   },
+   "source": {
+    "uz_latn": "Manba: Yo'l harakati qoidalari (VM 172-son qarori), 30.03.2026 holatiga",
+    "uz_cyrl": "Манба: Йўл ҳаракати қоидалари (ВМ 172-сон қарори), 30.03.2026 ҳолатига",
+    "ru": "Источник: Правила дорожного движения (постановление КМ № 172), по состоянию на 30.03.2026"
+   }
+  },
+  {
+   "slug": "maneuvers",
+   "tone": "blue",
+   "title": {
+    "uz_latn": "Manyovr va qatorlar",
+    "uz_cyrl": "Манёвр ва қаторлар",
+    "ru": "Манёвры и полосы"
+   },
+   "desc": {
+    "uz_latn": "Qayrilish taqiqi, sekin transport, avtomagistral va yo‘nalishli tasma",
+    "uz_cyrl": "Қайрилиш тақиқи, секин транспорт, автомагистрал ва йўналишли тасма",
+    "ru": "Запрет разворота, тихоходный транспорт, автомагистраль и выделенная полоса"
+   },
+   "groups": [
+    {
+     "id": "maneuvers-u-turn",
+     "title": {
+      "uz_latn": "Qayrilib olish",
+      "uz_cyrl": "Қайрилиб олиш",
+      "ru": "Разворот"
+     },
+     "rows": [
+      {
+       "id": "maneuvers.u-turn.visibility",
+       "num": "100",
+       "unit": {
+        "uz_latn": "m",
+        "uz_cyrl": "м",
+        "ru": "м"
+       },
+       "qPre": {
+        "uz_latn": "",
+        "uz_cyrl": "",
+        "ru": "менее"
+       },
+       "qPost": {
+        "uz_latn": "dan kam",
+        "uz_cyrl": "дан кам",
+        "ru": ""
+       },
+       "label": {
+        "uz_latn": "Taqiqlanadi: yo‘lning ko‘rinishi",
+        "uz_cyrl": "Тақиқланади: йўлнинг кўриниши",
+        "ru": "Запрещён: видимость дороги"
+       },
+       "note": {
+        "uz_latn": "hech bo‘lmaganda bir yo‘nalishda",
+        "uz_cyrl": "ҳеч бўлмаганда бир йўналишда",
+        "ru": "хотя бы в одном направлении"
+       },
+       "refs": [
+        {
+         "uz_latn": "YHQ 62-band",
+         "uz_cyrl": "ЙҲҚ 62-банд",
+         "ru": "ПДД, п. 62"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "id": "maneuvers-lanes",
+     "title": {
+      "uz_latn": "Qatorda joylashish",
+      "uz_cyrl": "Қаторда жойлашиш",
+      "ru": "Расположение на проезжей части"
+     },
+     "rows": [
+      {
+       "id": "maneuvers.lanes.slow-right",
+       "num": "40",
+       "unit": {
+        "uz_latn": "km/soat",
+        "uz_cyrl": "км/соат",
+        "ru": "км/ч"
+       },
+       "qPre": {
+        "uz_latn": "ko'pi bilan",
+        "uz_cyrl": "кўпи билан",
+        "ru": "не более"
+       },
+       "qPost": {
+        "uz_latn": "",
+        "uz_cyrl": "",
+        "ru": ""
+       },
+       "label": {
+        "uz_latn": "Tezligi shundan oshmaydigan TV — faqat o‘ng chetki qatorda",
+        "uz_cyrl": "Тезлиги ундан ошмайдиган ТВ — фақат ўнг четки қаторда",
+        "ru": "ТС, не способные ехать быстрее, — только по крайней правой полосе"
+       },
+       "note": {
+        "uz_latn": "aylanib o‘tish, quvib o‘tish, burilish uchun qayta tizilish bundan mustasno",
+        "uz_cyrl": "айланиб ўтиш, қувиб ўтиш, бурилиш учун қайта тизилиш бундан мустасно",
+        "ru": "кроме перестроения для объезда, обгона, поворота"
+       },
+       "refs": [
+        {
+         "uz_latn": "YHQ 68-band",
+         "uz_cyrl": "ЙҲҚ 68-банд",
+         "ru": "ПДД, п. 68"
+        }
+       ]
+      },
+      {
+       "id": "maneuvers.lanes.gap-speed",
+       "num": "50",
+       "unit": {
+        "uz_latn": "km/soat",
+        "uz_cyrl": "км/соат",
+        "ru": "км/ч"
+       },
+       "qPre": {
+        "uz_latn": "ko'pi bilan",
+        "uz_cyrl": "кўпи билан",
+        "ru": "не более"
+       },
+       "qPost": {
+        "uz_latn": "",
+        "uz_cyrl": "",
+        "ru": ""
+       },
+       "label": {
+        "uz_latn": "Sekin TV — quvib o‘tuvchiga oraliq qoldiradi",
+        "uz_cyrl": "Секин ТВ — қувиб ўтувчига оралиқ қолдиради",
+        "ru": "Тихоходное ТС оставляет дистанцию для обгоняющих"
+       },
+       "note": {
+        "uz_latn": "aholi punktidan tashqarida, ikki tasmali yo‘lda",
+        "uz_cyrl": "аҳоли пунктидан ташқарида, икки тасмали йўлда",
+        "ru": "вне населённых пунктов, на двухполосной дороге"
+       },
+       "refs": [
+        {
+         "uz_latn": "YHQ 74-band",
+         "uz_cyrl": "ЙҲҚ 74-банд",
+         "ru": "ПДД, п. 74"
+        }
+       ]
+      },
+      {
+       "id": "maneuvers.lanes.gap-length",
+       "num": "7",
+       "unit": {
+        "uz_latn": "m",
+        "uz_cyrl": "м",
+        "ru": "м"
+       },
+       "qPre": {
+        "uz_latn": "",
+        "uz_cyrl": "",
+        "ru": "более"
+       },
+       "qPost": {
+        "uz_latn": "dan ortiq",
+        "uz_cyrl": "дан ортиқ",
+        "ru": ""
+       },
+       "label": {
+        "uz_latn": "Uzun TV — quvib o‘tuvchiga oraliq qoldiradi",
+        "uz_cyrl": "Узун ТВ — қувиб ўтувчига оралиқ қолдиради",
+        "ru": "Длинное ТС оставляет дистанцию для обгоняющих"
+       },
+       "note": {
+        "uz_latn": "TV yoki tarkib uzunligi; ikki tasmali yo‘lda",
+        "uz_cyrl": "ТВ ёки таркиб узунлиги; икки тасмали йўлда",
+        "ru": "длина ТС или состава; на двухполосной дороге"
+       },
+       "refs": [
+        {
+         "uz_latn": "YHQ 74-band",
+         "uz_cyrl": "ЙҲҚ 74-банд",
+         "ru": "ПДД, п. 74"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "id": "maneuvers-special-roads",
+     "title": {
+      "uz_latn": "Maxsus yo‘llar",
+      "uz_cyrl": "Махсус йўллар",
+      "ru": "Особые дороги"
+     },
+     "rows": [
+      {
+       "id": "maneuvers.special-roads.motorway",
+       "num": "40",
+       "unit": {
+        "uz_latn": "km/soat",
+        "uz_cyrl": "км/соат",
+        "ru": "км/ч"
+       },
+       "qPre": {
+        "uz_latn": "",
+        "uz_cyrl": "",
+        "ru": "менее"
+       },
+       "qPost": {
+        "uz_latn": "dan kam",
+        "uz_cyrl": "дан кам",
+        "ru": ""
+       },
+       "label": {
+        "uz_latn": "Avtomagistralga kira olmaydi: tezligi shundan past TV",
+        "uz_cyrl": "Автомагистралга кира олмайди: тезлиги ундан паст ТВ",
+        "ru": "На автомагистраль запрещено ТС со скоростью ниже"
+       },
+       "note": {
+        "uz_latn": "",
+        "uz_cyrl": "",
+        "ru": ""
+       },
+       "refs": [
+        {
+         "uz_latn": "YHQ 121-band",
+         "uz_cyrl": "ЙҲҚ 121-банд",
+         "ru": "ПДД, п. 121"
+        }
+       ]
+      },
+      {
+       "id": "maneuvers.special-roads.bus-lane",
+       "num": "50",
+       "unit": {
+        "uz_latn": "m",
+        "uz_cyrl": "м",
+        "ru": "м"
+       },
+       "qPre": {
+        "uz_latn": "",
+        "uz_cyrl": "",
+        "ru": ""
+       },
+       "qPost": {
+        "uz_latn": "",
+        "uz_cyrl": "",
+        "ru": ""
+       },
+       "label": {
+        "uz_latn": "Yo‘nalishli TV tasmasidan foydalanish",
+        "uz_cyrl": "Йўналишли ТВ тасмасидан фойдаланиш",
+        "ru": "Движение по выделенной полосе"
+       },
+       "note": {
+        "uz_latn": "faqat yondosh hududga kirish yoki chiqish uchun, uzuq chiziqli joygacha",
+        "uz_cyrl": "фақат ёндош ҳудудга кириш ёки чиқиш учун, узуқ чизиқли жойгача",
+        "ru": "только для въезда на прилегающую территорию или выезда, до прерывистой линии"
+       },
+       "refs": [
+        {
+         "uz_latn": "YHQ 115²-band",
+         "uz_cyrl": "ЙҲҚ 115²-банд",
+         "ru": "ПДД, п. 115²"
+        }
+       ]
+      }
+     ]
+    }
+   ],
+   "tip": {
+    "title": {
+     "uz_latn": "Eslab qolish uchun",
+     "uz_cyrl": "Эслаб қолиш учун",
+     "ru": "Чтобы запомнить"
+    },
+    "body": {
+     "uz_latn": "Ko‘rinish 100 m dan kam — qayrilma. 40 km/soat dan tez yura olmasang — faqat o‘ng qatorda. Avtomagistralga ham 40 dan sekinlar kirmaydi.",
+     "uz_cyrl": "Кўриниш 100 м дан кам — қайрилма. 40 км/соат дан тез юра олмасанг — фақат ўнг қаторда. Автомагистралга ҳам 40 дан секинлар кирмайди.",
+     "ru": "Видимость меньше 100 м — не разворачивайтесь. Не можете ехать быстрее 40 км/ч — только по правой полосе. На автомагистраль медленнее 40 не въезжают."
+    }
+   },
+   "source": {
+    "uz_latn": "Manba: Yo'l harakati qoidalari (VM 172-son qarori), 30.03.2026 holatiga",
+    "uz_cyrl": "Манба: Йўл ҳаракати қоидалари (ВМ 172-сон қарори), 30.03.2026 ҳолатига",
+    "ru": "Источник: Правила дорожного движения (постановление КМ № 172), по состоянию на 30.03.2026"
+   }
+  },
+  {
+   "slug": "lights-signals",
+   "tone": "purple",
+   "title": {
+    "uz_latn": "Yoritish va avariya belgisi",
+    "uz_cyrl": "Ёритиш ва авария белгиси",
+    "ru": "Освещение и знак аварийной остановки"
+   },
+   "desc": {
+    "uz_latn": "Ko‘rinish masofasi, fara almashtirish va avariya belgisi masofasi",
+    "uz_cyrl": "Кўриниш масофаси, фара алмаштириш ва авария белгиси масофаси",
+    "ru": "Видимость, переключение фар и расстояние знака аварийной остановки"
+   },
+   "groups": [
+    {
+     "id": "lights-signals-visibility",
+     "title": {
+      "uz_latn": "Ko‘rinish va faralar",
+      "uz_cyrl": "Кўриниш ва фаралар",
+      "ru": "Видимость и фары"
+     },
+     "rows": [
+      {
+       "id": "lights-signals.visibility.poor",
+       "num": "300",
+       "unit": {
+        "uz_latn": "m",
+        "uz_cyrl": "м",
+        "ru": "м"
+       },
+       "qPre": {
+        "uz_latn": "",
+        "uz_cyrl": "",
+        "ru": "менее"
+       },
+       "qPost": {
+        "uz_latn": "dan kam",
+        "uz_cyrl": "дан кам",
+        "ru": ""
+       },
+       "label": {
+        "uz_latn": "\"Yetarlicha ko‘rinmaslik\" — yo‘lning ko‘rinishi",
+        "uz_cyrl": "«Етарлича кўринмаслик» — йўлнинг кўриниши",
+        "ru": "«Недостаточная видимость» — видимость дороги"
+       },
+       "note": {
+        "uz_latn": "yomg‘ir, qor, tuman, g‘ira-shira vaqt",
+        "uz_cyrl": "ёмғир, қор, туман, ғира-шира вақт",
+        "ru": "дождь, снег, туман, сумерки"
+       },
+       "refs": [
+        {
+         "uz_latn": "YHQ 6-band",
+         "uz_cyrl": "ЙҲҚ 6-банд",
+         "ru": "ПДД, п. 6"
+        }
+       ]
+      },
+      {
+       "id": "lights-signals.visibility.dip",
+       "num": "150",
+       "unit": {
+        "uz_latn": "m",
+        "uz_cyrl": "м",
+        "ru": "м"
+       },
+       "qPre": {
+        "uz_latn": "kamida",
+        "uz_cyrl": "камида",
+        "ru": "не менее"
+       },
+       "qPost": {
+        "uz_latn": "",
+        "uz_cyrl": "",
+        "ru": ""
+       },
+       "label": {
+        "uz_latn": "Uzoq nurdan yaqin nurga o‘tish — qarshidagi TVgacha",
+        "uz_cyrl": "Узоқ нурдан яқин нурга ўтиш — қаршидаги ТВгача",
+        "ru": "Переключение с дальнего на ближний — до встречного ТС"
+       },
+       "note": {
+        "uz_latn": "qarshidagi haydovchi fara bilan ishora qilsa — undan ham uzoqroqda",
+        "uz_cyrl": "қаршидаги ҳайдовчи фара билан ишора қилса — ундан ҳам узоқроқда",
+        "ru": "а если встречный мигает фарами — ещё раньше"
+       },
+       "refs": [
+        {
+         "uz_latn": "YHQ 135-band",
+         "uz_cyrl": "ЙҲҚ 135-банд",
+         "ru": "ПДД, п. 135"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "id": "lights-signals-warning-sign",
+     "title": {
+      "uz_latn": "Avariya sababli to‘xtash belgisi — TVdan",
+      "uz_cyrl": "Авария сабабли тўхташ белгиси — ТВдан",
+      "ru": "Знак аварийной остановки — от ТС"
+     },
+     "rows": [
+      {
+       "id": "lights-signals.warning-sign.settlement",
+       "num": "15",
+       "unit": {
+        "uz_latn": "m",
+        "uz_cyrl": "м",
+        "ru": "м"
+       },
+       "qPre": {
+        "uz_latn": "kamida",
+        "uz_cyrl": "камида",
+        "ru": "не менее"
+       },
+       "qPost": {
+        "uz_latn": "",
+        "uz_cyrl": "",
+        "ru": ""
+       },
+       "label": {
+        "uz_latn": "Aholi punktida",
+        "uz_cyrl": "Аҳоли пунктида",
+        "ru": "В населённом пункте"
+       },
+       "note": {
+        "uz_latn": "",
+        "uz_cyrl": "",
+        "ru": ""
+       },
+       "refs": [
+        {
+         "uz_latn": "YHQ 51-band",
+         "uz_cyrl": "ЙҲҚ 51-банд",
+         "ru": "ПДД, п. 51"
+        }
+       ]
+      },
+      {
+       "id": "lights-signals.warning-sign.outside",
+       "num": "30",
+       "unit": {
+        "uz_latn": "m",
+        "uz_cyrl": "м",
+        "ru": "м"
+       },
+       "qPre": {
+        "uz_latn": "kamida",
+        "uz_cyrl": "камида",
+        "ru": "не менее"
+       },
+       "qPost": {
+        "uz_latn": "",
+        "uz_cyrl": "",
+        "ru": ""
+       },
+       "label": {
+        "uz_latn": "Aholi punktidan tashqarida",
+        "uz_cyrl": "Аҳоли пунктидан ташқарида",
+        "ru": "Вне населённого пункта"
+       },
+       "note": {
+        "uz_latn": "",
+        "uz_cyrl": "",
+        "ru": ""
+       },
+       "refs": [
+        {
+         "uz_latn": "YHQ 51-band",
+         "uz_cyrl": "ЙҲҚ 51-банд",
+         "ru": "ПДД, п. 51"
+        }
+       ]
+      }
+     ]
+    }
+   ],
+   "tip": {
+    "title": {
+     "uz_latn": "Eslab qolish uchun",
+     "uz_cyrl": "Эслаб қолиш учун",
+     "ru": "Чтобы запомнить"
+    },
+    "body": {
+     "uz_latn": "Ko‘rinish 300 m dan kam — \"yetarlicha ko‘rinmaslik\". Qarshidagi TVgacha 150 m qolganda — yaqin nur. Avariya belgisi: shaharda 15 m, tashqarida 30 m.",
+     "uz_cyrl": "Кўриниш 300 м дан кам — «етарлича кўринмаслик». Қаршидаги ТВгача 150 м қолганда — яқин нур. Авария белгиси: шаҳарда 15 м, ташқарида 30 м.",
+     "ru": "Видимость меньше 300 м — «недостаточная видимость». До встречного ТС 150 м — ближний свет. Знак аварийной остановки: в городе 15 м, за городом 30 м."
+    }
+   },
+   "source": {
+    "uz_latn": "Manba: Yo'l harakati qoidalari (VM 172-son qarori), 30.03.2026 holatiga",
+    "uz_cyrl": "Манба: Йўл ҳаракати қоидалари (ВМ 172-сон қарори), 30.03.2026 ҳолатига",
+    "ru": "Источник: Правила дорожного движения (постановление КМ № 172), по состоянию на 30.03.2026"
+   }
+  },
+  {
+   "slug": "tech-condition",
+   "tone": "red",
+   "title": {
+    "uz_latn": "Texnik holat me’yorlari",
+    "uz_cyrl": "Техник ҳолат меъёрлари",
+    "ru": "Технические нормы"
+   },
+   "desc": {
+    "uz_latn": "Shina protektori, rul lyufti, tormoz va oynalar — foydalanish taqiqlanadigan chegaralar",
+    "uz_cyrl": "Шина протектори, рул люфти, тормоз ва ойналар — фойдаланиш тақиқланадиган чегаралар",
+    "ru": "Протектор, люфт руля, тормоза и стёкла — при каких значениях эксплуатация запрещена"
+   },
+   "groups": [
+    {
+     "id": "tech-condition-tread",
+     "title": {
+      "uz_latn": "Shina protektori qoldiq balandligi",
+      "uz_cyrl": "Шина протектори қолдиқ баландлиги",
+      "ru": "Остаточная высота рисунка протектора"
+     },
+     "rows": [
+      {
+       "id": "tech-condition.tread.car",
+       "num": "1,6",
+       "unit": {
+        "uz_latn": "mm",
+        "uz_cyrl": "мм",
+        "ru": "мм"
+       },
+       "qPre": {
+        "uz_latn": "kamida",
+        "uz_cyrl": "камида",
+        "ru": "не менее"
+       },
+       "qPost": {
+        "uz_latn": "",
+        "uz_cyrl": "",
+        "ru": ""
+       },
+       "label": {
+        "uz_latn": "M1, N1, O1, O2",
+        "uz_cyrl": "M1, N1, O1, O2",
+        "ru": "M1, N1, O1, O2"
+       },
+       "note": {
+        "uz_latn": "yengil avtomobil, yengil yuk avtomobili va tirkamalar",
+        "uz_cyrl": "енгил автомобиль, енгил юк автомобили ва тиркамалар",
+        "ru": "легковые, лёгкие грузовые и прицепы"
+       },
+       "refs": [
+        {
+         "uz_latn": "Nosozliklar 5.1",
+         "uz_cyrl": "Носозликлар 5.1",
+         "ru": "Неисправности 5.1"
+        }
+       ]
+      },
+      {
+       "id": "tech-condition.tread.bus",
+       "num": "2",
+       "unit": {
+        "uz_latn": "mm",
+        "uz_cyrl": "мм",
+        "ru": "мм"
+       },
+       "qPre": {
+        "uz_latn": "kamida",
+        "uz_cyrl": "камида",
+        "ru": "не менее"
+       },
+       "qPost": {
+        "uz_latn": "",
+        "uz_cyrl": "",
+        "ru": ""
+       },
+       "label": {
+        "uz_latn": "M2, M3",
+        "uz_cyrl": "M2, M3",
+        "ru": "M2, M3"
+       },
+       "note": {
+        "uz_latn": "avtobuslar",
+        "uz_cyrl": "автобуслар",
+        "ru": "автобусы"
+       },
+       "refs": [
+        {
+         "uz_latn": "Nosozliklar 5.1",
+         "uz_cyrl": "Носозликлар 5.1",
+         "ru": "Неисправности 5.1"
+        }
+       ]
+      },
+      {
+       "id": "tech-condition.tread.truck",
+       "num": "1",
+       "unit": {
+        "uz_latn": "mm",
+        "uz_cyrl": "мм",
+        "ru": "мм"
+       },
+       "qPre": {
+        "uz_latn": "kamida",
+        "uz_cyrl": "камида",
+        "ru": "не менее"
+       },
+       "qPost": {
+        "uz_latn": "",
+        "uz_cyrl": "",
+        "ru": ""
+       },
+       "label": {
+        "uz_latn": "N2, N3, O3, O4",
+        "uz_cyrl": "N2, N3, O3, O4",
+        "ru": "N2, N3, O3, O4"
+       },
+       "note": {
+        "uz_latn": "og‘ir yuk avtomobillari va tirkamalar",
+        "uz_cyrl": "оғир юк автомобиллари ва тиркамалар",
+        "ru": "тяжёлые грузовые и прицепы"
+       },
+       "refs": [
+        {
+         "uz_latn": "Nosozliklar 5.1",
+         "uz_cyrl": "Носозликлар 5.1",
+         "ru": "Неисправности 5.1"
+        }
+       ]
+      },
+      {
+       "id": "tech-condition.tread.moto",
+       "num": "0,8",
+       "unit": {
+        "uz_latn": "mm",
+        "uz_cyrl": "мм",
+        "ru": "мм"
+       },
+       "qPre": {
+        "uz_latn": "kamida",
+        "uz_cyrl": "камида",
+        "ru": "не менее"
+       },
+       "qPost": {
+        "uz_latn": "",
+        "uz_cyrl": "",
+        "ru": ""
+       },
+       "label": {
+        "uz_latn": "Mototsikl, moped, skuter",
+        "uz_cyrl": "Мотоцикл, мопед, скутер",
+        "ru": "Мотоцикл, мопед, скутер"
+       },
+       "note": {
+        "uz_latn": "kichik hajmdagi mototransport ham; tirkama — shatakchi me’yori bo‘yicha",
+        "uz_cyrl": "кичик ҳажмдаги мототранспорт ҳам; тиркама — шатакчи меъёри бўйича",
+        "ru": "и маломерные; прицеп — по норме тягача"
+       },
+       "refs": [
+        {
+         "uz_latn": "Nosozliklar 5.1",
+         "uz_cyrl": "Носозликлар 5.1",
+         "ru": "Неисправности 5.1"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "id": "tech-condition-steering",
+     "title": {
+      "uz_latn": "Rul lyufti — ko‘pi bilan",
+      "uz_cyrl": "Рул люфти — кўпи билан",
+      "ru": "Люфт рулевого управления — не более"
+     },
+     "rows": [
+      {
+       "id": "tech-condition.steering.m1",
+       "num": "10",
+       "unit": {
+        "uz_latn": "°",
+        "uz_cyrl": "°",
+        "ru": "°"
+       },
+       "qPre": {
+        "uz_latn": "ko'pi bilan",
+        "uz_cyrl": "кўпи билан",
+        "ru": "не более"
+       },
+       "qPost": {
+        "uz_latn": "",
+        "uz_cyrl": "",
+        "ru": ""
+       },
+       "label": {
+        "uz_latn": "M1",
+        "uz_cyrl": "M1",
+        "ru": "M1"
+       },
+       "note": {
+        "uz_latn": "yengil avtomobil",
+        "uz_cyrl": "енгил автомобиль",
+        "ru": "легковой автомобиль"
+       },
+       "refs": [
+        {
+         "uz_latn": "Nosozliklar 2.1",
+         "uz_cyrl": "Носозликлар 2.1",
+         "ru": "Неисправности 2.1"
+        }
+       ]
+      },
+      {
+       "id": "tech-condition.steering.m2-n1",
+       "num": "20",
+       "unit": {
+        "uz_latn": "°",
+        "uz_cyrl": "°",
+        "ru": "°"
+       },
+       "qPre": {
+        "uz_latn": "ko'pi bilan",
+        "uz_cyrl": "кўпи билан",
+        "ru": "не более"
+       },
+       "qPost": {
+        "uz_latn": "",
+        "uz_cyrl": "",
+        "ru": ""
+       },
+       "label": {
+        "uz_latn": "M2, M3, N1",
+        "uz_cyrl": "M2, M3, N1",
+        "ru": "M2, M3, N1"
+       },
+       "note": {
+        "uz_latn": "avtobus, yengil yuk avtomobili",
+        "uz_cyrl": "автобус, енгил юк автомобили",
+        "ru": "автобус, лёгкий грузовик"
+       },
+       "refs": [
+        {
+         "uz_latn": "Nosozliklar 2.1",
+         "uz_cyrl": "Носозликлар 2.1",
+         "ru": "Неисправности 2.1"
+        }
+       ]
+      },
+      {
+       "id": "tech-condition.steering.n2-n3",
+       "num": "25",
+       "unit": {
+        "uz_latn": "°",
+        "uz_cyrl": "°",
+        "ru": "°"
+       },
+       "qPre": {
+        "uz_latn": "ko'pi bilan",
+        "uz_cyrl": "кўпи билан",
+        "ru": "не более"
+       },
+       "qPost": {
+        "uz_latn": "",
+        "uz_cyrl": "",
+        "ru": ""
+       },
+       "label": {
+        "uz_latn": "N2, N3",
+        "uz_cyrl": "N2, N3",
+        "ru": "N2, N3"
+       },
+       "note": {
+        "uz_latn": "og‘ir yuk avtomobili",
+        "uz_cyrl": "оғир юк автомобили",
+        "ru": "тяжёлый грузовик"
+       },
+       "refs": [
+        {
+         "uz_latn": "Nosozliklar 2.1",
+         "uz_cyrl": "Носозликлар 2.1",
+         "ru": "Неисправности 2.1"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "id": "tech-condition-parking-brake",
+     "title": {
+      "uz_latn": "To‘xtab turish tormozi ushlab turishi kerak bo‘lgan qiyalik",
+      "uz_cyrl": "Тўхтаб туриш тормози ушлаб туриши керак бўлган қиялик",
+      "ru": "Уклон, на котором должен удерживать стояночный тормоз"
+     },
+     "rows": [
+      {
+       "id": "tech-condition.parking-brake.all",
+       "num": "16",
+       "unit": {
+        "uz_latn": "%",
+        "uz_cyrl": "%",
+        "ru": "%"
+       },
+       "qPre": {
+        "uz_latn": "kamida",
+        "uz_cyrl": "камида",
+        "ru": "не менее"
+       },
+       "qPost": {
+        "uz_latn": "",
+        "uz_cyrl": "",
+        "ru": ""
+       },
+       "label": {
+        "uz_latn": "Barcha transport vositalari",
+        "uz_cyrl": "Барча транспорт воситалари",
+        "ru": "Все транспортные средства"
+       },
+       "note": {
+        "uz_latn": "to‘liq jihozlangan holatda; qiyalik foizda, gradus emas",
+        "uz_cyrl": "тўлиқ жиҳозланган ҳолатда; қиялик фоизда, градус эмас",
+        "ru": "в полностью снаряжённом состоянии; уклон в процентах, не в градусах"
+       },
+       "refs": [
+        {
+         "uz_latn": "Nosozliklar 1.6",
+         "uz_cyrl": "Носозликлар 1.6",
+         "ru": "Неисправности 1.6"
+        }
+       ]
+      },
+      {
+       "id": "tech-condition.parking-brake.car-bus",
+       "num": "25",
+       "unit": {
+        "uz_latn": "%",
+        "uz_cyrl": "%",
+        "ru": "%"
+       },
+       "qPre": {
+        "uz_latn": "kamida",
+        "uz_cyrl": "камида",
+        "ru": "не менее"
+       },
+       "qPost": {
+        "uz_latn": "",
+        "uz_cyrl": "",
+        "ru": ""
+       },
+       "label": {
+        "uz_latn": "Yengil avtomobil va avtobus",
+        "uz_cyrl": "Енгил автомобиль ва автобус",
+        "ru": "Легковые автомобили и автобусы"
+       },
+       "note": {
+        "uz_latn": "",
+        "uz_cyrl": "",
+        "ru": ""
+       },
+       "refs": [
+        {
+         "uz_latn": "Nosozliklar 1.6",
+         "uz_cyrl": "Носозликлар 1.6",
+         "ru": "Неисправности 1.6"
+        }
+       ]
+      },
+      {
+       "id": "tech-condition.parking-brake.truck",
+       "num": "31",
+       "unit": {
+        "uz_latn": "%",
+        "uz_cyrl": "%",
+        "ru": "%"
+       },
+       "qPre": {
+        "uz_latn": "kamida",
+        "uz_cyrl": "камида",
+        "ru": "не менее"
+       },
+       "qPost": {
+        "uz_latn": "",
+        "uz_cyrl": "",
+        "ru": ""
+       },
+       "label": {
+        "uz_latn": "Yuk avtomobili va avtopoyezd",
+        "uz_cyrl": "Юк автомобили ва автопоезд",
+        "ru": "Грузовые автомобили и автопоезда"
+       },
+       "note": {
+        "uz_latn": "",
+        "uz_cyrl": "",
+        "ru": ""
+       },
+       "refs": [
+        {
+         "uz_latn": "Nosozliklar 1.6",
+         "uz_cyrl": "Носозликлар 1.6",
+         "ru": "Неисправности 1.6"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "id": "tech-condition-air-brake",
+     "title": {
+      "uz_latn": "Pnevmatik tormoz: havo bosimining pasayishi — ko‘pi bilan",
+      "uz_cyrl": "Пневматик тормоз: ҳаво босимининг пасайиши — кўпи билан",
+      "ru": "Пневмопривод: падение давления воздуха — не более"
+     },
+     "rows": [
+      {
+       "id": "tech-condition.air-brake.30min",
+       "num": "0,05",
+       "unit": {
+        "uz_latn": "MPa",
+        "uz_cyrl": "МПа",
+        "ru": "МПа"
+       },
+       "qPre": {
+        "uz_latn": "ko'pi bilan",
+        "uz_cyrl": "кўпи билан",
+        "ru": "не более"
+       },
+       "qPost": {
+        "uz_latn": "",
+        "uz_cyrl": "",
+        "ru": ""
+       },
+       "label": {
+        "uz_latn": "30 daqiqada",
+        "uz_cyrl": "30 дақиқада",
+        "ru": "За 30 минут"
+       },
+       "note": {
+        "uz_latn": "dvigatel ishlamayapti, boshqaruv organlari bosilmagan",
+        "uz_cyrl": "двигатель ишламаяпти, бошқарув органлари босилмаган",
+        "ru": "двигатель не работает, органы управления свободны"
+       },
+       "refs": [
+        {
+         "uz_latn": "Nosozliklar 1.4",
+         "uz_cyrl": "Носозликлар 1.4",
+         "ru": "Неисправности 1.4"
+        }
+       ]
+      },
+      {
+       "id": "tech-condition.air-brake.15min",
+       "num": "0,05",
+       "unit": {
+        "uz_latn": "MPa",
+        "uz_cyrl": "МПа",
+        "ru": "МПа"
+       },
+       "qPre": {
+        "uz_latn": "ko'pi bilan",
+        "uz_cyrl": "кўпи билан",
+        "ru": "не более"
+       },
+       "qPost": {
+        "uz_latn": "",
+        "uz_cyrl": "",
+        "ru": ""
+       },
+       "label": {
+        "uz_latn": "15 daqiqada",
+        "uz_cyrl": "15 дақиқада",
+        "ru": "За 15 минут"
+       },
+       "note": {
+        "uz_latn": "dvigatel ishlamayapti, boshqaruv organlari bosilgan",
+        "uz_cyrl": "двигатель ишламаяпти, бошқарув органлари босилган",
+        "ru": "двигатель не работает, органы управления приведены в действие"
+       },
+       "refs": [
+        {
+         "uz_latn": "Nosozliklar 1.4",
+         "uz_cyrl": "Носозликлар 1.4",
+         "ru": "Неисправности 1.4"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "id": "tech-condition-other",
+     "title": {
+      "uz_latn": "Oynalar va jihozlar",
+      "uz_cyrl": "Ойналар ва жиҳозлар",
+      "ru": "Стёкла и оснащение"
+     },
+     "rows": [
+      {
+       "id": "tech-condition.other.glass",
+       "num": "70",
+       "unit": {
+        "uz_latn": "%",
+        "uz_cyrl": "%",
+        "ru": "%"
+       },
+       "qPre": {
+        "uz_latn": "kamida",
+        "uz_cyrl": "камида",
+        "ru": "не менее"
+       },
+       "qPost": {
+        "uz_latn": "",
+        "uz_cyrl": "",
+        "ru": ""
+       },
+       "label": {
+        "uz_latn": "Old va yon oynalar yorug‘lik o‘tkazuvchanligi",
+        "uz_cyrl": "Олд ва ён ойналар ёруғлик ўтказувчанлиги",
+        "ru": "Светопропускание лобового и боковых стёкол"
+       },
+       "note": {
+        "uz_latn": "lyuk oynasi va ruxsatnoma bilan qoraytirilgan oynalar bundan mustasno",
+        "uz_cyrl": "люк ойнаси ва рухсатнома билан қорайтирилган ойналар бундан мустасно",
+        "ru": "кроме люка и стёкол, тонированных по разрешению"
+       },
+       "refs": [
+        {
+         "uz_latn": "Nosozliklar 7.4",
+         "uz_cyrl": "Носозликлар 7.4",
+         "ru": "Неисправности 7.4"
+        }
+       ]
+      },
+      {
+       "id": "tech-condition.other.extinguishers",
+       "num": "2",
+       "unit": {
+        "uz_latn": "ta",
+        "uz_cyrl": "та",
+        "ru": "шт."
+       },
+       "qPre": {
+        "uz_latn": "",
+        "uz_cyrl": "",
+        "ru": ""
+       },
+       "qPost": {
+        "uz_latn": "",
+        "uz_cyrl": "",
+        "ru": ""
+       },
+       "label": {
+        "uz_latn": "M2, M3 — o‘t o‘chirgichlar",
+        "uz_cyrl": "M2, M3 — ўт ўчиргичлар",
+        "ru": "M2, M3 — огнетушители"
+       },
+       "note": {
+        "uz_latn": "biri kabinada, biri yo‘lovchilar salonida",
+        "uz_cyrl": "бири кабинада, бири йўловчилар салонида",
+        "ru": "один в кабине, второй в салоне"
+       },
+       "refs": [
+        {
+         "uz_latn": "Nosozliklar 7.10",
+         "uz_cyrl": "Носозликлар 7.10",
+         "ru": "Неисправности 7.10"
+        }
+       ]
+      },
+      {
+       "id": "tech-condition.other.chocks",
+       "num": "2",
+       "unit": {
+        "uz_latn": "ta",
+        "uz_cyrl": "та",
+        "ru": "шт."
+       },
+       "qPre": {
+        "uz_latn": "kamida",
+        "uz_cyrl": "камида",
+        "ru": "не менее"
+       },
+       "qPost": {
+        "uz_latn": "",
+        "uz_cyrl": "",
+        "ru": ""
+       },
+       "label": {
+        "uz_latn": "M3, N2, N3 — g‘ildirak tirgaklari",
+        "uz_cyrl": "M3, N2, N3 — ғилдирак тиргаклари",
+        "ru": "M3, N2, N3 — противооткатные упоры"
+       },
+       "note": {
+        "uz_latn": "",
+        "uz_cyrl": "",
+        "ru": ""
+       },
+       "refs": [
+        {
+         "uz_latn": "Nosozliklar 7.10",
+         "uz_cyrl": "Носозликлар 7.10",
+         "ru": "Неисправности 7.10"
+        }
+       ]
+      }
+     ]
+    }
+   ],
+   "tip": {
+    "title": {
+     "uz_latn": "Eslab qolish uchun",
+     "uz_cyrl": "Эслаб қолиш учун",
+     "ru": "Чтобы запомнить"
+    },
+    "body": {
+     "uz_latn": "Protektor: yengil — 1,6, avtobus — 2, og‘ir yuk — 1, mototsikl — 0,8 mm. Rul lyufti: 10° / 20° / 25°. Qo‘l tormozi qiyalikda: 16 / 25 / 31 %. Oynalar — kamida 70 %.",
+     "uz_cyrl": "Протектор: енгил — 1,6, автобус — 2, оғир юк — 1, мотоцикл — 0,8 мм. Рул люфти: 10° / 20° / 25°. Қўл тормози қияликда: 16 / 25 / 31 %. Ойналар — камида 70 %.",
+     "ru": "Протектор: легковые — 1,6, автобусы — 2, тяжёлые грузовые — 1, мотоциклы — 0,8 мм. Люфт руля: 10° / 20° / 25°. Стояночный тормоз на уклоне: 16 / 25 / 31 %. Стёкла — не менее 70 %."
+    }
+   },
+   "source": {
+    "uz_latn": "Manba: Yo'l harakati qoidalari (VM 172-son qarori), 30.03.2026 holatiga",
+    "uz_cyrl": "Манба: Йўл ҳаракати қоидалари (ВМ 172-сон қарори), 30.03.2026 ҳолатига",
+    "ru": "Источник: Правила дорожного движения (постановление КМ № 172), по состоянию на 30.03.2026"
+   }
+  },
+  {
+   "slug": "id-signs",
+   "tone": "green",
+   "title": {
+    "uz_latn": "Taniqlik belgilari",
+    "uz_cyrl": "Таниқлик белгилари",
+    "ru": "Опознавательные знаки"
+   },
+   "desc": {
+    "uz_latn": "Qachon qo‘yiladi va o‘lchamlari: \"Avtopoyezd\", \"Endi boshlagan\", \"Uzun o‘lchamli TV\"...",
+    "uz_cyrl": "Қачон қўйилади ва ўлчамлари: «Автопоезд», «Энди бошлаган», «Узун ўлчамли ТВ»...",
+    "ru": "Когда ставятся и размеры: «Автопоезд», «Начинающий водитель», «Длинномерное ТС»..."
+   },
+   "groups": [
+    {
+     "id": "id-signs-when",
+     "title": {
+      "uz_latn": "Qachon qo‘yiladi",
+      "uz_cyrl": "Қачон қўйилади",
+      "ru": "Когда устанавливается"
+     },
+     "rows": [
+      {
+       "id": "id-signs.when.novice",
+       "num": "2",
+       "unit": {
+        "uz_latn": "yil",
+        "uz_cyrl": "йил",
+        "ru": "лет"
+       },
+       "qPre": {
+        "uz_latn": "",
+        "uz_cyrl": "",
+        "ru": "менее"
+       },
+       "qPost": {
+        "uz_latn": "dan kam",
+        "uz_cyrl": "дан кам",
+        "ru": ""
+       },
+       "label": {
+        "uz_latn": "\"Haydovchilikni endi boshlagan\" — staj",
+        "uz_cyrl": "«Ҳайдовчиликни энди бошлаган» — стаж",
+        "ru": "«Начинающий водитель» — стаж"
+       },
+       "note": {
+        "uz_latn": "orqaga; traktor, mototsikl, moped, skuterdan tashqari",
+        "uz_cyrl": "орқага; трактор, мотоцикл, мопед, скутердан ташқари",
+        "ru": "сзади; кроме тракторов, мотоциклов, мопедов, скутеров"
+       },
+       "refs": [
+        {
+         "uz_latn": "YHQ 176-band",
+         "uz_cyrl": "ЙҲҚ 176-банд",
+         "ru": "ПДД, п. 176"
+        }
+       ]
+      },
+      {
+       "id": "id-signs.when.long-vehicle",
+       "num": "20",
+       "unit": {
+        "uz_latn": "m",
+        "uz_cyrl": "м",
+        "ru": "м"
+       },
+       "qPre": {
+        "uz_latn": "",
+        "uz_cyrl": "",
+        "ru": "более"
+       },
+       "qPost": {
+        "uz_latn": "dan ortiq",
+        "uz_cyrl": "дан ортиқ",
+        "ru": ""
+       },
+       "label": {
+        "uz_latn": "\"Uzun o‘lchamli TV\" — uzunligi",
+        "uz_cyrl": "«Узун ўлчамли ТВ» — узунлиги",
+        "ru": "«Длинномерное ТС» — длина"
+       },
+       "note": {
+        "uz_latn": "yukli yoki yuksiz; ikki va undan ko‘p tirkamali avtopoyezdga ham",
+        "uz_cyrl": "юкли ёки юксиз; икки ва ундан кўп тиркамали автопоездга ҳам",
+        "ru": "с грузом или без; также автопоезда с двумя и более прицепами"
+       },
+       "refs": [
+        {
+         "uz_latn": "YHQ 176-band",
+         "uz_cyrl": "ЙҲҚ 176-банд",
+         "ru": "ПДД, п. 176"
+        }
+       ]
+      },
+      {
+       "id": "id-signs.when.road-train",
+       "num": "1,4",
+       "unit": {
+        "uz_latn": "t",
+        "uz_cyrl": "т",
+        "ru": "т"
+       },
+       "qPre": {
+        "uz_latn": "kamida",
+        "uz_cyrl": "камида",
+        "ru": "не менее"
+       },
+       "qPost": {
+        "uz_latn": "",
+        "uz_cyrl": "",
+        "ru": ""
+       },
+       "label": {
+        "uz_latn": "\"Avtopoyezd\" — g‘ildirakli traktor (tirkama bilan)",
+        "uz_cyrl": "«Автопоезд» — ғилдиракли трактор (тиркама билан)",
+        "ru": "«Автопоезд» — колёсный трактор (с прицепом)"
+       },
+       "note": {
+        "uz_latn": "yuk avtomobillarida ham",
+        "uz_cyrl": "юк автомобилларида ҳам",
+        "ru": "и на грузовых автомобилях"
+       },
+       "refs": [
+        {
+         "uz_latn": "YHQ 176-band",
+         "uz_cyrl": "ЙҲҚ 176-банд",
+         "ru": "ПДД, п. 176"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "id": "id-signs-sizes",
+     "title": {
+      "uz_latn": "Belgi o‘lchamlari",
+      "uz_cyrl": "Белги ўлчамлари",
+      "ru": "Размеры знаков"
+     },
+     "rows": [
+      {
+       "id": "id-signs.sizes.road-train-lights",
+       "num": "150–300",
+       "unit": {
+        "uz_latn": "mm",
+        "uz_cyrl": "мм",
+        "ru": "мм"
+       },
+       "qPre": {
+        "uz_latn": "",
+        "uz_cyrl": "",
+        "ru": ""
+       },
+       "qPost": {
+        "uz_latn": "",
+        "uz_cyrl": "",
+        "ru": ""
+       },
+       "label": {
+        "uz_latn": "\"Avtopoyezd\" — uchta zarg‘aldoq chiroq orasi",
+        "uz_cyrl": "«Автопоезд» — учта зарғалдоқ чироқ ораси",
+        "ru": "«Автопоезд» — промежуток между тремя оранжевыми фонарями"
+       },
+       "note": {
+        "uz_latn": "",
+        "uz_cyrl": "",
+        "ru": ""
+       },
+       "refs": [
+        {
+         "uz_latn": "YHQ 176-band",
+         "uz_cyrl": "ЙҲҚ 176-банд",
+         "ru": "ПДД, п. 176"
+        }
+       ]
+      },
+      {
+       "id": "id-signs.sizes.road-train-triangle",
+       "num": "250",
+       "unit": {
+        "uz_latn": "mm",
+        "uz_cyrl": "мм",
+        "ru": "мм"
+       },
+       "qPre": {
+        "uz_latn": "",
+        "uz_cyrl": "",
+        "ru": ""
+       },
+       "qPost": {
+        "uz_latn": "",
+        "uz_cyrl": "",
+        "ru": ""
+       },
+       "label": {
+        "uz_latn": "\"Avtopoyezd\" — sariq uchburchak tomoni",
+        "uz_cyrl": "«Автопоезд» — сариқ учбурчак томони",
+        "ru": "«Автопоезд» — сторона жёлтого треугольника"
+       },
+       "note": {
+        "uz_latn": "",
+        "uz_cyrl": "",
+        "ru": ""
+       },
+       "refs": [
+        {
+         "uz_latn": "YHQ 176-band",
+         "uz_cyrl": "ЙҲҚ 176-банд",
+         "ru": "ПДД, п. 176"
+        }
+       ]
+      },
+      {
+       "id": "id-signs.sizes.studded",
+       "num": "200",
+       "unit": {
+        "uz_latn": "mm",
+        "uz_cyrl": "мм",
+        "ru": "мм"
+       },
+       "qPre": {
+        "uz_latn": "kamida",
+        "uz_cyrl": "камида",
+        "ru": "не менее"
+       },
+       "qPost": {
+        "uz_latn": "",
+        "uz_cyrl": "",
+        "ru": ""
+       },
+       "label": {
+        "uz_latn": "\"Turumlangan\" — uchburchak tomoni",
+        "uz_cyrl": "«Турумланган» — учбурчак томони",
+        "ru": "«Шипы» — сторона треугольника"
+       },
+       "note": {
+        "uz_latn": "",
+        "uz_cyrl": "",
+        "ru": ""
+       },
+       "refs": [
+        {
+         "uz_latn": "YHQ 176-band",
+         "uz_cyrl": "ЙҲҚ 176-банд",
+         "ru": "ПДД, п. 176"
+        }
+       ]
+      },
+      {
+       "id": "id-signs.sizes.children",
+       "num": "250–300",
+       "unit": {
+        "uz_latn": "mm",
+        "uz_cyrl": "мм",
+        "ru": "мм"
+       },
+       "qPre": {
+        "uz_latn": "",
+        "uz_cyrl": "",
+        "ru": ""
+       },
+       "qPost": {
+        "uz_latn": "",
+        "uz_cyrl": "",
+        "ru": ""
+       },
+       "label": {
+        "uz_latn": "\"Bolalar guruhini tashish\" — kvadrat tomoni",
+        "uz_cyrl": "«Болалар гуруҳини ташиш» — квадрат томони",
+        "ru": "«Перевозка группы детей» — сторона квадрата"
+       },
+       "note": {
+        "uz_latn": "",
+        "uz_cyrl": "",
+        "ru": ""
+       },
+       "refs": [
+        {
+         "uz_latn": "YHQ 176-band",
+         "uz_cyrl": "ЙҲҚ 176-банд",
+         "ru": "ПДД, п. 176"
+        }
+       ]
+      },
+      {
+       "id": "id-signs.sizes.learner",
+       "num": "200–300",
+       "unit": {
+        "uz_latn": "mm",
+        "uz_cyrl": "мм",
+        "ru": "мм"
+       },
+       "qPre": {
+        "uz_latn": "",
+        "uz_cyrl": "",
+        "ru": ""
+       },
+       "qPost": {
+        "uz_latn": "",
+        "uz_cyrl": "",
+        "ru": ""
+       },
+       "label": {
+        "uz_latn": "\"O‘\" (o‘rgatish) — uchburchak tomoni",
+        "uz_cyrl": "«Ў» (ўргатиш) — учбурчак томони",
+        "ru": "«У» (учебное ТС) — сторона треугольника"
+       },
+       "note": {
+        "uz_latn": "",
+        "uz_cyrl": "",
+        "ru": ""
+       },
+       "refs": [
+        {
+         "uz_latn": "YHQ 176-band",
+         "uz_cyrl": "ЙҲҚ 176-банд",
+         "ru": "ПДД, п. 176"
+        }
+       ]
+      },
+      {
+       "id": "id-signs.sizes.deaf",
+       "num": "160",
+       "unit": {
+        "uz_latn": "mm",
+        "uz_cyrl": "мм",
+        "ru": "мм"
+       },
+       "qPre": {
+        "uz_latn": "",
+        "uz_cyrl": "",
+        "ru": ""
+       },
+       "qPost": {
+        "uz_latn": "",
+        "uz_cyrl": "",
+        "ru": ""
+       },
+       "label": {
+        "uz_latn": "\"Kar haydovchi\" — doira diametri",
+        "uz_cyrl": "«Кар ҳайдовчи» — доира диаметри",
+        "ru": "«Глухой водитель» — диаметр круга"
+       },
+       "note": {
+        "uz_latn": "ichida uchta 40 mm qora doira",
+        "uz_cyrl": "ичида учта 40 мм қора доира",
+        "ru": "внутри три чёрных круга по 40 мм"
+       },
+       "refs": [
+        {
+         "uz_latn": "YHQ 176-band",
+         "uz_cyrl": "ЙҲҚ 176-банд",
+         "ru": "ПДД, п. 176"
+        }
+       ]
+      },
+      {
+       "id": "id-signs.sizes.speed-limit",
+       "num": "160",
+       "unit": {
+        "uz_latn": "mm",
+        "uz_cyrl": "мм",
+        "ru": "мм"
+       },
+       "qPre": {
+        "uz_latn": "kamida",
+        "uz_cyrl": "камида",
+        "ru": "не менее"
+       },
+       "qPost": {
+        "uz_latn": "",
+        "uz_cyrl": "",
+        "ru": ""
+       },
+       "label": {
+        "uz_latn": "\"Tezlik cheklangan\" — diametri",
+        "uz_cyrl": "«Тезлик чекланган» — диаметри",
+        "ru": "«Ограничение скорости» — диаметр"
+       },
+       "note": {
+        "uz_latn": "kuzov orqasining chap tomonida",
+        "uz_cyrl": "кузов орқасининг чап томонида",
+        "ru": "на задней стенке кузова слева"
+       },
+       "refs": [
+        {
+         "uz_latn": "YHQ 176-band",
+         "uz_cyrl": "ЙҲҚ 176-банд",
+         "ru": "ПДД, п. 176"
+        }
+       ]
+      },
+      {
+       "id": "id-signs.sizes.oversize",
+       "num": "400",
+       "unit": {
+        "uz_latn": "mm",
+        "uz_cyrl": "мм",
+        "ru": "мм"
+       },
+       "qPre": {
+        "uz_latn": "",
+        "uz_cyrl": "",
+        "ru": ""
+       },
+       "qPost": {
+        "uz_latn": "",
+        "uz_cyrl": "",
+        "ru": ""
+       },
+       "label": {
+        "uz_latn": "\"Katta o‘lchamli yuk\" — kvadrat tomoni",
+        "uz_cyrl": "«Катта ўлчамли юк» — квадрат томони",
+        "ru": "«Крупногабаритный груз» — сторона квадрата"
+       },
+       "note": {
+        "uz_latn": "qizil-oq chiziqlar 50 mm",
+        "uz_cyrl": "қизил-оқ чизиқлар 50 мм",
+        "ru": "красно-белые полосы по 50 мм"
+       },
+       "refs": [
+        {
+         "uz_latn": "YHQ 176-band",
+         "uz_cyrl": "ЙҲҚ 176-банд",
+         "ru": "ПДД, п. 176"
+        }
+       ]
+      },
+      {
+       "id": "id-signs.sizes.long-vehicle",
+       "num": "1200",
+       "unit": {
+        "uz_latn": "mm",
+        "uz_cyrl": "мм",
+        "ru": "мм"
+       },
+       "qPre": {
+        "uz_latn": "",
+        "uz_cyrl": "",
+        "ru": ""
+       },
+       "qPost": {
+        "uz_latn": "",
+        "uz_cyrl": "",
+        "ru": ""
+       },
+       "label": {
+        "uz_latn": "\"Uzun o‘lchamli TV\" — belgi uzunligi",
+        "uz_cyrl": "«Узун ўлчамли ТВ» — белги узунлиги",
+        "ru": "«Длинномерное ТС» — длина знака"
+       },
+       "note": {
+        "uz_latn": "1200×200 mm; joy bo‘lmasa — ikkita 600×200 mm",
+        "uz_cyrl": "1200×200 мм; жой бўлмаса — иккита 600×200 мм",
+        "ru": "1200×200 мм; если нет места — два по 600×200 мм"
+       },
+       "refs": [
+        {
+         "uz_latn": "YHQ 176-band",
+         "uz_cyrl": "ЙҲҚ 176-банд",
+         "ru": "ПДД, п. 176"
+        }
+       ]
+      },
+      {
+       "id": "id-signs.sizes.doctor",
+       "num": "140",
+       "unit": {
+        "uz_latn": "mm",
+        "uz_cyrl": "мм",
+        "ru": "мм"
+       },
+       "qPre": {
+        "uz_latn": "",
+        "uz_cyrl": "",
+        "ru": ""
+       },
+       "qPost": {
+        "uz_latn": "",
+        "uz_cyrl": "",
+        "ru": ""
+       },
+       "label": {
+        "uz_latn": "\"Shifokor\" — kvadrat tomoni",
+        "uz_cyrl": "«Шифокор» — квадрат томони",
+        "ru": "«Врач» — сторона квадрата"
+       },
+       "note": {
+        "uz_latn": "",
+        "uz_cyrl": "",
+        "ru": ""
+       },
+       "refs": [
+        {
+         "uz_latn": "YHQ 176-band",
+         "uz_cyrl": "ЙҲҚ 176-банд",
+         "ru": "ПДД, п. 176"
+        }
+       ]
+      },
+      {
+       "id": "id-signs.sizes.disabled",
+       "num": "150",
+       "unit": {
+        "uz_latn": "mm",
+        "uz_cyrl": "мм",
+        "ru": "мм"
+       },
+       "qPre": {
+        "uz_latn": "",
+        "uz_cyrl": "",
+        "ru": ""
+       },
+       "qPost": {
+        "uz_latn": "",
+        "uz_cyrl": "",
+        "ru": ""
+       },
+       "label": {
+        "uz_latn": "\"Nogironligi bo‘lgan shaxs\" — kvadrat tomoni",
+        "uz_cyrl": "«Ногиронлиги бўлган шахс» — квадрат томони",
+        "ru": "«Инвалид» — сторона квадрата"
+       },
+       "note": {
+        "uz_latn": "",
+        "uz_cyrl": "",
+        "ru": ""
+       },
+       "refs": [
+        {
+         "uz_latn": "YHQ 176-band",
+         "uz_cyrl": "ЙҲҚ 176-банд",
+         "ru": "ПДД, п. 176"
+        }
+       ]
+      },
+      {
+       "id": "id-signs.sizes.novice",
+       "num": "150",
+       "unit": {
+        "uz_latn": "mm",
+        "uz_cyrl": "мм",
+        "ru": "мм"
+       },
+       "qPre": {
+        "uz_latn": "",
+        "uz_cyrl": "",
+        "ru": ""
+       },
+       "qPost": {
+        "uz_latn": "",
+        "uz_cyrl": "",
+        "ru": ""
+       },
+       "label": {
+        "uz_latn": "\"Endi boshlagan\" — kvadrat tomoni",
+        "uz_cyrl": "«Энди бошлаган» — квадрат томони",
+        "ru": "«Начинающий водитель» — сторона квадрата"
+       },
+       "note": {
+        "uz_latn": "ichida 110 mm \"!\" belgisi",
+        "uz_cyrl": "ичида 110 мм «!» белгиси",
+        "ru": "внутри знак «!» высотой 110 мм"
+       },
+       "refs": [
+        {
+         "uz_latn": "YHQ 176-band",
+         "uz_cyrl": "ЙҲҚ 176-банд",
+         "ru": "ПДД, п. 176"
+        }
+       ]
+      },
+      {
+       "id": "id-signs.sizes.dangerous",
+       "num": "690",
+       "unit": {
+        "uz_latn": "mm",
+        "uz_cyrl": "мм",
+        "ru": "мм"
+       },
+       "qPre": {
+        "uz_latn": "",
+        "uz_cyrl": "",
+        "ru": ""
+       },
+       "qPost": {
+        "uz_latn": "",
+        "uz_cyrl": "",
+        "ru": ""
+       },
+       "label": {
+        "uz_latn": "\"Xavfli yuk\" — belgi uzunligi",
+        "uz_cyrl": "«Хавфли юк» — белги узунлиги",
+        "ru": "«Опасный груз» — длина знака"
+       },
+       "note": {
+        "uz_latn": "690×300 mm",
+        "uz_cyrl": "690×300 мм",
+        "ru": "690×300 мм"
+       },
+       "refs": [
+        {
+         "uz_latn": "YHQ 176-band",
+         "uz_cyrl": "ЙҲҚ 176-банд",
+         "ru": "ПДД, п. 176"
+        }
+       ]
+      }
+     ]
+    }
+   ],
+   "tip": {
+    "title": {
+     "uz_latn": "Eslab qolish uchun",
+     "uz_cyrl": "Эслаб қолиш учун",
+     "ru": "Чтобы запомнить"
+    },
+    "body": {
+     "uz_latn": "\"Endi boshlagan\" — staji 2 yildan kam haydovchi. \"Uzun o‘lchamli TV\" — 20 m dan uzun. Ko‘p belgilar 150 mm kvadrat yoki 200–300 mm uchburchak.",
+     "uz_cyrl": "«Энди бошлаган» — стажи 2 йилдан кам ҳайдовчи. «Узун ўлчамли ТВ» — 20 м дан узун. Кўп белгилар 150 мм квадрат ёки 200–300 мм учбурчак.",
+     "ru": "«Начинающий водитель» — стаж меньше 2 лет. «Длинномерное ТС» — длиннее 20 м. Многие знаки — квадрат 150 мм или треугольник 200–300 мм."
+    }
+   },
+   "source": {
+    "uz_latn": "Manba: Yo'l harakati qoidalari (VM 172-son qarori), 30.03.2026 holatiga",
+    "uz_cyrl": "Манба: Йўл ҳаракати қоидалари (ВМ 172-сон қарори), 30.03.2026 ҳолатига",
+    "ru": "Источник: Правила дорожного движения (постановление КМ № 172), по состоянию на 30.03.2026"
+   }
+  }
+ ]
+}

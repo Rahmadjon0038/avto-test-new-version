@@ -19,7 +19,8 @@ import {
   Video,
   X,
   TriangleAlert,
-  Scale
+  Scale,
+  NotebookText
 } from "lucide-react";
 import Link from "next/link";
 import { useMutation } from "@tanstack/react-query";
@@ -385,6 +386,10 @@ export default function AuthPage() {
                   <button className="theoryCard" data-page="fines" type="button" onClick={() => openAuthWithRedirect("login", "/app/page/fines")}>
                     <Scale className="lucide" aria-hidden="true" />
                     <span>{t("home.finesTitle")}</span>
+                  </button>
+                  <button className="theoryCard" data-page="cheatsheets" type="button" onClick={() => openAuthWithRedirect("login", "/app/page/cheatsheets")}>
+                    <NotebookText className="lucide" aria-hidden="true" />
+                    <span>{t("home.cheatsTitle")}</span>
                   </button>
                 </div>
               </div>

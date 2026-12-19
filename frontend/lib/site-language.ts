@@ -82,6 +82,21 @@ const translations: Record<LanguageCode, TranslationTree> = {
       telegramFailed: "Telegram orqali kirib bo‘lmadi",
       loginRegisterHint: "Kirishdan oldin ro‘yxatdan o‘tgan bo‘lishingiz kerak."
     },
+    cheats: {
+      title: "Shpargalka",
+      subtitle: "Imtihonda ko‘p so‘raladigan raqamlar",
+      search: "Qiymat yoki so‘z: “30 m”, “maktab”...",
+      empty: "Hech narsa topilmadi",
+      all: "Barcha shpargalkalar",
+      learnedShort: "{done} / {total} o‘rganildi",
+      learned: "{done} / {total} ta qiymat o‘rganildi",
+      hideValues: "Raqamlarni yashirish",
+      showValues: "Raqamlarni ko‘rsatish",
+      hideHint: "O‘zingizni tekshiring: “?” ni bosib javobni oching, bilganlaringizni ✓ bilan belgilang.",
+      reset: "Qaytadan boshlash",
+      mark: "Bildim deb belgilash",
+      unmark: "Belgini olib tashlash"
+    },
     fines: {
       title: "Jarimalar",
       count: "{n} ta qoidabuzarlik",
@@ -148,6 +163,7 @@ const translations: Record<LanguageCode, TranslationTree> = {
       videosDesc: "Mavzulashtirilgan video darsliklar.",
       roadSignsTitle: "Yo‘l belgilari",
       finesTitle: "Jarimalar",
+      cheatsTitle: "Shpargalka",
       theoryTitle: "Nazariya",
       roadSignsDesc: "Barcha belgilar rasmi, raqami va nomi bilan.",
       marathonTitle: "Marafon rejimi",
@@ -428,6 +444,21 @@ const translations: Record<LanguageCode, TranslationTree> = {
       telegramFailed: "Telegram орқали кириб бўлмади",
       loginRegisterHint: "Киришдан олдин рўйхатдан ўтган бўлишингиз керак."
     },
+    cheats: {
+      title: "Шпаргалка",
+      subtitle: "Имтиҳонда кўп сўраладиган рақамлар",
+      search: "Қиймат ёки сўз: “30 м”, “мактаб”...",
+      empty: "Ҳеч нарса топилмади",
+      all: "Барча шпаргалкалар",
+      learnedShort: "{done} / {total} ўрганилди",
+      learned: "{done} / {total} та қиймат ўрганилди",
+      hideValues: "Рақамларни яшириш",
+      showValues: "Рақамларни кўрсатиш",
+      hideHint: "Ўзингизни текширинг: “?” ни босиб жавобни очинг, билганларингизни ✓ билан белгиланг.",
+      reset: "Қайтадан бошлаш",
+      mark: "Билдим деб белгилаш",
+      unmark: "Белгини олиб ташлаш"
+    },
     fines: {
       title: "Жарималар",
       count: "{n} та қоидабузарлик",
@@ -494,6 +525,7 @@ const translations: Record<LanguageCode, TranslationTree> = {
       videosDesc: "Мавзуллаштирилган видео дарсликлар.",
       roadSignsTitle: "Йўл белгилари",
       finesTitle: "Жарималар",
+      cheatsTitle: "Шпаргалка",
       theoryTitle: "Назария",
       roadSignsDesc: "Барча белгилар расми, рақами ва номи билан.",
       marathonTitle: "Марафон режими",
@@ -770,6 +802,21 @@ const translations: Record<LanguageCode, TranslationTree> = {
       telegramFailed: "Не удалось войти через Telegram",
       loginRegisterHint: "Перед входом нужно зарегистрироваться."
     },
+    cheats: {
+      title: "Шпаргалка",
+      subtitle: "Цифры, которые часто спрашивают на экзамене",
+      search: "Значение или слово: «30 м», «школа»...",
+      empty: "Ничего не найдено",
+      all: "Все шпаргалки",
+      learnedShort: "{done} / {total} выучено",
+      learned: "Выучено {done} из {total} значений",
+      hideValues: "Скрыть цифры",
+      showValues: "Показать цифры",
+      hideHint: "Проверьте себя: нажмите «?», чтобы открыть ответ, и отметьте выученное ✓.",
+      reset: "Начать заново",
+      mark: "Отметить как выученное",
+      unmark: "Снять отметку"
+    },
     fines: {
       title: "Штрафы",
       count: "{n} нарушений",
@@ -836,6 +883,7 @@ const translations: Record<LanguageCode, TranslationTree> = {
       videosDesc: "Тематические видеоуроки.",
       roadSignsTitle: "Дорожные знаки",
       finesTitle: "Штрафы",
+      cheatsTitle: "Шпаргалка",
       theoryTitle: "Теория",
       roadSignsDesc: "Все знаки с изображением, номером и названием.",
       marathonTitle: "Режим марафона",
