@@ -3,13 +3,16 @@
 import { useCallback, useEffect, useMemo, useRef, useState } from "react";
 import { useRouter } from "next/navigation";
 import { useQuery } from "@tanstack/react-query";
-import { ArrowLeft, ChevronLeft, ChevronRight, Search, TriangleAlert, X } from "lucide-react";
+import { ArrowLeft, BookOpenCheck, ChevronLeft, ChevronRight, Eye, EyeOff, LayoutGrid, Search, Trophy, TriangleAlert, X } from "lucide-react";
 import toast from "react-hot-toast";
 import { useAuth } from "@/app/auth-provider";
 import { useSiteLanguage } from "@/app/site-language-provider";
 import { jsonOrError } from "@/lib/api-authed";
 import { appendLanguageQuery } from "@/lib/site-language";
 import { getImageVariants, resolveQuestionImage } from "@/lib/question-image";
+import SignQuiz from "./sign-quiz";
+
+type Mode = "browse" | "memorize" | "quiz";
 
 type SignGroup = { key: string; title: string };
 type RoadSign = { id: number; code: string; group: string; name: string; description: string; image: string };
@@ -49,6 +52,9 @@ export default function RoadSignsPage() {
   const [query, setQuery] = useState("");
   const [activeGroup, setActiveGroup] = useState<string>("");
   const [openIndex, setOpenIndex] = useState<number | null>(null);
+  const [mode, setMode] = useState<Mode>("browse");
+  // Yodlash rejimida ochilgan belgilar (id lar).
+  const [revealed, setRevealed] = useState<Set<number>>(() => new Set());
   const sectionRefs = useRef<Record<string, HTMLElement | null>>({});
 
   const signsQuery = useQuery({
@@ -132,11 +138,37 @@ export default function RoadSignsPage() {
 
   return (
     <section className="view roadSignsPage">
-      <div className="ticketHeader">
+      <div className="ticketHeader roadSignsHeader">
         <button className="btn btn-ghost" type="button" onClick={() => router.push("/app")}>
           <ArrowLeft className="lucide" aria-hidden="true" /> {t("common.back")}
         </button>
-        <div>
+        {allSigns.length ? (
+          <div className="roadSignsModes" role="tablist" aria-label={t("roadSigns.title")}>
+            {(
+              [
+                { key: "browse", icon: <LayoutGrid className="lucide" aria-hidden="true" />, label: t("roadSigns.modeBrowse") },
+                { key: "memorize", icon: <BookOpenCheck className="lucide" aria-hidden="true" />, label: t("roadSigns.modeMemorize") },
+                { key: "quiz", icon: <Trophy className="lucide" aria-hidden="true" />, label: t("roadSigns.modeQuiz") }
+              ] as Array<{ key: Mode; icon: React.ReactNode; label: string }>
+            ).map((item) => (
+              <button
+                key={item.key}
+                type="button"
+                role="tab"
+                aria-selected={mode === item.key}
+                className={`roadSignsMode ${mode === item.key ? "active" : ""}`}
+                onClick={() => {
+                  setMode(item.key);
+                  setOpenIndex(null);
+                }}
+              >
+                {item.icon}
+                <span>{item.label}</span>
+              </button>
+            ))}
+          </div>
+        ) : null}
+        <div className="roadSignsHeaderTitle">
           <div className="h2" style={{ margin: 0 }}>
             {t("roadSigns.title")}
           </div>
@@ -144,6 +176,10 @@ export default function RoadSignsPage() {
         </div>
       </div>
 
+
+      {mode === "quiz" ? <SignQuiz signs={allSigns} groups={groups} t={t} /> : null}
+
+      {mode !== "quiz" ? (
       <div className="roadSignsToolbar">
         <label className="roadSignsSearch">
           <Search className="lucide" aria-hidden="true" />
@@ -175,7 +211,22 @@ export default function RoadSignsPage() {
             ))}
           </nav>
         ) : null}
+        {mode === "memorize" ? (
+          <div className="roadSignsMemorizeBar">
+            <span className="muted">{t("roadSigns.memorizeHint")}</span>
+            <span className="roadSignsMemorizeActions">
+              <span className="roadSignsMemorizeCount">{t("roadSigns.revealed", { n: flat.filter((sign) => revealed.has(sign.id)).length, total: flat.length })}</span>
+              <button type="button" className="btn btn-ghost btn-sm" onClick={() => setRevealed(new Set(flat.map((sign) => sign.id)))}>
+                <Eye className="lucide" aria-hidden="true" /> {t("roadSigns.revealAll")}
+              </button>
+              <button type="button" className="btn btn-ghost btn-sm" onClick={() => setRevealed(new Set())}>
+                <EyeOff className="lucide" aria-hidden="true" /> {t("roadSigns.hideAll")}
+              </button>
+            </span>
+          </div>
+        ) : null}
       </div>
+      ) : null}
 
       {signsQuery.isLoading ? <div className="card roadSignsEmpty">{t("roadSigns.loading")}</div> : null}
       {!signsQuery.isLoading && !allSigns.length ? (
@@ -183,9 +234,9 @@ export default function RoadSignsPage() {
           <TriangleAlert className="lucide" aria-hidden="true" /> {t("roadSigns.noData")}
         </div>
       ) : null}
-      {allSigns.length && !filtered.length ? <div className="card roadSignsEmpty">{t("roadSigns.empty")}</div> : null}
+      {mode !== "quiz" && allSigns.length && !filtered.length ? <div className="card roadSignsEmpty">{t("roadSigns.empty")}</div> : null}
 
-      {visibleGroups.map((group) => (
+      {mode !== "quiz" && visibleGroups.map((group) => (
         <section
           key={group.key}
           className="roadSignsSection"
@@ -200,15 +251,30 @@ export default function RoadSignsPage() {
               <button
                 key={sign.id}
                 type="button"
-                className="roadSignCard"
-                title={sign.name}
-                onClick={() => setOpenIndex(flat.findIndex((item) => item.id === sign.id))}
+                className={`roadSignCard ${mode === "memorize" ? (revealed.has(sign.id) ? "memoOpen" : "memoClosed") : ""}`}
+                title={mode === "memorize" && !revealed.has(sign.id) ? undefined : sign.name}
+                onClick={() => {
+                  if (mode === "memorize") {
+                    setRevealed((prev) => {
+                      const nextSet = new Set(prev);
+                      if (nextSet.has(sign.id)) nextSet.delete(sign.id);
+                      else nextSet.add(sign.id);
+                      return nextSet;
+                    });
+                    return;
+                  }
+                  setOpenIndex(flat.findIndex((item) => item.id === sign.id));
+                }}
               >
                 <span className="roadSignImage">
                   {sign.image ? <SignImage url={sign.image} alt={sign.name} sizes={CARD_SIZES} /> : <span className="muted">{t("roadSigns.noImage")}</span>}
                 </span>
                 <span className="roadSignCode">{sign.code}</span>
-                <span className="roadSignName">{sign.name}</span>
+                {mode === "memorize" && !revealed.has(sign.id) ? (
+                  <span className="roadSignName roadSignNameHidden">{t("roadSigns.tapToReveal")}</span>
+                ) : (
+                  <span className="roadSignName">{sign.name}</span>
+                )}
               </button>
             ))}
           </div>
