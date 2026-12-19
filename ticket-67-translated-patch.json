@@ -1,0 +1,357 @@
+{
+  "ticket": {
+    "id": "67",
+    "title": "Bilet №67",
+    "titleI18n": {
+      "uz_latn": "Bilet №67",
+      "uz_cyrl": "Билет №67",
+      "ru": "Билет №67"
+    },
+    "ticketNumber": 67,
+    "status": "COMPLETED",
+    "questions": [
+      {
+        "id": "0f142286-e2da-4b46-888e-cd9665f3d69c",
+        "questionId": "0f142286-e2da-4b46-888e-cd9665f3d69c",
+        "order": 1,
+        "topicId": 0,
+        "topicSlug": "",
+        "topicTitle": "",
+        "questionIndex": 0,
+        "text": "Aholi punktlarida qaysi avtomobillar to'xtab turish qoidasini buzgan?",
+        "image": "",
+        "audio": "",
+        "options": [
+          "Qizil avtomobil",
+          "Ko'k avtomobil",
+          "Barcha avtomobillar to'xtab turish qoidasini buzgan",
+          "Yashil va ko'k avtomobillar"
+        ],
+        "correctIndex": 3,
+        "explanation": "",
+        "i18n": {
+          "uz_latn": {
+            "text": "Aholi punktlarida qaysi avtomobillar to'xtab turish qoidasini buzgan?",
+            "image": "",
+            "audio": "",
+            "options": [
+              "Qizil avtomobil",
+              "Ko'k avtomobil",
+              "Barcha avtomobillar to'xtab turish qoidasini buzgan",
+              "Yashil va ko'k avtomobillar"
+            ],
+            "correctIndex": 3,
+            "explanation": ""
+          },
+          "uz_cyrl": {
+            "text": "Аҳоли пунктларида қайси автомобиллар тўхтаб туриш қоидасини бузган?",
+            "image": "",
+            "audio": "",
+            "options": [
+              "Қизил автомобиль",
+              "Кўк автомобиль",
+              "Барча автомобиллар тўхтаб туриш қоидасини бузган",
+              "Яшил ва кўк автомобиллар"
+            ],
+            "correctIndex": 3,
+            "explanation": ""
+          },
+          "ru": {
+            "text": "Какие автомобили нарушили правила стоянки в населённых пунктах?",
+            "image": "",
+            "audio": "",
+            "options": [
+              "Красный автомобиль",
+              "Синий автомобиль",
+              "Все автомобили нарушили правила стоянки",
+              "Зелёный и синий автомобили"
+            ],
+            "correctIndex": 3,
+            "explanation": ""
+          }
+        }
+      },
+      {
+        "id": "9a7dd20e-751e-4490-9fd1-cf8d0295b473",
+        "questionId": "9a7dd20e-751e-4490-9fd1-cf8d0295b473",
+        "order": 2,
+        "topicId": 0,
+        "topicSlug": "",
+        "topicTitle": "",
+        "questionIndex": 0,
+        "text": "Quvib o'tishga ruxsat etiladimi?",
+        "image": "",
+        "audio": "",
+        "options": [
+          "Taqiqlanadi",
+          "Ruxsat etiladi"
+        ],
+        "correctIndex": 1,
+        "explanation": "",
+        "i18n": {
+          "uz_latn": {
+            "text": "Quvib o'tishga ruxsat etiladimi?",
+            "image": "",
+            "audio": "",
+            "options": [
+              "Taqiqlanadi",
+              "Ruxsat etiladi"
+            ],
+            "correctIndex": 1,
+            "explanation": ""
+          },
+          "uz_cyrl": {
+            "text": "Қувиб ўтишга рухсат этиладими?",
+            "image": "",
+            "audio": "",
+            "options": [
+              "Тақиқланади",
+              "Рухсат этилади"
+            ],
+            "correctIndex": 1,
+            "explanation": ""
+          },
+          "ru": {
+            "text": "Разрешается ли обгон?",
+            "image": "",
+            "audio": "",
+            "options": [
+              "Запрещается",
+              "Разрешается"
+            ],
+            "correctIndex": 1,
+            "explanation": ""
+          }
+        }
+      },
+      {
+        "id": "9c064a62-814d-4751-bb06-6893a4ab10aa",
+        "questionId": "9c064a62-814d-4751-bb06-6893a4ab10aa",
+        "order": 3,
+        "topicId": 0,
+        "topicSlug": "",
+        "topicTitle": "",
+        "questionIndex": 0,
+        "text": "Rasmda ko'rsatilgan vaziyatda avtomobil haydovchisi harakatni davom ettirishi mumkinmi?",
+        "image": "",
+        "audio": "",
+        "options": [
+          "Ha",
+          "Yo'q"
+        ],
+        "correctIndex": 0,
+        "explanation": "",
+        "i18n": {
+          "uz_latn": {
+            "text": "Rasmda ko'rsatilgan vaziyatda avtomobil haydovchisi harakatni davom ettirishi mumkinmi?",
+            "image": "",
+            "audio": "",
+            "options": [
+              "Ha",
+              "Yo'q"
+            ],
+            "correctIndex": 0,
+            "explanation": ""
+          },
+          "uz_cyrl": {
+            "text": "Расмда кўрсатилган вазиятда автомобиль ҳайдовчиси ҳаракатни давом эттириши мумкинми?",
+            "image": "",
+            "audio": "",
+            "options": [
+              "Ҳа",
+              "Йўқ"
+            ],
+            "correctIndex": 0,
+            "explanation": ""
+          },
+          "ru": {
+            "text": "Может ли водитель автомобиля продолжить движение в ситуации, показанной на рисунке?",
+            "image": "",
+            "audio": "",
+            "options": [
+              "Да",
+              "Нет"
+            ],
+            "correctIndex": 0,
+            "explanation": ""
+          }
+        }
+      },
+      {
+        "id": "d0cde856-7f08-4622-9297-4d7eaf56202d",
+        "questionId": "d0cde856-7f08-4622-9297-4d7eaf56202d",
+        "order": 4,
+        "topicId": 0,
+        "topicSlug": "",
+        "topicTitle": "",
+        "questionIndex": 0,
+        "text": "Qayrilib olishga ruxsat etiladimi?",
+        "image": "",
+        "audio": "",
+        "options": [
+          "Ruxsat etiladi",
+          "Taqiqlangan"
+        ],
+        "correctIndex": 0,
+        "explanation": "",
+        "i18n": {
+          "uz_latn": {
+            "text": "Qayrilib olishga ruxsat etiladimi?",
+            "image": "",
+            "audio": "",
+            "options": [
+              "Ruxsat etiladi",
+              "Taqiqlangan"
+            ],
+            "correctIndex": 0,
+            "explanation": ""
+          },
+          "uz_cyrl": {
+            "text": "Қайрилиб олишга рухсат этиладими?",
+            "image": "",
+            "audio": "",
+            "options": [
+              "Рухсат этилади",
+              "Тақиқланган"
+            ],
+            "correctIndex": 0,
+            "explanation": ""
+          },
+          "ru": {
+            "text": "Разрешается ли разворот?",
+            "image": "",
+            "audio": "",
+            "options": [
+              "Разрешается",
+              "Запрещено"
+            ],
+            "correctIndex": 0,
+            "explanation": ""
+          }
+        }
+      },
+      {
+        "id": "2891e838-970f-4898-8c9c-0394a48393b3",
+        "questionId": "2891e838-970f-4898-8c9c-0394a48393b3",
+        "order": 5,
+        "topicId": 0,
+        "topicSlug": "",
+        "topicTitle": "",
+        "questionIndex": 0,
+        "text": "Qanday nosozlik bo'lganda transport vositalarining harakatlanishini davom ettirishi taqiqlanadi?",
+        "image": "",
+        "audio": "",
+        "options": [
+          "Yomg'ir yoki qor yog'ayotgan vaqtda haydovchi tomonidagi oyna tozalagich ishlamaydi",
+          "Tashqi yoritish asboblari va yorug'lik qaytargichlar belgilangan tartibda ishlamaydi yoki ifloslangan",
+          "Transport vositalarining tuzilishida ko'zda tutilgan oyna yuvgichlari ishlamaydi",
+          "Barcha sanab o'tilgan sharoitlarda"
+        ],
+        "correctIndex": 0,
+        "explanation": "",
+        "i18n": {
+          "uz_latn": {
+            "text": "Qanday nosozlik bo'lganda transport vositalarining harakatlanishini davom ettirishi taqiqlanadi?",
+            "image": "",
+            "audio": "",
+            "options": [
+              "Yomg'ir yoki qor yog'ayotgan vaqtda haydovchi tomonidagi oyna tozalagich ishlamaydi",
+              "Tashqi yoritish asboblari va yorug'lik qaytargichlar belgilangan tartibda ishlamaydi yoki ifloslangan",
+              "Transport vositalarining tuzilishida ko'zda tutilgan oyna yuvgichlari ishlamaydi",
+              "Barcha sanab o'tilgan sharoitlarda"
+            ],
+            "correctIndex": 0,
+            "explanation": ""
+          },
+          "uz_cyrl": {
+            "text": "Қандай носозлик бўлганда транспорт воситаларининг ҳаракатланишини давом эттириши тақиқланади?",
+            "image": "",
+            "audio": "",
+            "options": [
+              "Ёмғир ёки қор ёғаётган вақтда ҳайдовчи томонидаги ойна тозалагич ишламайди",
+              "Ташқи ёритиш асбоблари ва ёруғлик қайтаргичлар белгиланган тартибда ишламайди ёки ифлосланган",
+              "Транспорт воситаларининг тузилишида кўзда тутилган ойна ювгичлари ишламайди",
+              "Барча санаб ўтилган шароитларда"
+            ],
+            "correctIndex": 0,
+            "explanation": ""
+          },
+          "ru": {
+            "text": "При какой неисправности запрещается дальнейшее движение транспортных средств?",
+            "image": "",
+            "audio": "",
+            "options": [
+              "Не работает стеклоочиститель со стороны водителя во время дождя или снегопада",
+              "Внешние световые приборы и световозвращатели не работают в установленном порядке или загрязнены",
+              "Не работают стеклоомыватели, предусмотренные конструкцией транспортного средства",
+              "При всех перечисленных условиях"
+            ],
+            "correctIndex": 0,
+            "explanation": ""
+          }
+        }
+      },
+      {
+        "id": "bdddf6ce-b9af-4d9f-aa03-d542a74c0a5c",
+        "questionId": "bdddf6ce-b9af-4d9f-aa03-d542a74c0a5c",
+        "order": 6,
+        "topicId": 0,
+        "topicSlug": "",
+        "topicTitle": "",
+        "questionIndex": 0,
+        "text": "Quyidagi belgilardan qaysilari axborot-ishora belgilari hisoblanadi?",
+        "image": "",
+        "audio": "",
+        "options": [
+          "1 va 4",
+          "1 va 2",
+          "2 va 3",
+          "3 va 4"
+        ],
+        "correctIndex": 0,
+        "explanation": "",
+        "i18n": {
+          "uz_latn": {
+            "text": "Quyidagi belgilardan qaysilari axborot-ishora belgilari hisoblanadi?",
+            "image": "",
+            "audio": "",
+            "options": [
+              "1 va 4",
+              "1 va 2",
+              "2 va 3",
+              "3 va 4"
+            ],
+            "correctIndex": 0,
+            "explanation": ""
+          },
+          "uz_cyrl": {
+            "text": "Қуйидаги белгилардан қайсилари ахборот-ишора белгилари ҳисобланади?",
+            "image": "",
+            "audio": "",
+            "options": [
+              "1 ва 4",
+              "1 ва 2",
+              "2 ва 3",
+              "3 ва 4"
+            ],
+            "correctIndex": 0,
+            "explanation": ""
+          },
+          "ru": {
+            "text": "Какие из следующих знаков относятся к информационно-указательным?",
+            "image": "",
+            "audio": "",
+            "options": [
+              "1 и 4",
+              "1 и 2",
+              "2 и 3",
+              "3 и 4"
+            ],
+            "correctIndex": 0,
+            "explanation": ""
+          }
+        }
+      }
+    ]
+  }
+}
