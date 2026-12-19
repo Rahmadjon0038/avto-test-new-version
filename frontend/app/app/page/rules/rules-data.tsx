@@ -21,7 +21,19 @@ export type RuleSection = {
   title: string;
   blocks: RuleBlock[];
 };
-export type RulesData = { lang: Lang; sections: RuleSection[] };
+export type RulesData = { lang: Lang; imgBase: string; sections: RuleSection[] };
+
+// Qoidalar matni fayli yangilansa shu versiyani o'zgartiring (brauzer keshi uchun).
+const RULES_VERSION = "20261219";
+
+/** Belgining kichik nusxasi (ro'yxat va matn ichida). */
+export function signThumbUrl(name: string) {
+  return `/img/signs/${name}.webp`;
+}
+/** Kattalashtirilgan oyna uchun katta variant (R2). */
+export function signBigUrl(base: string, name: string) {
+  return `${base}/images/l/${name}.webp`;
+}
 
 export function toLang(language: string): Lang {
   return (["uz_latn", "uz_cyrl", "ru"].includes(language) ? language : "uz_latn") as Lang;
@@ -31,7 +43,7 @@ export function useRules(lang: Lang) {
   return useQuery({
     queryKey: ["rules-text", lang],
     queryFn: async () => {
-      const response = await fetch(`/data/rules/${lang}.json`);
+      const response = await fetch(`/data/rules/${lang}.json?v=${RULES_VERSION}`);
       if (!response.ok) throw new Error(String(response.status));
       return (await response.json()) as RulesData;
     },
@@ -128,7 +140,7 @@ export function RuleParts({ parts, onRef }: { parts?: RulePart[]; onRef: (anchor
         nodes.push(<sub key={index}>{text}</sub>);
         break;
       case "img":
-        if (part.img) nodes.push(<img key={index} className="ruleInlineImg" src={part.img} alt="" loading="lazy" />);
+        if (part.img) nodes.push(<img key={index} className="ruleInlineImg" src={signThumbUrl(part.img)} alt="" loading="lazy" decoding="async" />);
         break;
       case "band":
       case "sign":
@@ -140,7 +152,7 @@ export function RuleParts({ parts, onRef }: { parts?: RulePart[]; onRef: (anchor
             className={`ruleRef ruleRef-${part.k}`}
             onClick={() => part.to && onRef(part.to)}
           >
-            {part.img ? <img src={part.img} alt="" loading="lazy" /> : null}
+            {part.img ? <img src={signThumbUrl(part.img)} alt="" width={20} height={20} loading="lazy" decoding="async" /> : null}
             {text}
           </button>
         );

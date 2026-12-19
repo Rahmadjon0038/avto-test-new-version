@@ -3,6 +3,7 @@
 import { useCallback, useEffect, useMemo, useState } from "react";
 import { Check, RotateCcw, Trophy, X } from "lucide-react";
 import { getImageVariants, resolveQuestionImage } from "@/lib/question-image";
+import { signListImage } from "@/lib/sign-thumbs";
 
 export type QuizSign = { id: number; code: string; group: string; name: string; image: string };
 export type QuizGroup = { key: string; title: string };
@@ -49,12 +50,13 @@ function buildQuestions(pool: QuizSign[], all: QuizSign[], count: number): Quest
 
 function SignPicture({ sign, sizes }: { sign: QuizSign; sizes: string }) {
   const variants = getImageVariants(sign.image);
+  const list = signListImage(sign.image, variants ? variants.s : null);
   return (
     // eslint-disable-next-line @next/next/no-img-element
     <img
-      src={variants ? variants.s : resolveQuestionImage(sign.image)}
-      srcSet={variants ? variants.srcSet : undefined}
-      sizes={variants ? sizes : undefined}
+      src={list.src || resolveQuestionImage(sign.image)}
+      srcSet={list.srcSet}
+      sizes={list.srcSet ? sizes : undefined}
       alt=""
       decoding="async"
     />

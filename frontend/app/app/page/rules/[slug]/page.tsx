@@ -11,6 +11,8 @@ import {
   buildAnchorIndex,
   normalizeSearch,
   readSet,
+  signBigUrl,
+  signThumbUrl,
   toLang,
   useRules,
   writeLast,
@@ -104,7 +106,7 @@ export default function RuleSectionPage() {
   // Kattalashtirib ko'rish uchun: shu bo'limdagi rasmli belgilar.
   const zoomItems = useMemo(() => (section ? section.blocks.filter((block) => block.k === "sign" && block.img?.length) : []), [section]);
   const zoomItem = zoomIndex !== null ? zoomItems[zoomIndex] : null;
-  const bigImage = (src: string) => src.replace("/images/s/", "/images/l/");
+  const bigImage = (name: string) => (data?.imgBase ? signBigUrl(data.imgBase, name) : signThumbUrl(name));
 
   useEffect(() => setZoomIndex(null), [section]);
   useEffect(() => {
@@ -206,8 +208,8 @@ export default function RuleSectionPage() {
             aria-label={t("rules.zoom")}
             title={t("rules.zoom")}
           >
-            {(block.img || []).map((src) => (
-              <img key={src} src={src} alt={block.l || ""} loading="lazy" />
+            {(block.img || []).map((name) => (
+              <img key={name} src={signThumbUrl(name)} alt={block.l || ""} width={64} height={64} loading="lazy" decoding="async" />
             ))}
             <span className="ruleZoomBadge">
               <ZoomIn className="lucide" aria-hidden="true" />

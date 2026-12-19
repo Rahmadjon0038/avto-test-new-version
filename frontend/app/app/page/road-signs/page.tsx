@@ -10,6 +10,7 @@ import { useSiteLanguage } from "@/app/site-language-provider";
 import { jsonOrError } from "@/lib/api-authed";
 import { appendLanguageQuery } from "@/lib/site-language";
 import { getImageVariants, resolveQuestionImage } from "@/lib/question-image";
+import { signListImage } from "@/lib/sign-thumbs";
 import SignQuiz from "./sign-quiz";
 
 type Mode = "browse" | "memorize" | "quiz";
@@ -19,18 +20,22 @@ type SignGroup = { key: string; title: string };
 type RoadSign = { id: number; code: string; group: string; name: string; description: string; image: string };
 
 // Kartochkada belgi ~150 px, oynada ~320 px: kichik (480 px) variant yetarli, katta ekranda m.
-const CARD_SIZES = "(max-width: 600px) 45vw, 160px";
+const CARD_SIZES = "(max-width: 600px) 30vw, 140px";
 const MODAL_SIZES = "(max-width: 600px) 80vw, 360px";
 
 function SignImage({ url, alt, sizes, eager = false }: { url: string; alt: string; sizes: string; eager?: boolean }) {
   const variants = getImageVariants(url);
   if (!url) return null;
+  // Kartochkalarda kichik nusxa (~3 KB), oynada (eager) esa katta variantlar.
+  const list = !eager ? signListImage(url, variants ? variants.s : null) : null;
   return (
     // eslint-disable-next-line @next/next/no-img-element
     <img
-      src={variants ? variants.s : resolveQuestionImage(url)}
-      srcSet={variants ? variants.srcSet : undefined}
-      sizes={variants ? sizes : undefined}
+      src={list ? list.src : variants ? variants.s : resolveQuestionImage(url)}
+      srcSet={list ? list.srcSet : variants ? variants.srcSet : undefined}
+      sizes={list ? (list.srcSet ? sizes : undefined) : variants ? sizes : undefined}
+      width={192}
+      height={192}
       alt={alt}
       loading={eager ? "eager" : "lazy"}
       decoding="async"

@@ -10,6 +10,8 @@ const staticAssetHeaders = [
   { key: "Cache-Control", value: "public, max-age=604800, stale-while-revalidate=86400" }
 ];
 
+const immutableHeaders = [{ key: "Cache-Control", value: "public, max-age=31536000, immutable" }];
+
 const nextConfig = {
   reactStrictMode: true,
   poweredByHeader: false,
@@ -22,7 +24,11 @@ const nextConfig = {
     return [
       { source: "/default.png", headers: staticAssetHeaders },
       { source: "/way.webp", headers: staticAssetHeaders },
-      { source: "/placeholder.svg", headers: staticAssetHeaders }
+      { source: "/placeholder.svg", headers: staticAssetHeaders },
+      // Belgilarning kichik nusxalari: nomi R2 dagi noyob nom, hech qachon o'zgarmaydi.
+      { source: "/img/signs/:file*", headers: immutableHeaders },
+      // Qoidalar matni: so'rov ?v=<versiya> bilan keladi, matn yangilansa versiya o'zgaradi.
+      { source: "/data/rules/:file*", headers: immutableHeaders }
     ];
   },
   async rewrites() {
