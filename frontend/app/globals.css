@@ -8579,3 +8579,158 @@ a.authTelegramBtn {
   .cheatNum { font-size: 18px; }
   .cheatPagerBtn span { overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
 }
+
+/* ---------- Qoidalar ---------- */
+.theoryCard[data-page="rules"] .lucide { color: #60a5fa; }
+
+.rulesPage { display: grid; gap: 14px; }
+.rulesContinue {
+  display: flex; align-items: center; gap: 12px; width: 100%; padding: 12px 14px; text-align: left;
+  border: 1px solid color-mix(in srgb, #34d399 40%, var(--border)); border-radius: var(--radius);
+  background: color-mix(in srgb, #34d399 8%, var(--panel)); color: var(--text); font: inherit; cursor: pointer;
+}
+.rulesContinue > span { display: grid; gap: 2px; flex: 1; min-width: 0; }
+.rulesContinue small { color: var(--muted, #94a3b8); font-weight: 650; }
+.rulesContinue b { overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.rulesContinue .lucide { width: 20px; height: 20px; color: #34d399; flex: none; }
+
+.rulesTocGroup { display: grid; gap: 8px; }
+.rulesToc { display: grid; grid-template-columns: repeat(auto-fill, minmax(320px, 1fr)); gap: 6px; }
+.rulesTocItem, .rulesSideItem {
+  display: flex; align-items: center; gap: 10px; width: 100%; padding: 10px 12px; text-align: left;
+  border: 1px solid var(--border); border-radius: 10px; background: var(--panel); color: var(--text);
+  font: inherit; font-size: 14px; font-weight: 600; line-height: 1.3; cursor: pointer;
+}
+.rulesTocItem:hover { border-color: color-mix(in srgb, var(--primary) 55%, var(--border)); }
+.rulesTocNum {
+  display: inline-grid; place-items: center; flex: none; min-width: 30px; height: 26px; padding: 0 6px; border-radius: 8px;
+  background: color-mix(in srgb, var(--text) 8%, transparent); font-size: 12.5px; font-weight: 800; color: var(--muted, #94a3b8);
+}
+.rulesTocName { flex: 1; }
+.rulesTocCheck { width: 16px; height: 16px; color: #34d399; flex: none; }
+.rulesTocItem.read .rulesTocNum, .rulesSideItem.read .rulesTocNum { background: color-mix(in srgb, #34d399 18%, transparent); color: #34d399; }
+
+.rulesResults { display: grid; gap: 6px; }
+.rulesResult {
+  display: grid; gap: 4px; padding: 10px 12px; text-align: left; border: 1px solid var(--border); border-radius: 10px;
+  background: var(--panel); color: var(--text); font: inherit; font-size: 14px; line-height: 1.45; cursor: pointer;
+}
+.rulesResult small { color: var(--primary); font-weight: 750; font-size: 12px; }
+
+.rulesReaderBar { display: flex; align-items: center; justify-content: space-between; gap: 10px; }
+.rulesReaderTools { display: flex; align-items: center; gap: 6px; }
+.rulesFont { font-weight: 800; color: var(--muted, #94a3b8); }
+.rulesTocToggle { display: none; }
+
+.rulesLayout { display: grid; grid-template-columns: 290px minmax(0, 1fr); gap: 18px; align-items: start; }
+.rulesSide {
+  position: sticky; top: 80px; display: grid; gap: 4px; max-height: calc(100vh - 100px); overflow-y: auto; padding-right: 4px;
+}
+.rulesSideGroup { margin: 10px 0 4px; font-size: 11.5px; font-weight: 800; text-transform: uppercase; letter-spacing: 0.04em; color: var(--muted, #94a3b8); }
+.rulesSideItem { padding: 7px 8px; border-color: transparent; background: transparent; font-size: 13px; font-weight: 600; }
+.rulesSideItem:hover { background: color-mix(in srgb, var(--text) 5%, transparent); }
+.rulesSideItem.active { border-color: color-mix(in srgb, var(--primary) 50%, var(--border)); background: color-mix(in srgb, var(--primary) 10%, var(--panel)); }
+
+.rulesArticle { display: grid; gap: 10px; min-width: 0; padding: 18px 22px; border: 1px solid var(--border); border-radius: var(--radius); background: var(--panel); }
+.rulesArticleGroup { font-size: 12px; font-weight: 800; text-transform: uppercase; letter-spacing: 0.04em; color: var(--primary); }
+.rulesArticleTitle { margin: 0 0 6px; font-size: 1.4em; font-weight: 850; line-height: 1.25; }
+.rulesText { display: grid; gap: 0.7em; line-height: 1.65; }
+.rulesText p { margin: 0; }
+.ruleBlock { border-radius: 8px; transition: background 0.3s ease; }
+.ruleBlock.flash, .ruleSubheading.flash, .ruleAmend.flash { animation: ruleFlash 2s ease; }
+@keyframes ruleFlash { 0%, 50% { background: color-mix(in srgb, #facc15 22%, transparent); box-shadow: 0 0 0 6px color-mix(in srgb, #facc15 22%, transparent); } }
+.ruleLabel { font-weight: 850; color: var(--primary); }
+.rule-sub, .rule-fault { padding-left: 1.2em; }
+.rule-note { color: var(--muted, #94a3b8); font-style: italic; }
+.rule-def strong { color: var(--text); }
+.ruleSubheading { margin: 0.6em 0 0; font-size: 1.05em; font-weight: 800; }
+
+.ruleSign { display: flex; gap: 14px; align-items: flex-start; padding: 10px; border: 1px solid var(--border); background: color-mix(in srgb, var(--text) 3%, transparent); }
+.ruleSignImages { display: flex; flex-wrap: wrap; gap: 6px; flex: none; max-width: 140px; }
+.ruleSignImages img { width: 56px; height: 56px; object-fit: contain; }
+
+.ruleRef {
+  display: inline-flex; align-items: center; gap: 3px; padding: 0 5px; margin: 0 1px; border: 0; border-radius: 6px; vertical-align: baseline;
+  background: color-mix(in srgb, var(--primary) 14%, transparent); color: var(--primary); font: inherit; font-weight: 700; cursor: pointer;
+}
+.ruleRef img { width: 1.3em; height: 1.3em; object-fit: contain; }
+.ruleRef-line { background: color-mix(in srgb, #facc15 16%, transparent); color: #facc15; }
+.ruleInlineImg { height: 1.6em; vertical-align: middle; }
+
+.ruleAmend { font-size: 0.85em; color: var(--muted, #94a3b8); }
+.ruleAmend summary { cursor: pointer; font-weight: 700; width: max-content; }
+.ruleAmend p { margin: 6px 0 0; padding-left: 10px; border-left: 2px solid var(--border); }
+
+.ruleTableWrap { overflow-x: auto; }
+.ruleTable { border-collapse: collapse; width: 100%; font-size: 0.92em; }
+.ruleTable td { padding: 6px 10px; border: 1px solid var(--border); vertical-align: top; }
+
+.rulesArticleFoot { display: flex; justify-content: center; margin-top: 10px; }
+
+@media (max-width: 900px) {
+  .rulesLayout { grid-template-columns: 1fr; }
+  .rulesTocToggle { display: inline-flex; }
+  .rulesSide { display: none; position: static; max-height: 55vh; padding: 8px; border: 1px solid var(--border); border-radius: var(--radius); background: var(--panel); }
+  .rulesSide.open { display: grid; }
+  .rulesArticle { padding: 14px; }
+  .rulesToc { grid-template-columns: 1fr; }
+}
+
+.rulesReaderSearch { display: grid; gap: 8px; }
+.rulesReaderResults { max-height: 55vh; overflow-y: auto; padding: 8px; border: 1px solid var(--border); border-radius: var(--radius); background: color-mix(in srgb, var(--panel) 85%, transparent); }
+
+/* ===== Qoidalar o'qish sahifasi: oddiy va keng ===== */
+.rulesReader .rulesTocToggle { display: inline-flex; }
+.rulesReader .rulesLayout { grid-template-columns: 1fr; gap: 12px; }
+.rulesReader .rulesSide {
+  display: none; position: static; max-height: 60vh; padding: 12px;
+  border: 1px solid var(--border); border-radius: var(--radius); background: var(--panel);
+  grid-template-columns: repeat(auto-fill, minmax(260px, 1fr)); gap: 4px;
+}
+.rulesReader .rulesSide.open { display: grid; }
+.rulesReader .rulesSide > div { display: contents; }
+.rulesReader .rulesSideGroup { grid-column: 1 / -1; }
+
+.rulesReader .rulesArticle { padding: 24px 28px; gap: 14px; }
+.rulesHead { display: grid; gap: 6px; padding-bottom: 14px; border-bottom: 1px solid var(--border); }
+.rulesHeadMeta { display: flex; align-items: center; gap: 10px; font-size: 13px; font-weight: 650; color: var(--muted, #94a3b8); }
+.rulesHeadStep { padding: 2px 8px; border-radius: 999px; border: 1px solid var(--border); font-size: 12px; }
+.rulesReader .rulesArticleTitle { margin: 0; font-size: 1.5em; line-height: 1.25; }
+.rulesHeadNum { color: var(--primary); }
+
+.rulesReader .rulesText { gap: 0.9em; line-height: 1.7; }
+.rulesReader .ruleLabel { color: var(--primary); font-weight: 800; }
+.rulesReader .rule-clause { margin-top: 0.4em; }
+.rulesReader .ruleSign { gap: 16px; align-items: center; padding: 12px; border-radius: 12px; background: transparent; }
+.rulesReader .ruleSignImages img { width: 64px; height: 64px; }
+.rulesReader .ruleSignImages img + img { width: 40px; height: 40px; }
+
+@media (max-width: 640px) {
+  .rulesReader .rulesArticle { padding: 16px 14px; }
+  .rulesReader .rulesArticleTitle { font-size: 1.25em; }
+  .rulesReader .ruleSignImages img { width: 52px; height: 52px; }
+}
+
+/* Belgini kattalashtirish */
+.ruleSignZoom { position: relative; padding: 4px; border: 0; border-radius: 10px; background: transparent; cursor: zoom-in; }
+.ruleSignZoom:hover { background: color-mix(in srgb, var(--text) 6%, transparent); }
+.ruleZoomBadge {
+  position: absolute; right: -4px; bottom: -4px; display: grid; place-items: center; width: 24px; height: 24px; border-radius: 50%;
+  border: 1px solid var(--border); background: var(--panel); color: var(--text);
+}
+.ruleZoomBadge .lucide { width: 14px; height: 14px; }
+.ruleZoomOverlay { position: fixed; inset: 0; z-index: 100; display: grid; place-items: center; padding: 16px; background: rgba(0, 0, 0, 0.7); }
+.ruleZoomBox {
+  position: relative; display: grid; gap: 16px; width: min(560px, 100%); max-height: calc(100vh - 32px); overflow-y: auto;
+  padding: 24px; border: 1px solid var(--border); border-radius: 16px; background: var(--panel);
+}
+.ruleZoomClose {
+  position: absolute; top: 10px; right: 10px; display: grid; place-items: center; width: 34px; height: 34px; border-radius: 50%;
+  border: 1px solid var(--border); background: var(--panel); color: var(--text); cursor: pointer;
+}
+.ruleZoomImages { display: flex; flex-wrap: wrap; justify-content: center; align-items: center; gap: 16px; padding: 12px; border-radius: 12px; background: #fff; }
+.ruleZoomImages img { width: 260px; max-width: 100%; height: auto; max-height: 300px; object-fit: contain; }
+.ruleZoomImages img + img { width: 150px; }
+.ruleZoomText { margin: 0; font-size: 16px; line-height: 1.6; }
+.ruleZoomNav { display: flex; align-items: center; justify-content: space-between; gap: 10px; }
+.ruleZoomNav .cheatTool:disabled { opacity: 0.4; cursor: default; }

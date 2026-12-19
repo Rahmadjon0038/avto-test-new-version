@@ -20,7 +20,8 @@ import {
   X,
   TriangleAlert,
   Scale,
-  NotebookText
+  NotebookText,
+  ScrollText
 } from "lucide-react";
 import Link from "next/link";
 import { useMutation } from "@tanstack/react-query";
@@ -379,6 +380,10 @@ export default function AuthPage() {
 
               <div className="homeTheory">
                 <div className="theoryGrid">
+                  <button className="theoryCard" data-page="rules" type="button" onClick={() => openAuthWithRedirect("login", "/app/page/rules")}>
+                    <ScrollText className="lucide" aria-hidden="true" />
+                    <span>{t("home.rulesTitle")}</span>
+                  </button>
                   <button className="theoryCard" data-page="road-signs" type="button" onClick={() => openAuthWithRedirect("login", "/app/page/road-signs")}>
                     <TriangleAlert className="lucide" aria-hidden="true" />
                     <span>{t("home.roadSignsTitle")}</span>

@@ -82,6 +82,22 @@ const translations: Record<LanguageCode, TranslationTree> = {
       telegramFailed: "Telegram orqali kirib bo‘lmadi",
       loginRegisterHint: "Kirishdan oldin ro‘yxatdan o‘tgan bo‘lishingiz kerak."
     },
+    rules: {
+      title: "Yo‘l harakati qoidalari",
+      subtitle: "Rasmiy to‘liq matn: boblar, belgilar, chiziqlar va ilovalar",
+      search: "Qoidalar matnidan qidirish...",
+      found: "{n} ta natija",
+      continue: "O‘qishni davom ettirish",
+      readCount: "{done} / {total} bo‘lim o‘qildi",
+      contents: "Mundarija",
+      amendment: "Tahrir izohi",
+      zoom: "Kattalashtirib ko‘rish",
+      markRead: "O‘qildi deb belgilash",
+      read: "O‘qildi",
+      smaller: "Matnni kichraytirish",
+      bigger: "Matnni kattalashtirish",
+      source: "Manba: Vazirlar Mahkamasining 2022-yil 12-apreldagi 172-son qarori, 01.04.2026 holatidagi tahrir (lex.uz)."
+    },
     cheats: {
       title: "Shpargalka",
       subtitle: "Imtihonda ko‘p so‘raladigan raqamlar",
@@ -164,6 +180,7 @@ const translations: Record<LanguageCode, TranslationTree> = {
       roadSignsTitle: "Yo‘l belgilari",
       finesTitle: "Jarimalar",
       cheatsTitle: "Shpargalka",
+      rulesTitle: "Qoidalar",
       theoryTitle: "Nazariya",
       roadSignsDesc: "Barcha belgilar rasmi, raqami va nomi bilan.",
       marathonTitle: "Marafon rejimi",
@@ -444,6 +461,22 @@ const translations: Record<LanguageCode, TranslationTree> = {
       telegramFailed: "Telegram орқали кириб бўлмади",
       loginRegisterHint: "Киришдан олдин рўйхатдан ўтган бўлишингиз керак."
     },
+    rules: {
+      title: "Йўл ҳаракати қоидалари",
+      subtitle: "Расмий тўлиқ матн: боблар, белгилар, чизиқлар ва иловалар",
+      search: "Қоидалар матнидан қидириш...",
+      found: "{n} та натижа",
+      continue: "Ўқишни давом эттириш",
+      readCount: "{done} / {total} бўлим ўқилди",
+      contents: "Мундарижа",
+      amendment: "Таҳрир изоҳи",
+      zoom: "Катталаштириб кўриш",
+      markRead: "Ўқилди деб белгилаш",
+      read: "Ўқилди",
+      smaller: "Матнни кичрайтириш",
+      bigger: "Матнни катталаштириш",
+      source: "Манба: Вазирлар Маҳкамасининг 2022 йил 12 апрелдаги 172-сон қарори, 01.04.2026 ҳолатидаги таҳрир (lex.uz)."
+    },
     cheats: {
       title: "Шпаргалка",
       subtitle: "Имтиҳонда кўп сўраладиган рақамлар",
@@ -526,6 +559,7 @@ const translations: Record<LanguageCode, TranslationTree> = {
       roadSignsTitle: "Йўл белгилари",
       finesTitle: "Жарималар",
       cheatsTitle: "Шпаргалка",
+      rulesTitle: "Қоидалар",
       theoryTitle: "Назария",
       roadSignsDesc: "Барча белгилар расми, рақами ва номи билан.",
       marathonTitle: "Марафон режими",
@@ -802,6 +836,22 @@ const translations: Record<LanguageCode, TranslationTree> = {
       telegramFailed: "Не удалось войти через Telegram",
       loginRegisterHint: "Перед входом нужно зарегистрироваться."
     },
+    rules: {
+      title: "Правила дорожного движения",
+      subtitle: "Полный официальный текст: главы, знаки, разметка и приложения",
+      search: "Поиск по тексту правил...",
+      found: "Найдено: {n}",
+      continue: "Продолжить чтение",
+      readCount: "Прочитано {done} из {total} разделов",
+      contents: "Оглавление",
+      amendment: "Примечание о редакции",
+      zoom: "Увеличить",
+      markRead: "Отметить как прочитанное",
+      read: "Прочитано",
+      smaller: "Уменьшить текст",
+      bigger: "Увеличить текст",
+      source: "Источник: постановление Кабинета Министров № 172 от 12.04.2022, редакция по состоянию на 01.04.2026 (lex.uz)."
+    },
     cheats: {
       title: "Шпаргалка",
       subtitle: "Цифры, которые часто спрашивают на экзамене",
@@ -884,6 +934,7 @@ const translations: Record<LanguageCode, TranslationTree> = {
       roadSignsTitle: "Дорожные знаки",
       finesTitle: "Штрафы",
       cheatsTitle: "Шпаргалка",
+      rulesTitle: "Правила",
       theoryTitle: "Теория",
       roadSignsDesc: "Все знаки с изображением, номером и названием.",
       marathonTitle: "Режим марафона",

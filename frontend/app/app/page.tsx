@@ -1,6 +1,6 @@
 "use client";
 
-import { BookOpen, CheckCheck, Flame, LayoutGrid, SlidersHorizontal, Tickets, TriangleAlert, Scale, NotebookText, X, Video } from "lucide-react";
+import { BookOpen, CheckCheck, Flame, LayoutGrid, SlidersHorizontal, Tickets, TriangleAlert, Scale, NotebookText, ScrollText, X, Video } from "lucide-react";
 import { useRouter } from "next/navigation";
 import { useSiteLanguage } from "@/app/site-language-provider";
 
@@ -78,6 +78,10 @@ export default function AppHome() {
 
       <div className="homeTheory">
         <div className="theoryGrid">
+          <button className="theoryCard" data-page="rules" type="button" onClick={() => router.push("/app/page/rules")}>
+            <ScrollText className="lucide" aria-hidden="true" />
+            <span>{t("home.rulesTitle")}</span>
+          </button>
           <button className="theoryCard" data-page="road-signs" type="button" onClick={() => router.push("/app/page/road-signs")}>
             <TriangleAlert className="lucide" aria-hidden="true" />
             <span>{t("home.roadSignsTitle")}</span>
