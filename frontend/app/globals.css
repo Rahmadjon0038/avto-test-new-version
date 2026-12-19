@@ -7329,7 +7329,9 @@ a.authTelegramBtn {
 .celebrateLayer {
   position: fixed;
   inset: 0;
-  z-index: 200;
+  /* Qorong'i fon (50) ustida, natija oynasi ostida: sharlar va konfetti oyna atrofida uchadi,
+     oynadagi raqamlarni to'smaydi. */
+  z-index: 55;
   pointer-events: none;
   overflow: hidden;
 }
