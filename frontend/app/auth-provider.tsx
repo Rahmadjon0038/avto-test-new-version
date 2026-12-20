@@ -125,6 +125,17 @@ export function AuthProvider({ children }: { children: ReactNode }) {
     return refreshInFlightRef.current;
   }, []);
 
+  const startGuestSession = useCallback(async () => {
+    const res = await fetchWithTimeout("/api/auth/guest", { method: "POST" }, 15000);
+    if (!res.ok) return null;
+    const data: any = await tryJson(res);
+    const token = data?.accessToken ? String(data.accessToken) : null;
+    if (!token) return null;
+    setToken(token);
+    if (data?.user) setProfile(data.user);
+    return token;
+  }, [setProfile, setToken]);
+
   useEffect(() => {
     // Restore the last known session from cookies first.
     const storedToken = cookies.accessToken ? String(cookies.accessToken) : null;
@@ -153,9 +164,10 @@ export function AuthProvider({ children }: { children: ReactNode }) {
 
     // On first load without a stored token, try to get a fresh access token from the refresh cookie.
     refresh()
+      .then((token) => token || startGuestSession())
       .catch(() => {})
       .finally(() => setAuthReady(true));
-  }, [cookies.accessToken, cookies.authUser, refresh, removeCookie, setAuthReady]);
+  }, [cookies.accessToken, cookies.authUser, refresh, removeCookie, setAuthReady, startGuestSession]);
 
   const authFetch = useCallback(
     async (path: string, init?: RequestInit) => {

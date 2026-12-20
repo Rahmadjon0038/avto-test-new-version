@@ -41,6 +41,7 @@ export default function AppShell({ children }: { children: ReactNode }) {
   const { authFetch, logout, setAccessToken, setUser, authReady, accessToken, user } = useAuth();
   const queryClient = useQueryClient();
   const showSubscriptionButton = false;
+  const showAccountActions = false;
 
   const [me, setMe] = useState<any>(null);
 
@@ -263,10 +264,12 @@ export default function AppShell({ children }: { children: ReactNode }) {
                 </button>
               ) : null}
 
-              <button className="profileChip headerActionBtn" type="button" title={t("nav.profile")} onClick={openProfile}>
-                <span className="avatarCircle">{initials}</span>
-                <span id="profileName">{displayName}</span>
-              </button>
+              {showAccountActions ? (
+                <button className="profileChip headerActionBtn" type="button" title={t("nav.profile")} onClick={openProfile}>
+                  <span className="avatarCircle">{initials}</span>
+                  <span id="profileName">{displayName}</span>
+                </button>
+              ) : null}
             </div>
           </div>
         </div>

@@ -1,5 +1,5 @@
 import type { Metadata } from "next";
-import AuthPage from "./ui/auth-page";
+import { redirect } from "next/navigation";
 import { siteDescription, siteName } from "@/lib/site";
 
 export const metadata: Metadata = {
@@ -33,5 +33,5 @@ export const metadata: Metadata = {
 };
 
 export default function Page() {
-  return <AuthPage />;
+  redirect("/app");
 }

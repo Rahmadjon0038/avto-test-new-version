@@ -3250,6 +3250,14 @@ function isUserPro(user) {
   return new Date(user.pro_until).getTime() > Date.now();
 }
 
+// Hozirgi relizda platforma to'liq bepul va kirish oynasisiz ishlaydi. Keyin pullik
+// audio/video joriy qilinganda serverda FREE_ACCESS_MODE=false berish kifoya.
+const FREE_ACCESS_MODE = String(process.env.FREE_ACCESS_MODE || "true").trim().toLowerCase() !== "false";
+
+function canAccessPremium(user) {
+  return FREE_ACCESS_MODE || isUserPro(user) || Boolean(user?.is_admin);
+}
+
 function addDays(date, days) {
   const d = new Date(date);
   d.setDate(d.getDate() + days);
@@ -4535,6 +4543,27 @@ async function respondWithAuthUser(req, res, user) {
   });
 }
 
+async function handleGuestLogin(req, res) {
+  try {
+    // Token bilan qayta chaqirilsa yangi profil yaratmaymiz. Har bir yangi qurilma/brauzer
+    // o'z yashirin profiliga ega bo'ladi va test natijalari shu profilga bog'lanadi.
+    const current = await getUserFromAccess(req);
+    const user =
+      current ||
+      (await dbApi.get(
+        `
+          INSERT INTO users (full_name, phone, email, password_hash)
+          VALUES (?, NULL, NULL, NULL)
+          RETURNING *
+        `,
+        ["Topshirdi foydalanuvchisi"]
+      ));
+    await respondWithAuthUser(req, res, user);
+  } catch (error) {
+    res.status(500).json({ error: error?.message || "Ilovani ochib bo'lmadi" });
+  }
+}
+
 function publicAuthUser(user) {
   const phoneUi = user.phone ? formatUzPhoneForUi(user.phone) : null;
   const passwordResetRequired = Boolean(user.password_reset_required || user.must_change_password);
@@ -4706,6 +4735,9 @@ async function handleDeleteAccount(req, res) {
 
 app.post("/api/auth/register", handleRegister);
 app.post("/api/register", handleRegister);
+
+// Login oynasisiz bepul foydalanish uchun yashirin qurilma profili.
+app.post("/api/auth/guest", handleGuestLogin);
 
 app.post("/api/auth/login", handleLogin);
 app.post("/api/login", handleLogin);
@@ -4965,7 +4997,7 @@ function resolveLocalizedText(i18n, fallback, lang) {
 }
 
 function serializeVideoLesson(video, user = null, adminView = false, lang = "") {
-  const canPlay = adminView || !video.premiumOnly || isUserPro(user) || Boolean(user?.is_admin);
+  const canPlay = adminView || !video.premiumOnly || canAccessPremium(user);
   const title = resolveLocalizedText(video.titleI18n, video.title || video.topicTitle, lang);
   const topicTitle = resolveLocalizedText(video.topicTitleI18n, video.topicTitle || video.title, lang);
   return {
@@ -4978,7 +5010,7 @@ function serializeVideoLesson(video, user = null, adminView = false, lang = "") 
     titleI18n: video.titleI18n || {},
     description: video.description,
     category: video.category,
-    premiumOnly: video.premiumOnly,
+    premiumOnly: FREE_ACCESS_MODE ? false : video.premiumOnly,
     bunnyVideoId: video.bunnyVideoId,
     bunnyLibraryId: video.bunnyLibraryId,
     videoStatus: video.videoStatus,
@@ -5064,7 +5096,7 @@ app.get("/api/video-lessons/:lessonId", requireUser, async (req, res) => {
 app.get("/api/video-lessons/:lessonId/playback", requireUser, async (req, res) => {
   const video = await getVideoLessonByIdFromDb(String(req.params.lessonId));
   if (!video) return res.status(404).json({ error: "Video topilmadi" });
-  const allowed = !video.premiumOnly || isUserPro(req.user) || Boolean(req.user?.is_admin);
+  const allowed = !video.premiumOnly || canAccessPremium(req.user);
   if (!allowed) return res.status(403).json({ error: "Premium video" });
   if (!video.playbackUrl) return res.status(404).json({ error: "Playback URL topilmadi" });
   const lang = normalizeLanguageCode(req.query.lang || req.headers["x-lang"] || "", "");
@@ -5077,7 +5109,7 @@ app.get("/api/video-lessons/:lessonId/playback", requireUser, async (req, res) =
 app.get("/api/videos/:lessonId/playback", requireUser, async (req, res) => {
   const video = await getVideoLessonByIdFromDb(String(req.params.lessonId));
   if (!video) return res.status(404).json({ error: "Video topilmadi" });
-  const allowed = !video.premiumOnly || isUserPro(req.user) || Boolean(req.user?.is_admin);
+  const allowed = !video.premiumOnly || canAccessPremium(req.user);
   if (!allowed) return res.status(403).json({ error: "Premium video" });
   if (!video.playbackUrl) return res.status(404).json({ error: "Playback URL topilmadi" });
   res.json({
@@ -5522,14 +5554,25 @@ app.post("/api/browser-token", requireUser, async (req, res) => {
 app.get("/api/public/app-config", async (_req, res) => {
   const appConfig = await getAppConfigFromDb();
   res.setHeader("Cache-Control", "no-store, no-cache, must-revalidate, proxy-revalidate");
-  res.json({ ok: true, appConfig });
+  res.json({
+    ok: true,
+    appConfig: FREE_ACCESS_MODE
+      ? { ...appConfig, audioPremiumRequired: false, videoPremiumRequired: false }
+      : appConfig
+  });
 });
 
 app.get("/api/public/offline-manifest", async (req, res) => {
   const manifest = await buildOfflineManifest(req.query.lang);
   const appConfig = await getAppConfigFromDb();
   res.setHeader("Cache-Control", "no-store, no-cache, must-revalidate, proxy-revalidate");
-  res.json({ ok: true, manifest, appConfig });
+  res.json({
+    ok: true,
+    manifest,
+    appConfig: FREE_ACCESS_MODE
+      ? { ...appConfig, audioPremiumRequired: false, videoPremiumRequired: false }
+      : appConfig
+  });
 });
 
 app.get("/api/admin/app-config", async (req, res) => {
