@@ -4525,6 +4525,8 @@ async function uploadVideoToR2({ buffer, fileName = "video.mp4", contentType = "
 function omitUserSecrets(user) {
   if (!user || typeof user !== "object") return user;
   const { password_hash, google_sub, apple_sub, ...safe } = user;
+  // Ilovani kirmasdan ishlatayotgan yashirin profil: unga "Kirish" tugmasi ko'rsatiladi.
+  safe.is_guest = !(user.phone || user.email || user.telegram_id || password_hash || google_sub || apple_sub || user.is_admin);
   if ("created_at" in safe) safe.created_at = shortDate(safe.created_at);
   if ("pro_until" in safe) safe.pro_until = shortDate(safe.pro_until);
   return safe;

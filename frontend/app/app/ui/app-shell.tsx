@@ -10,6 +10,7 @@ import {
   Eye,
   EyeOff,
   KeyRound,
+  LogIn,
   Send,
   ShieldCheck,
   Phone,
@@ -22,6 +23,7 @@ import { useAuth } from "@/app/auth-provider";
 import { useSiteLanguage } from "@/app/site-language-provider";
 import { jsonOrError } from "@/lib/api-authed";
 import { useMe } from "@/lib/use-me";
+import PublicAuthModal from "@/app/ui/public-auth-modal";
 
 type SubPlan = "1w" | "2w" | "1m";
 type PayProvider = "click" | "payme";
@@ -41,7 +43,7 @@ export default function AppShell({ children }: { children: ReactNode }) {
   const { authFetch, logout, setAccessToken, setUser, authReady, accessToken, user } = useAuth();
   const queryClient = useQueryClient();
   const showSubscriptionButton = false;
-  const showAccountActions = false;
+  const [authOpen, setAuthOpen] = useState(false);
 
   const [me, setMe] = useState<any>(null);
 
@@ -74,6 +76,8 @@ export default function AppShell({ children }: { children: ReactNode }) {
 
   const meQuery = useMe();
   const isAdmin = Boolean(me?.is_admin || user?.is_admin || meQuery.data?.user?.is_admin);
+  // Kirish ixtiyoriy: mehmonga "Kirish", akkaunti borga profil (chiqish shu yerda) ko'rsatiladi.
+  const isGuest = meQuery.data?.user?.is_guest ?? user?.is_guest;
   const mustChangePassword = Boolean(
     me?.password_reset_required ||
       me?.must_change_password ||
@@ -197,7 +201,8 @@ export default function AppShell({ children }: { children: ReactNode }) {
       await logout();
       queryClient.clear();
     },
-    onSettled: () => router.replace("/")
+    // To'liq qayta yuklash: ilova yana mehmon sifatida toza ochiladi.
+    onSettled: () => window.location.assign("/app")
   });
 
   const deleteAccountMutation = useMutation({
@@ -226,7 +231,7 @@ export default function AppShell({ children }: { children: ReactNode }) {
 
   return (
     <>
-      <header className="navbar">
+      <header className="navbar appNavbar">
         <div className="navbarInner">
           <div className="brand" role="button" tabIndex={0} onClick={() => router.push("/app")}>
             <div className="textLogo" aria-label="Topshirdi">
@@ -252,8 +257,8 @@ export default function AppShell({ children }: { children: ReactNode }) {
                 ))}
               </div>
               {isAdmin ? (
-                <button className="btn btn-ghost headerActionBtn" type="button" onClick={() => router.push("/admin")}>
-                  <ShieldCheck className="lucide" aria-hidden="true" /> {t("nav.adminPanel")}
+                <button className="btn btn-ghost headerActionBtn" type="button" title={t("nav.adminPanel")} onClick={() => router.push("/admin")}>
+                  <ShieldCheck className="lucide" aria-hidden="true" /> <span className="headerLabel">{t("nav.adminPanel")}</span>
                 </button>
               ) : null}
 
@@ -264,7 +269,13 @@ export default function AppShell({ children }: { children: ReactNode }) {
                 </button>
               ) : null}
 
-              {showAccountActions ? (
+              {isGuest === true ? (
+                <button className="btn btn-ghost headerActionBtn" type="button" onClick={() => setAuthOpen(true)}>
+                  <LogIn className="lucide" aria-hidden="true" /> {t("nav.login")}
+                </button>
+              ) : null}
+
+              {isGuest === false ? (
                 <button className="profileChip headerActionBtn" type="button" title={t("nav.profile")} onClick={openProfile}>
                   <span className="avatarCircle">{initials}</span>
                   <span id="profileName">{displayName}</span>
@@ -276,6 +287,8 @@ export default function AppShell({ children }: { children: ReactNode }) {
       </header>
 
       <main className="container">{children}</main>
+
+      <PublicAuthModal open={authOpen} onClose={() => setAuthOpen(false)} />
 
       <footer className="siteFooter">
         <div className="siteFooterInner">

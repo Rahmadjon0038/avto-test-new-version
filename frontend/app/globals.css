@@ -4487,6 +4487,10 @@ a.authTelegramBtn {
 .siteFooterLinks {
   display: inline-flex;
   align-items: center;
+  /* Telefonda havolalar sig'masa keyingi qatorga o'tadi, aks holda sahifa kengayib ketadi. */
+  flex-wrap: wrap;
+  justify-content: center;
+  min-width: 0;
   gap: 10px;
 }
 
@@ -5547,6 +5551,32 @@ a.authTelegramBtn {
   }
   .labelShort {
     display: inline;
+  }
+}
+
+/* Telefonda sarlavha ikki qator: logo va akkaunt tugmalari tepada, tillar pastda. */
+@media (max-width: 520px) {
+  .appNavbar .navbarInner {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: flex-end;
+    gap: 8px;
+  }
+  .appNavbar .brand {
+    margin-right: auto;
+  }
+  .appNavbar .actions,
+  .appNavbar .actionRow {
+    display: contents;
+  }
+  .appNavbar .languageRow {
+    order: 1;
+    flex-basis: 100%;
+    justify-content: center;
+  }
+  .appNavbar .headerLabel,
+  .appNavbar #profileName {
+    display: none;
   }
 }
 

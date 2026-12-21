@@ -1,12 +1,13 @@
 "use client";
 
 import { useEffect, useState } from "react";
-import { useRouter } from "next/navigation";
 import Link from "next/link";
 import { Eye, EyeOff, KeyRound, X } from "lucide-react";
 import toast from "react-hot-toast";
 import { useMutation } from "@tanstack/react-query";
 import { useAuth } from "@/app/auth-provider";
+import { clearUserScopedCaches } from "@/lib/content-db";
+import { clearPersisted } from "@/lib/persisted-cache";
 import { useSiteLanguage } from "@/app/site-language-provider";
 import { jsonOrError } from "@/lib/api-authed";
 import GoogleLoginButton from "./google-login-button";
@@ -44,7 +45,6 @@ export default function PublicAuthModal({
   initialTab?: Tab;
   onClose: () => void;
 }) {
-  const router = useRouter();
   const { setAccessToken, setUser } = useAuth();
   const { t } = useSiteLanguage();
   const [tab, setTab] = useState<Tab>(initialTab);
@@ -69,6 +69,17 @@ export default function PublicAuthModal({
   const close = () => {
     onClose();
   };
+
+  async function finishLogin(data: any) {
+    if (data?.accessToken) setAccessToken(String(data.accessToken));
+    if (data?.user) setUser(data.user);
+    toast.success(t("auth.loginSuccess"));
+    close();
+    // Mehmon profilining keshlari yangi akkauntga o'tib qolmasin, shuning uchun sahifa to'liq qayta yuklanadi.
+    clearPersisted();
+    await clearUserScopedCaches().catch(() => {});
+    window.location.assign(data?.user?.is_admin ? "/admin" : "/app");
+  }
 
   function switchTab(nextTab: Tab) {
     toast.dismiss();
@@ -115,11 +126,7 @@ export default function PublicAuthModal({
         body: JSON.stringify(payload)
       }).then(jsonOrError),
     onSuccess: (data: any) => {
-      if (data?.accessToken) setAccessToken(String(data.accessToken));
-      if (data?.user) setUser(data.user);
-      toast.success(t("auth.loginSuccess"));
-      close();
-      router.push("/app");
+      void finishLogin(data);
     },
     onError: (e: any) => toast.error(e?.message || t("common.error"))
   });
@@ -292,21 +299,13 @@ export default function PublicAuthModal({
           </div>
           <GoogleLoginButton
             onSuccess={(data) => {
-              if (data?.accessToken) setAccessToken(String(data.accessToken));
-              if (data?.user) setUser(data.user);
-              toast.success(t("auth.loginSuccess"));
-              close();
-              router.push("/app");
+              void finishLogin(data);
             }}
           />
           <TelegramLoginButton
             showDivider={false}
             onSuccess={(data) => {
-              if (data?.accessToken) setAccessToken(String(data.accessToken));
-              if (data?.user) setUser(data.user);
-              toast.success(t("auth.loginSuccess"));
-              close();
-              router.push("/app");
+              void finishLogin(data);
             }}
           />
         </div>
