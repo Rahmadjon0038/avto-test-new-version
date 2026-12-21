@@ -6,6 +6,7 @@ import { useCookies } from "react-cookie";
 import { getBrowserLanguage, getTranslation } from "@/lib/site-language";
 import { clearUserScopedCaches } from "@/lib/content-db";
 import { clearPersisted } from "@/lib/persisted-cache";
+import { getDeviceId } from "@/lib/device-id";
 
 type AuthContextValue = {
   accessToken: string | null;
@@ -75,8 +76,14 @@ async function fetchWithTimeout(input: string, init: RequestInit | undefined, ti
     timedOut = true;
     controller.abort();
   }, timeoutMs);
+  const headers = new Headers(init?.headers);
+  const deviceId = getDeviceId();
+  if (deviceId) {
+    headers.set("x-device-id", deviceId);
+    headers.set("x-platform", "web");
+  }
   try {
-    return await fetch(input, { ...init, signal: controller.signal });
+    return await fetch(input, { ...init, headers, signal: controller.signal });
   } catch (error: any) {
     if (timedOut) throw new Error(REQUEST_TIMEOUT_MESSAGE);
     throw error;

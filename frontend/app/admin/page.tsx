@@ -6,6 +6,7 @@ import { Save, ShieldAlert, MessageSquareText, Video } from "lucide-react";
 import toast from "react-hot-toast";
 import { useAuth } from "@/app/auth-provider";
 import { jsonOrError } from "@/lib/api-authed";
+import UserStats from "./ui/user-stats";
 
 type AppConfig = {
   forceUpdate: boolean;
@@ -96,7 +97,9 @@ export default function AdminHomePage() {
 
   return (
     <section className="adminSectionPage">
-      <div className="adminPanelCard card" style={{ marginTop: 0 }}>
+      <UserStats />
+
+      <div className="adminPanelCard card">
         <div className="adminPanelCardHead">
           <div className="adminPanelCardTitle">
             <ShieldAlert className="lucide" aria-hidden="true" /> Ilova yangilanishi

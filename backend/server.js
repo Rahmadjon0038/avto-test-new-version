@@ -15,6 +15,7 @@ try {
 }
 const { createTelegramAuth } = require("./telegram-auth");
 const { registerRoadSignRoutes } = require("./road-signs");
+const { createDeviceStats, readDevice } = require("./device-stats");
 const { DeleteObjectCommand, GetObjectCommand, PutObjectCommand, S3Client } = require("@aws-sdk/client-s3");
 // Rasmlarni siqish va 3 o'lchamga (s/m/l) bo'lish. sharp o'rnatilmagan bo'lsa yuklash eskicha
 // (siqmasdan) ishlashda davom etadi.
@@ -44,7 +45,7 @@ app.use((req, res, next) => {
     res.setHeader("Vary", "Origin");
     res.setHeader(
       "Access-Control-Allow-Headers",
-      "Authorization, Content-Type, X-Topic-Id, X-File-Name, X-Video-Title, X-Video-Description, X-Video-Category, X-Premium-Only, X-Title, X-Video-File-Name, X-Video-Title-I18n, X-Video-Title-Uz-Latn, X-Video-Title-Uz-Cyrl, X-Video-Title-Ru"
+      "Authorization, Content-Type, X-Topic-Id, X-File-Name, X-Video-Title, X-Video-Description, X-Video-Category, X-Premium-Only, X-Title, X-Video-File-Name, X-Video-Title-I18n, X-Video-Title-Uz-Latn, X-Video-Title-Uz-Cyrl, X-Video-Title-Ru, X-Device-Id, X-Platform"
     );
     res.setHeader("Access-Control-Allow-Methods", "GET,POST,PATCH,PUT,DELETE,OPTIONS");
     res.setHeader("Access-Control-Max-Age", "86400");
@@ -52,6 +53,9 @@ app.use((req, res, next) => {
   if (req.method === "OPTIONS") return res.sendStatus(204);
   next();
 });
+
+// Qurilmalar statistikasi (device-stats.js). `dbApi` pastroqda yaratilgani uchun chaqiruv so'rov kelganda bajariladi.
+app.use((req, res, next) => deviceStats.middleware(req, res, next));
 
 // Savol izohlari sozlama orqali o'chirilgan bo'lsa, admin bo'lmagan so'rovlarga
 // yuborilayotgan javoblardan "explanation" maydonini olib tashlaymiz (i18n ichidagi
@@ -75,6 +79,7 @@ app.use(async (req, res, next) => {
 });
 
 const dbApi = openDb();
+const deviceStats = createDeviceStats(dbApi);
 
 // --- Xotira keshi ---------------------------------------------------------------------------
 // Mavzu/bilet/test ma'lumotlari kamdan-kam o'zgaradi, lekin har bir so'rovda bazadan qayta
@@ -4548,16 +4553,18 @@ async function handleGuestLogin(req, res) {
     // Token bilan qayta chaqirilsa yangi profil yaratmaymiz. Har bir yangi qurilma/brauzer
     // o'z yashirin profiliga ega bo'ladi va test natijalari shu profilga bog'lanadi.
     const current = await getUserFromAccess(req);
-    const user =
-      current ||
-      (await dbApi.get(
+    const createGuest = () =>
+      dbApi.get(
         `
           INSERT INTO users (full_name, phone, email, password_hash)
           VALUES (?, NULL, NULL, NULL)
           RETURNING *
         `,
         ["Topshirdi foydalanuvchisi"]
-      ));
+      );
+    // Qurilma ID si bo'lsa, o'sha qurilmaning oldingi mehmon profili qayta ishlatiladi.
+    const device = readDevice(req);
+    const user = current || (device ? await deviceStats.findOrCreateGuest(device, createGuest) : await createGuest());
     await respondWithAuthUser(req, res, user);
   } catch (error) {
     res.status(500).json({ error: error?.message || "Ilovani ochib bo'lmadi" });
@@ -6756,6 +6763,16 @@ app.post("/api/webhooks/bunny-stream", async (req, res) => {
   }
 });
 
+app.get("/api/admin/stats", async (req, res) => {
+  const user = await getAdminFromAccess(req);
+  if (!user) return res.status(403).json({ error: ADMIN_ACCESS_DENIED_MESSAGE });
+  try {
+    res.json({ ok: true, stats: await deviceStats.summary() });
+  } catch (error) {
+    res.status(500).json({ error: error?.message || "Statistika yuklanmadi" });
+  }
+});
+
 app.get("/api/admin/users", async (req, res) => {
   const user = await getAdminFromAccess(req);
   if (!user) return res.status(403).json({ error: ADMIN_ACCESS_DENIED_MESSAGE });
@@ -7343,6 +7360,7 @@ async function migrateTicketData() {
 async function start() {
   await initDb(dbApi);
   await telegramAuth.ensureTables();
+  await deviceStats.ensureTables();
   await migrateTicketData();
   await seedTopicsIfEmpty();
   await seedCustomTestsIfEmpty();
