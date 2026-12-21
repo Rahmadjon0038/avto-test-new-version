@@ -18,3 +18,7 @@ avto-test-mobil/
 
 # Lokal ishga tushirish (frontend -> lokal backend)
 frontend/.env.development.local
+
+# Database dumps contain user data and must never be committed
+*.backup
+*.dump
