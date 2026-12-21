@@ -83,6 +83,7 @@ override_from_alt_env SMTP_SECURE
 override_from_alt_env SMTP_USER
 override_from_alt_env SMTP_PASS
 override_from_alt_env SMTP_FROM
+override_from_alt_env ADMIN_PASSWORD
 
 secret_value="$(get_env AUTH_JWT_SECRET)"
 if [ -z "$secret_value" ] || [ "$secret_value" = "change-this-to-random-string" ]; then
@@ -95,6 +96,11 @@ if [ -z "$session_secret" ] || [ "$session_secret" = "change-this-to-random-stri
   set_env SESSION_SECRET "$secret_value"
 else
   set_env SESSION_SECRET "$session_secret"
+fi
+
+admin_password="$(get_env ADMIN_PASSWORD)"
+if [ "${#admin_password}" -lt 10 ]; then
+  echo "DIQQAT: ADMIN_PASSWORD yo'q yoki 10 belgidan qisqa. .env fayliga qo'shing, aks holda admin paroli o'zgarmaydi."
 fi
 
 if ! command -v docker >/dev/null 2>&1; then

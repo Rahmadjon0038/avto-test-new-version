@@ -3,9 +3,49 @@ const bcrypt = require("bcryptjs");
 
 const DEFAULT_ADMIN = {
   full_name: "Admin",
-  phone: "+998901234567",
-  password: "Admin123"
+  phone: "+998901234567"
 };
+const MIN_ADMIN_PASSWORD_LENGTH = 10;
+// The former built-in default; warn while the admin account still uses it.
+const OLD_DEFAULT_PASSWORD = "Admin123";
+
+// The admin password comes only from the ADMIN_PASSWORD env variable. Without it an
+// existing admin account is left untouched and no new one is created.
+async function ensureAdmin(dbApi, env = process.env) {
+  const password = String(env.ADMIN_PASSWORD || "").trim();
+  const admin = await dbApi.get("SELECT id, password_hash, is_admin FROM users WHERE phone = ?", [DEFAULT_ADMIN.phone]);
+  const hash = String(admin?.password_hash || "");
+
+  if (password.length < MIN_ADMIN_PASSWORD_LENGTH) {
+    if (password) {
+      console.warn(`[admin] ADMIN_PASSWORD rejected: use at least ${MIN_ADMIN_PASSWORD_LENGTH} characters`);
+    }
+    if (!admin) {
+      console.warn("[admin] no admin account: set ADMIN_PASSWORD and restart");
+    } else if (hash && (await bcrypt.compare(OLD_DEFAULT_PASSWORD, hash))) {
+      console.warn("[admin] SECURITY: admin still has the old public password. Set ADMIN_PASSWORD and restart.");
+    }
+    return;
+  }
+
+  if (admin?.is_admin && hash && (await bcrypt.compare(password, hash))) return;
+
+  await dbApi.run(
+    `
+      INSERT INTO users (full_name, phone, password_hash, is_admin)
+      VALUES (?, ?, ?, TRUE)
+      ON CONFLICT (phone) DO UPDATE SET
+        password_hash = EXCLUDED.password_hash,
+        is_admin = TRUE,
+        password_reset_required = FALSE,
+        must_change_password = FALSE
+    `,
+    [DEFAULT_ADMIN.full_name, DEFAULT_ADMIN.phone, await bcrypt.hash(password, 10)]
+  );
+  // Sign out everyone who used the previous password.
+  if (admin) await dbApi.run("UPDATE refresh_tokens SET revoked = TRUE WHERE user_id = ?", [admin.id]);
+  console.log(`[admin] admin password set from ADMIN_PASSWORD (phone: ${DEFAULT_ADMIN.phone})`);
+}
 
 function toPgSql(sql) {
   // Convert sqlite-style "?" placeholders to Postgres "$1..$n" placeholders.
@@ -410,18 +450,7 @@ async function initDb(dbApi) {
     );
   `);
 
-  const passwordHash = await bcrypt.hash(DEFAULT_ADMIN.password, 10);
-  await dbApi.run(
-    `
-      INSERT INTO users (full_name, phone, password_hash, is_admin)
-      VALUES (?, ?, ?, TRUE)
-      ON CONFLICT (phone) DO UPDATE SET
-        full_name = EXCLUDED.full_name,
-        password_hash = EXCLUDED.password_hash,
-        is_admin = TRUE
-    `,
-    [DEFAULT_ADMIN.full_name, DEFAULT_ADMIN.phone, passwordHash]
-  );
+  await ensureAdmin(dbApi);
 
   await dbApi.run(
     `
@@ -430,8 +459,6 @@ async function initDb(dbApi) {
       ON CONFLICT (id) DO NOTHING
     `
   );
-
-  console.log(`[admin] default admin ready -> phone: ${DEFAULT_ADMIN.phone}, password: ${DEFAULT_ADMIN.password}`);
 }
 
 module.exports = { openDb, initDb };

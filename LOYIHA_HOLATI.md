@@ -120,7 +120,8 @@ cd backend && PORT=4100 AUTH_JWT_SECRET=localtest-secret ALLOWED_ORIGINS=http://
 cd frontend && AUTH_JWT_SECRET=localtest-secret BACKEND_URL=http://localhost:4100 NEXT_PUBLIC_BACKEND_URL=http://localhost:4100 npx next dev -p 3200
 ```
 
-Backend sinov admin loginini ishga tushganda terminalga chiqaradi. Yo'l belgilari va R2 rasmlari
+Admin paroli `ADMIN_PASSWORD` env o'zgaruvchisidan olinadi (kamida 10 belgi); lokal sinovda backend
+buyrug'iga shuni qo'shing. Admin telefoni `backend/db.js` da. Yo'l belgilari va R2 rasmlari
 uchun R2 kalitlari kerak bo'ladi. TypeScript tekshiruvi (`frontend/` ichida):
 `npx tsc --noEmit -p . --ignoreDeprecations 6.0`
 
