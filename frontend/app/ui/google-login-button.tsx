@@ -27,6 +27,7 @@ declare global {
               shape: "pill";
               text: "continue_with";
               width: number;
+              locale: string;
             }
           ): void;
         };
@@ -70,7 +71,10 @@ function loadGoogleIdentity(): Promise<void> {
 }
 
 export default function GoogleLoginButton({ onSuccess }: { onSuccess: (data: any) => void }) {
-  const { t } = useSiteLanguage();
+  const { t, language } = useSiteLanguage();
+  // Tugma yozuvi brauzer tilida emas, saytda tanlangan tilda chiqsin.
+  const localeRef = useRef("uz");
+  localeRef.current = language === "ru" ? "ru" : "uz";
   const hostRef = useRef<HTMLDivElement>(null);
   const onSuccessRef = useRef(onSuccess);
   const busyRef = useRef(false);
@@ -121,7 +125,8 @@ export default function GoogleLoginButton({ onSuccess }: { onSuccess: (data: any
             size: "large",
             shape: "pill",
             text: "continue_with",
-            width
+            width,
+            locale: localeRef.current
           });
         };
 

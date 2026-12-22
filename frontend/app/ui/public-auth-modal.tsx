@@ -2,7 +2,7 @@
 
 import { useEffect, useState } from "react";
 import Link from "next/link";
-import { Eye, EyeOff, KeyRound, X } from "lucide-react";
+import { ArrowLeft, Eye, EyeOff, KeyRound, Phone, UserRound, X } from "lucide-react";
 import toast from "react-hot-toast";
 import { useMutation, useQuery } from "@tanstack/react-query";
 import { useAuth } from "@/app/auth-provider";
@@ -14,7 +14,8 @@ import GoogleLoginButton from "./google-login-button";
 import TelegramLoginButton from "./telegram-login-button";
 import PasswordResetForm from "./password-reset-form";
 
-type Tab = "register" | "login";
+// Ilovadagi tartib: avval kirish usullari, keyin (tanlansa) telefon formasi, yangi raqam bo'lsa ism.
+type View = "methods" | "phone" | "name";
 
 function formatUzLocalPhone(value: string) {
   const digits = normalizeUzLocalDigits(value);
@@ -38,28 +39,15 @@ function normalizeUzLocalDigits(value: string) {
   return local.slice(0, 9);
 }
 
-export default function PublicAuthModal({
-  open,
-  initialTab = "login",
-  onClose
-}: {
-  open: boolean;
-  initialTab?: Tab;
-  onClose: () => void;
-}) {
+export default function PublicAuthModal({ open, onClose }: { open: boolean; onClose: () => void }) {
   const { setAccessToken, setUser } = useAuth();
   const { t } = useSiteLanguage();
-  const [tab, setTab] = useState<Tab>(initialTab);
-  const [phoneRegisterLocal, setPhoneRegisterLocal] = useState("");
-  const [passwordRegister, setPasswordRegister] = useState("");
-  const [phoneLoginLocal, setPhoneLoginLocal] = useState("");
-  const [passwordLogin, setPasswordLogin] = useState("");
+  const [view, setView] = useState<View>("methods");
+  const [phoneLocal, setPhoneLocal] = useState("");
+  const [password, setPassword] = useState("");
+  const [fullName, setFullName] = useState("");
   const [showPass, setShowPass] = useState(false);
-
-  useEffect(() => {
-    if (!open) return;
-    setTab(initialTab);
-  }, [initialTab, open]);
+  const [telegramWaiting, setTelegramWaiting] = useState(false);
 
   useEffect(() => {
     document.body.style.overflow = open ? "hidden" : "";
@@ -79,8 +67,14 @@ export default function PublicAuthModal({
   });
   const [resetMode, setResetMode] = useState(false);
 
+  // Oyna qayta ochilganda yana usullar ro'yxatidan boshlanadi.
   useEffect(() => {
-    if (!open) setResetMode(false);
+    if (open) return;
+    setResetMode(false);
+    setView("methods");
+    setTelegramWaiting(false);
+    setPassword("");
+    setFullName("");
   }, [open]);
 
   const close = () => {
@@ -98,52 +92,45 @@ export default function PublicAuthModal({
     window.location.assign(data?.user?.is_admin ? "/admin" : "/app");
   }
 
-  function switchTab(nextTab: Tab) {
-    toast.dismiss();
-    setTab(nextTab);
+  async function postAuth(url: string, payload: Record<string, string>) {
+    const res = await fetch(url, {
+      method: "POST",
+      headers: { "Content-Type": "application/json" },
+      body: JSON.stringify(payload)
+    });
+    const data = await res.json().catch(() => ({}));
+    return { ok: res.ok, status: res.status, data };
   }
 
-  const registerMutation = useMutation({
-    mutationFn: (payload: { phone: string; password: string }) =>
-      fetch("/api/auth/register", {
-        method: "POST",
-        headers: { "Content-Type": "application/json" },
-        body: JSON.stringify(payload)
-      }).then(jsonOrError),
-    onSuccess: (_data: any, variables) => {
-      const localPhone = String(variables.phone || "").replace(/\D/g, "").slice(-9);
-      setPhoneRegisterLocal(localPhone);
-      setPhoneLoginLocal(localPhone);
-      setPasswordRegister("");
-      setPasswordLogin("");
-      setTab("login");
-      toast.success(t("auth.registerSuccess"));
-    },
-    onError: (e: any, variables) => {
-      const message = String(e?.message || "Xatolik");
-      if (message.toLowerCase().includes("allaqachon")) {
-        const localPhone = String(variables.phone || "").replace(/\D/g, "").slice(-9);
-        setPhoneRegisterLocal(localPhone);
-        setPhoneLoginLocal(localPhone);
-        setPasswordRegister("");
-        setPasswordLogin("");
-        setTab("login");
-        toast.error(t("auth.alreadyRegistered"));
-        return;
-      }
-      toast.error(message);
-    }
-  });
+  const fullPhone = () => `+998${normalizeUzLocalDigits(phoneLocal)}`;
 
   const loginMutation = useMutation({
-    mutationFn: (payload: { phone: string; password: string }) =>
-      fetch("/api/auth/login", {
-        method: "POST",
-        headers: { "Content-Type": "application/json" },
-        body: JSON.stringify(payload)
-      }).then(jsonOrError),
-    onSuccess: (data: any) => {
-      void finishLogin(data);
+    mutationFn: () => postAuth("/api/auth/login", { phone: fullPhone(), password }),
+    onSuccess: ({ ok, status, data }) => {
+      if (ok) return void finishLogin(data);
+      const message = String(data?.error || "");
+      // Server ikki holatni ajratadi: "Oldin ro'yxatdan o'ting" - bu raqamda parolli hisob yo'q.
+      if (status === 401 && message.startsWith("Oldin ro")) {
+        if (password.length < 6) return void toast.error(t("auth.passwordTooShort"));
+        setView("name");
+        return;
+      }
+      toast.error(status === 401 ? t("auth.wrongPassword") : message || t("common.error"));
+    },
+    onError: (e: any) => toast.error(e?.message || t("common.error"))
+  });
+
+  const registerMutation = useMutation({
+    mutationFn: () => postAuth("/api/auth/register", { phone: fullPhone(), password, fullName: fullName.trim() }),
+    onSuccess: ({ ok, status, data }) => {
+      if (ok) return void finishLogin(data);
+      // Raqam bor, lekin paroli yo'q: Telegram, Apple yoki Google orqali ochilgan.
+      if (status === 409) {
+        setView("methods");
+        toast.error(t("auth.useTelegram"));
+        return;
+      }
+      toast.error(data?.error || t("common.error"));
     },
     onError: (e: any) => toast.error(e?.message || t("common.error"))
   });
@@ -154,45 +141,51 @@ export default function PublicAuthModal({
   }
 
   function openForgotTelegram() {
-    const phoneDigits = normalizeUzLocalDigits(phoneLoginLocal);
+    const phoneDigits = normalizeUzLocalDigits(phoneLocal);
     const phone = phoneDigits.length === 9 ? `+998${phoneDigits}` : "";
     const text = `Salom, men Topshirdi ilovasida parolimni unutdim. Telefon raqamim: ${phone}`;
     const adminUsername = String("Rahmadjonn").replace(/^@/, "");
     window.open(`https://t.me/${encodeURIComponent(adminUsername)}?text=${encodeURIComponent(text)}`, "_blank", "noopener,noreferrer");
   }
 
-  function onRegister(e: React.FormEvent) {
-    e.preventDefault();
-    const form = e.currentTarget as HTMLFormElement;
-    const formData = new FormData(form);
-    const rawPhone = String(formData.get("phone") || phoneRegisterLocal);
-    const rawPassword = String(formData.get("password") || passwordRegister);
-    const phoneDigits = normalizeUzLocalDigits(rawPhone);
-
-    if (phoneDigits.length !== 9) return toast.error(t("auth.phoneFormatInvalid"));
-    if (rawPassword.length < 6) return toast.error(t("auth.passwordTooShort"));
-
-    registerMutation.mutate({
-      phone: `+998${phoneDigits}`,
-      password: rawPassword
-    });
-  }
-
   function onLogin(e: React.FormEvent) {
     e.preventDefault();
-    const form = e.currentTarget as HTMLFormElement;
-    const formData = new FormData(form);
-    const rawPhone = String(formData.get("phone") || phoneLoginLocal);
-    const rawPassword = String(formData.get("password") || passwordLogin);
-    const phoneDigits = normalizeUzLocalDigits(rawPhone);
+    if (normalizeUzLocalDigits(phoneLocal).length !== 9) return toast.error(t("auth.phoneFormatInvalid"));
+    if (!password) return toast.error(t("auth.passwordRequired"));
+    loginMutation.mutate();
+  }
 
-    if (phoneDigits.length !== 9) return toast.error(t("auth.phoneFormatInvalid"));
-    if (!rawPassword) return toast.error(t("auth.passwordRequired"));
-
-    loginMutation.mutate({ phone: `+998${phoneDigits}`, password: rawPassword });
+  function onCreate(e: React.FormEvent) {
+    e.preventDefault();
+    registerMutation.mutate();
   }
 
   if (!open) return null;
+
+  const title = resetMode
+    ? t("auth.forgotTitle")
+    : view === "phone"
+      ? t("auth.phoneMethod")
+      : view === "name"
+        ? t("auth.newTitle")
+        : t("auth.loginTitle");
+
+  const terms = (
+    <p className="authPrivacyNote">
+      {t("auth.termsA")}
+      <Link href="/privacy" className="authPrivacyLink">
+        {t("auth.termsLink")}
+      </Link>
+      {t("auth.termsB")}
+    </p>
+  );
+
+  const backButton = (target: View) => (
+    <button className="btn btn-ghost authResetBack" type="button" onClick={() => setView(target)}>
+      <ArrowLeft className="lucide" aria-hidden="true" />
+      {t("auth.backButton")}
+    </button>
+  );
 
   return (
     <div className="authModalOverlay" role="presentation" onClick={close}>
@@ -200,7 +193,7 @@ export default function PublicAuthModal({
         <div className="authModalHeader">
           <div className="authModalTitleWrap">
             <div className="authModalTitle" id="auth-modal-title">
-              {resetMode ? t("auth.forgotTitle") : tab === "login" ? t("auth.loginTitle") : t("auth.registerTitle")}
+              {title}
             </div>
           </div>
           <button className="btn btn-ghost" type="button" onClick={close} aria-label={t("common.close")}>
@@ -214,131 +207,106 @@ export default function PublicAuthModal({
             onBack={() => setResetMode(false)}
             onContactAdmin={openForgotTelegram}
           />
-        ) : (
+        ) : view === "methods" ? (
           <>
-            <div className="authTabs" role="tablist" aria-label="Auth tabs">
-              <button type="button" className={`authTab ${tab === "login" ? "active" : ""}`} onClick={() => switchTab("login")} aria-pressed={tab === "login"}>
-                {t("auth.loginTitle")}
-              </button>
-              <button type="button" className={`authTab ${tab === "register" ? "active" : ""}`} onClick={() => switchTab("register")} aria-pressed={tab === "register"}>
-                {t("auth.registerTitle")}
-              </button>
-            </div>
-
-            {tab === "login" ? <p className="authLoginHint">{t("auth.loginRegisterHint")}</p> : null}
-
-            {tab === "register" ? (
-              <form className="formGrid authForm" onSubmit={onRegister}>
-                <div>
-                  <div className="fieldLabel">{t("auth.phone")}</div>
-                  <div className="inputGroup authInputGroup inputPhone noRight">
-                    <span className="inputAddon inputAddonText">+998</span>
-                    <input
-                      name="phone"
-                      className="input inputField"
-                      placeholder="90-123-45-67"
-                      autoComplete="tel"
-                      inputMode="tel"
-                      value={formatUzLocalPhone(phoneRegisterLocal)}
-                      onChange={(e) => setPhoneRegisterLocal(normalizeUzLocalDigits(e.target.value))}
-                    />
-                  </div>
-                </div>
-
-                <div>
-                  <div className="fieldLabel">{t("auth.password")}</div>
-                  <div className="inputGroup authInputGroup">
-                    <span className="inputAddon">
-                      <KeyRound className="lucide" aria-hidden="true" />
-                    </span>
-                    <input
-                      name="password"
-                      className="input inputField"
-                      type={showPass ? "text" : "password"}
-                      placeholder={t("auth.passwordTooShort")}
-                      autoComplete="new-password"
-                      value={passwordRegister}
-                      onChange={(e) => setPasswordRegister(e.target.value)}
-                    />
-                    <button className="inputIconBtn" type="button" onClick={() => setShowPass((v) => !v)} aria-label={showPass ? t("profile.hidePassword") : t("profile.showPassword")}>
-                      {showPass ? <EyeOff className="lucide" aria-hidden="true" /> : <Eye className="lucide" aria-hidden="true" />}
-                    </button>
-                  </div>
-                </div>
-                <button className="btn btn-primary authSubmitBtn" type="submit" disabled={registerMutation.isPending}>
-                  {t("auth.registerTitle")}
-                </button>
-                <p className="authPrivacyNote">
-                  {t("auth.registerAgreementPrefix")}
-                  <Link href="/privacy" className="authPrivacyLink">
-                    {t("footer.privacy")}
-                  </Link>{" "}
-                  {t("auth.registerAgreementSuffix")}
-                </p>
-              </form>
-            ) : (
-              <form className="formGrid authForm" onSubmit={onLogin}>
-                <div>
-                  <div className="fieldLabel">{t("auth.phone")}</div>
-                  <div className="inputGroup authInputGroup inputPhone noRight">
-                    <span className="inputAddon inputAddonText">+998</span>
-                    <input
-                      name="phone"
-                      className="input inputField"
-                      placeholder="91-234-56-78"
-                      autoComplete="tel"
-                      inputMode="tel"
-                      value={formatUzLocalPhone(phoneLoginLocal)}
-                      onChange={(e) => setPhoneLoginLocal(normalizeUzLocalDigits(e.target.value))}
-                    />
-                  </div>
-                </div>
-
-                <div>
-                  <div className="fieldLabel">{t("auth.password")}</div>
-                  <div className="inputGroup authInputGroup">
-                    <span className="inputAddon">
-                      <KeyRound className="lucide" aria-hidden="true" />
-                    </span>
-                    <input
-                      name="password"
-                      className="input inputField"
-                      type={showPass ? "text" : "password"}
-                      placeholder={t("auth.password")}
-                      autoComplete="current-password"
-                      value={passwordLogin}
-                      onChange={(e) => setPasswordLogin(e.target.value)}
-                    />
-                    <button className="inputIconBtn" type="button" onClick={() => setShowPass((v) => !v)} aria-label={showPass ? t("profile.hidePassword") : t("profile.showPassword")}>
-                      {showPass ? <EyeOff className="lucide" aria-hidden="true" /> : <Eye className="lucide" aria-hidden="true" />}
-                    </button>
-                  </div>
-                </div>
-                <button className="btn btn-primary authSubmitBtn" type="submit" disabled={loginMutation.isPending}>
-                  {t("auth.loginButton")}
-                </button>
-                <button className="authForgotBtn" type="button" onClick={openForgotPassword}>
-                  {t("auth.forgotPassword")}
-                </button>
-              </form>
-            )}
-
-            <div className="authSocialBlock">
-              <div className="authDivider">
-                <span>{t("auth.orSocial")}</span>
-              </div>
-              <GoogleLoginButton
-                onSuccess={(data) => {
-                  void finishLogin(data);
-                }}
-              />
+            <div className="authSocialBlock authMethods">
               <TelegramLoginButton
                 showDivider={false}
+                badge={t("auth.telegramFastest")}
+                onWaitingChange={setTelegramWaiting}
                 onSuccess={(data) => {
                   void finishLogin(data);
                 }}
               />
+              {/* Telegram tasdig'i kutilayotganda boshqa usullar yashiriladi. */}
+              {telegramWaiting ? null : (
+                <>
+                  <GoogleLoginButton
+                    onSuccess={(data) => {
+                      void finishLogin(data);
+                    }}
+                  />
+                  <div className="authDivider">
+                    <span>{t("auth.orSocial")}</span>
+                  </div>
+                  <button className="authPhoneBtn" type="button" onClick={() => setView("phone")}>
+                    <Phone className="lucide" aria-hidden="true" />
+                    {t("auth.phoneMethod")}
+                  </button>
+                </>
+              )}
             </div>
+            {terms}
+          </>
+        ) : view === "phone" ? (
+          <>
+            <form className="formGrid authForm" onSubmit={onLogin}>
+              <div>
+                <div className="fieldLabel">{t("auth.phone")}</div>
+                <div className="inputGroup authInputGroup inputPhone noRight">
+                  <span className="inputAddon inputAddonText">+998</span>
+                  <input
+                    name="phone"
+                    className="input inputField"
+                    placeholder="91-234-56-78"
+                    autoComplete="tel"
+                    inputMode="tel"
+                    autoFocus
+                    value={formatUzLocalPhone(phoneLocal)}
+                    onChange={(e) => setPhoneLocal(normalizeUzLocalDigits(e.target.value))}
+                  />
+                </div>
+              </div>
+
+              <div>
+                <div className="fieldLabel">{t("auth.password")}</div>
+                <div className="inputGroup authInputGroup">
+                  <span className="inputAddon">
+                    <KeyRound className="lucide" aria-hidden="true" />
+                  </span>
+                  <input
+                    name="password"
+                    className="input inputField"
+                    type={showPass ? "text" : "password"}
+                    placeholder={t("auth.password")}
+                    autoComplete="current-password"
+                    value={password}
+                    onChange={(e) => setPassword(e.target.value)}
+                  />
+                  <button className="inputIconBtn" type="button" onClick={() => setShowPass((v) => !v)} aria-label={showPass ? t("profile.hidePassword") : t("profile.showPassword")}>
+                    {showPass ? <EyeOff className="lucide" aria-hidden="true" /> : <Eye className="lucide" aria-hidden="true" />}
+                  </button>
+                </div>
+              </div>
+              <button className="authForgotBtn" type="button" onClick={openForgotPassword}>
+                {t("auth.forgotPassword")}
+              </button>
+              <button className="btn btn-primary authSubmitBtn" type="submit" disabled={loginMutation.isPending}>
+                {t("auth.continueButton")}
+              </button>
+            </form>
+            {backButton("methods")}
+            {terms}
+          </>
+        ) : (
+          <>
+            <p className="authLoginHint">{t("auth.newBody")}</p>
+            <form className="formGrid authForm" onSubmit={onCreate}>
+              <div>
+                <div className="fieldLabel">{t("auth.nameLabel")}</div>
+                <div className="inputGroup authInputGroup">
+                  <span className="inputAddon">
+                    <UserRound className="lucide" aria-hidden="true" />
+                  </span>
+                  <input name="fullName" className="input inputField" autoComplete="name" autoFocus value={fullName} onChange={(e) => setFullName(e.target.value)} />
+                </div>
+              </div>
+              <button className="btn btn-primary authSubmitBtn" type="submit" disabled={registerMutation.isPending}>
+                {t("auth.createButton")}
+              </button>
+            </form>
+            {backButton("phone")}
+            {terms}
           </>
         )}
       </div>

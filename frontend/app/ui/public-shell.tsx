@@ -13,12 +13,10 @@ export default function PublicShell({ children }: { children: ReactNode }) {
   const pathname = usePathname();
   const searchParams = useSearchParams();
   const [authOpen, setAuthOpen] = useState(false);
-  const [authTab, setAuthTab] = useState<"login" | "register">("login");
 
   useEffect(() => {
     const auth = searchParams.get("auth");
     if (auth === "login" || auth === "register") {
-      setAuthTab(auth);
       setAuthOpen(true);
       return;
     }
@@ -26,7 +24,6 @@ export default function PublicShell({ children }: { children: ReactNode }) {
   }, [searchParams]);
 
   function openAuth(nextTab: "login" | "register" = "login") {
-    setAuthTab(nextTab);
     setAuthOpen(true);
     const url = new URL(window.location.href);
     url.searchParams.set("auth", nextTab);
@@ -95,7 +92,7 @@ export default function PublicShell({ children }: { children: ReactNode }) {
         </div>
       </footer>
 
-      <PublicAuthModal open={authOpen} initialTab={authTab} onClose={closeAuth} />
+      <PublicAuthModal open={authOpen} onClose={closeAuth} />
     </>
   );
 }

@@ -1,7 +1,7 @@
 "use client";
 
 import { useEffect, useRef, useState } from "react";
-import { Loader2, Send } from "lucide-react";
+import { Loader2, Send, Zap } from "lucide-react";
 import toast from "react-hot-toast";
 import { useSiteLanguage } from "@/app/site-language-provider";
 import { jsonOrError } from "@/lib/api-authed";
@@ -30,10 +30,15 @@ function loadConfig(): Promise<TelegramConfig> {
 // sayt esa natijani `state` bo'yicha so'rab (polling) kirishni yakunlaydi.
 export default function TelegramLoginButton({
   onSuccess,
-  showDivider = true
+  showDivider = true,
+  badge,
+  onWaitingChange
 }: {
   onSuccess: (data: any) => void;
   showDivider?: boolean;
+  /** Tugma ustidagi kichik belgi, masalan "Eng tez usul". */
+  badge?: string;
+  onWaitingChange?: (waiting: boolean) => void;
 }) {
   const { t } = useSiteLanguage();
   const [config, setConfig] = useState<TelegramConfig | null>(null);
@@ -45,6 +50,10 @@ export default function TelegramLoginButton({
   const inFlightRef = useRef(false);
   const onSuccessRef = useRef(onSuccess);
   onSuccessRef.current = onSuccess;
+
+  useEffect(() => {
+    onWaitingChange?.(openUrl !== null);
+  }, [openUrl, onWaitingChange]);
 
   useEffect(() => {
     let alive = true;
@@ -156,10 +165,18 @@ export default function TelegramLoginButton({
           </button>
         </div>
       ) : (
-        <button className="authTelegramBtn" type="button" onClick={() => void start()} disabled={busy}>
-          <Send className="lucide" aria-hidden="true" />
-          {t("auth.telegramLogin")}
-        </button>
+        <div className="authTelegramPrimary">
+          <button className="authTelegramBtn" type="button" onClick={() => void start()} disabled={busy}>
+            <Send className="lucide" aria-hidden="true" />
+            {t("auth.telegramLogin")}
+          </button>
+          {badge ? (
+            <span className="authFastestBadge">
+              <Zap aria-hidden="true" />
+              {badge}
+            </span>
+          ) : null}
+        </div>
       )}
     </div>
   );
