@@ -42,10 +42,6 @@ const MISTAKES_PAGE_SIZE = 20;
 
 const FALLBACK_IMAGE = "/default.png";
 
-function optionLetter(index: number) {
-  return String.fromCharCode(65 + index);
-}
-
 function mistakeLabel(question: MistakeQuestion, index: number, t: (key: string) => string) {
   const kindLabel =
     question.kind === "ticket"
@@ -270,7 +266,7 @@ export default function MistakesPage() {
     enabled: tab === "practice" && Boolean(currentQuestion) && !currentAnswered && !finishOpen,
     currentIndex: idx,
     optionCount: currentQuestion?.options.length || 0,
-    mode: "alpha",
+    mode: "function",
     onSelect: (optionIndex) => selectOption(optionIndex, () => answerCurrent(optionIndex)),
     scrollTargetRef: questionCardRef
   });
@@ -455,7 +451,7 @@ export default function MistakesPage() {
                               disabled={hasAnswered}
                               onClick={() => selectOption(optionIndex, () => answerCurrent(optionIndex))}
                             >
-                              <span className="optionKey">{optionLetter(optionIndex)}</span>
+                              <span className="optionKey">F{optionIndex + 1}</span>
                               <span className="optionText">{option}</span>
                             </button>
                           );

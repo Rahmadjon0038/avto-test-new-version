@@ -190,7 +190,7 @@ const translations: Record<LanguageCode, TranslationTree> = {
       quizCorrect: "To‘g‘ri!",
       quizWrong: "Noto‘g‘ri",
       quizYourAnswer: "Sizning javobingiz",
-      quizKeysHint: "1–4 tugmalari bilan javob bering, Enter — keyingi",
+      quizKeysHint: "F1–F4 tugmalari bilan javob bering, Enter — keyingi",
       gridLabel: "Ustunlar",
       showNames: "Nomlarni ko‘rsatish",
       hideNames: "Nomlarni yashirish"
@@ -604,7 +604,7 @@ const translations: Record<LanguageCode, TranslationTree> = {
       quizCorrect: "Тўғри!",
       quizWrong: "Нотўғри",
       quizYourAnswer: "Сизнинг жавобингиз",
-      quizKeysHint: "1–4 тугмалари билан жавоб беринг, Enter — кейинги",
+      quizKeysHint: "F1–F4 тугмалари билан жавоб беринг, Enter — кейинги",
       gridLabel: "Устунлар",
       showNames: "Номларни кўрсатиш",
       hideNames: "Номларни яшириш"
@@ -1014,7 +1014,7 @@ const translations: Record<LanguageCode, TranslationTree> = {
       quizCorrect: "Правильно!",
       quizWrong: "Неправильно",
       quizYourAnswer: "Ваш ответ",
-      quizKeysHint: "Отвечайте клавишами 1–4, Enter — далее",
+      quizKeysHint: "Отвечайте клавишами F1–F4, Enter — далее",
       gridLabel: "Колонки",
       showNames: "Показать названия",
       hideNames: "Скрыть названия"

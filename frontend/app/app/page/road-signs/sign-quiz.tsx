@@ -106,7 +106,8 @@ export default function SignQuiz({ signs, groups, t }: { signs: QuizSign[]; grou
     const onKey = (event: KeyboardEvent) => {
       const target = event.target as HTMLElement | null;
       if (target && ["INPUT", "TEXTAREA", "SELECT"].includes(target.tagName)) return;
-      const n = Number(event.key);
+      // F1–F4 ham, oddiy raqamlar ham ishlaydi.
+      const n = Number(event.key.replace(/^F(?=\d$)/i, ""));
       if (n >= 1 && n <= current.options.length) {
         event.preventDefault();
         choose(current.options[n - 1].id);
@@ -243,7 +244,7 @@ export default function SignQuiz({ signs, groups, t }: { signs: QuizSign[]; grou
               const state = !answered ? "" : option.id === question.sign.id ? "correct" : option.id === chosen ? "wrong" : "dim";
               return (
                 <button key={option.id} type="button" className={`signQuizOption ${state}`} onClick={() => choose(option.id)} disabled={answered}>
-                  <span className="signQuizKey">{i + 1}</span>
+                  <span className="signQuizKey">F{i + 1}</span>
                   <span>{option.name}</span>
                 </button>
               );
@@ -259,7 +260,7 @@ export default function SignQuiz({ signs, groups, t }: { signs: QuizSign[]; grou
               const state = !answered ? "" : option.id === question.sign.id ? "correct" : option.id === chosen ? "wrong" : "dim";
               return (
                 <button key={option.id} type="button" className={`signQuizImageOption ${state}`} onClick={() => choose(option.id)} disabled={answered}>
-                  <span className="signQuizKey">{i + 1}</span>
+                  <span className="signQuizKey">F{i + 1}</span>
                   <SignPicture sign={option} sizes="(max-width: 600px) 40vw, 160px" />
                   {answered ? <span className="signQuizImageCaption">{option.code}</span> : null}
                 </button>

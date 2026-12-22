@@ -272,7 +272,7 @@ export default function AnswersPage() {
                 const correct = optionIndex === question.correctIndex;
                 return (
                   <div key={`${question.id}-${optionIndex}`} className={`option ${correct ? "correct" : ""}`}>
-                    <div className="optionKey">{String.fromCharCode(65 + optionIndex)}</div>
+                    <div className="optionKey">F{optionIndex + 1}</div>
                     <div className="optionText">{option}</div>
                   </div>
                 );
