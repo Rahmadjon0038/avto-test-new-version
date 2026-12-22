@@ -103,17 +103,6 @@ body {
   color: var(--text);
 }
 
-/* Yozuv oldida yo‘l belgisi; o‘lchami harf bilan birga o‘zgaradi. */
-.textLogoRoad::before {
-  content: "";
-  display: inline-block;
-  width: 1.2em;
-  height: 1.2em;
-  margin-right: 0.3em;
-  vertical-align: -0.26em;
-  background: url("/logo.png") center / contain no-repeat;
-}
-
 .textLogoRoad::after {
   content: ".uz";
   color: #1565ff;
