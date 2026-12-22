@@ -32,7 +32,8 @@ function formatUzLocalPhone(value: string) {
 function normalizeUzLocalDigits(value: string) {
   const digits = String(value || "").replace(/\D/g, "");
   if (!digits) return "";
-  const local = digits.startsWith("998") ? digits.slice(3) : digits;
+  // 998 faqat 9 tadan ortiq raqam bo'lsa davlat kodi: "99 8.." bilan boshlanadigan raqamlar ham bor.
+  const local = digits.length > 9 && digits.startsWith("998") ? digits.slice(3) : digits;
   return local.slice(0, 9);
 }
 
