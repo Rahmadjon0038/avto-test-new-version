@@ -67,10 +67,10 @@ export default function PrivacyPage() {
 
       <section className={styles.hero}>
         <div className={styles.heroTop}>
-          <div className={styles.brandPill}>
-            <ShieldCheck size={18} />
-            <span>Topshirdi</span>
-          </div>
+          <picture>
+            <source media="(prefers-color-scheme: dark)" srcSet="/logo-night.png" />
+            <img src="/logo-day.png" alt="Topshirdi.uz" width={184} height={40} />
+          </picture>
           <a className={styles.downloadBtn} href="/privacy-policy.pdf" download>
             <Download size={18} />
             PDF yuklab olish

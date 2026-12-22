@@ -92,24 +92,24 @@ body {
   user-select: none;
 }
 
-.textLogoRoad,
 .textLogoTest {
   display: inline-block;
   font-size: clamp(1.7rem, 1.2vw + 1.1rem, 2.3rem);
-}
-
-/* Yozuvli logotip: "Topshirdi" matn rangida, ".uz" ko‘k. */
-.textLogoRoad {
-  color: var(--text);
-}
-
-.textLogoRoad::after {
-  content: ".uz";
-  color: #1565ff;
-}
-
-.textLogoTest {
   color: #ffffff;
+}
+
+/* Logotip rasm ko‘rinishida: tungi rejimda oq yozuv, kunduzgisida to‘q yozuv.
+   Matn (font-size: 0) ekran o‘quvchi dasturlar uchun qoladi. */
+.textLogoRoad {
+  display: inline-block;
+  height: clamp(2.3rem, 1.2vw + 1.7rem, 2.9rem);
+  aspect-ratio: 589 / 128;
+  background: url("/logo-night.png") left center / contain no-repeat;
+  font-size: 0;
+}
+
+[data-theme="light"] .textLogoRoad {
+  background-image: url("/logo-day.png");
 }
 
 .textLogoAuth {
@@ -340,7 +340,10 @@ body {
     gap: 6px;
   }
 
-  .textLogoRoad,
+  .textLogoRoad {
+    height: clamp(2rem, 9vw, 2.4rem);
+  }
+
   .textLogoTest {
     font-size: clamp(1.35rem, 4vw, 1.8rem);
   }
