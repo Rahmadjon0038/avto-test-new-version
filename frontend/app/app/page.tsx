@@ -4,6 +4,7 @@ import { BookOpen, CheckCheck, Flame, LayoutGrid, SlidersHorizontal, Tickets, Tr
 import { CENTERS } from "./page/centers/centers-data";
 import { useRouter } from "next/navigation";
 import { useSiteLanguage } from "@/app/site-language-provider";
+import { useVideoLessonsEnabled } from "@/lib/use-video-lessons-enabled";
 
 function MenuItem({
   icon,
@@ -41,6 +42,7 @@ function MenuItem({
 export default function AppHome() {
   const router = useRouter();
   const { t } = useSiteLanguage();
+  const videoLessonsEnabled = useVideoLessonsEnabled();
   return (
     <section className="view">
       <div className="homeHero card">
@@ -66,14 +68,16 @@ export default function AppHome() {
             href="/app/page/marathon"
             comingSoon={false}
           />
-          <MenuItem
-            page="videos"
-            icon={<Video className="lucide" />}
-            title={t("home.videosTitle")}
-            desc={t("home.videosDesc")}
-            href="/app/page/videos"
-            comingSoon={false}
-          />
+          {videoLessonsEnabled ? (
+            <MenuItem
+              page="videos"
+              icon={<Video className="lucide" />}
+              title={t("home.videosTitle")}
+              desc={t("home.videosDesc")}
+              href="/app/page/videos"
+              comingSoon={false}
+            />
+          ) : null}
         </div>
       </div>
 

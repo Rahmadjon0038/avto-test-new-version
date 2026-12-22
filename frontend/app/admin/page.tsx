@@ -203,13 +203,13 @@ export default function AdminHomePage() {
             <Video className="lucide" aria-hidden="true" /> Video darslar
           </div>
           <div className="adminPanelCardDesc">
-            O‘chirilsa, mobil ilovaning bosh sahifasida «Video darsliklar» bo‘limi ko‘rinmaydi. Yoqilsa, yana paydo bo‘ladi.
+            O‘chirilsa, web sayt va mobil ilovada «Video darsliklar» bo‘limi ko‘rinmaydi. Yoqilsa, yana paydo bo‘ladi.
           </div>
         </div>
 
         <div style={{ display: "grid", gap: 12, marginTop: 18 }}>
           <label className="adminToggleRow">
-            <span className="adminToggleLabel">Mobil ilovada video darslarni ko‘rsatish</span>
+            <span className="adminToggleLabel">Video darslarni ko‘rsatish (web va mobil)</span>
             <input
               type="checkbox"
               checked={config.videoLessonsEnabled}

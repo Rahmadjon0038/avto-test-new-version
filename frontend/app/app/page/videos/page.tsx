@@ -10,6 +10,7 @@ import { useAuth } from "@/app/auth-provider";
 import { useSiteLanguage } from "@/app/site-language-provider";
 import { jsonOrError } from "@/lib/api-authed";
 import { appendLanguageQuery } from "@/lib/site-language";
+import { useVideoLessonsEnabled } from "@/lib/use-video-lessons-enabled";
 
 type VideoLesson = {
   id: number;
@@ -30,6 +31,7 @@ export default function VideosPage() {
   const router = useRouter();
   const { authFetch, authReady } = useAuth();
   const { t, language } = useSiteLanguage();
+  const videoLessonsEnabled = useVideoLessonsEnabled();
   const [selectedVideoId, setSelectedVideoId] = useState<number | null>(null);
   const [playbackUrl, setPlaybackUrl] = useState("");
   const [loadingPlayback, setLoadingPlayback] = useState(false);
@@ -56,6 +58,11 @@ export default function VideosPage() {
   }, [t, videosQuery.error]);
 
   const videos = videosQuery.data || [];
+
+  // Bo'lim admin paneldan o'chirilgan bo'lsa, to'g'ridan-to'g'ri havola bilan ham ochilmaydi.
+  useEffect(() => {
+    if (videoLessonsEnabled === false) router.replace("/app");
+  }, [videoLessonsEnabled, router]);
 
   const playbackMutation = useMutation({
     mutationFn: async (video: VideoLesson) => {
