@@ -3819,15 +3819,20 @@ async function revokeRefreshToken(refreshToken) {
   await dbApi.run(`UPDATE refresh_tokens SET revoked = TRUE WHERE token_hash = ?`, [hashToken(refreshToken)]);
 }
 
+// Token haqiqatan yaroqsiz bo'lgandagina foydalanuvchi chiqariladi; boshqa xatolar (masalan, baza) sessiyaga tegmaydi.
+function invalidSession(message) {
+  return Object.assign(new Error(message), { invalidSession: true });
+}
+
 async function rotateRefreshToken(refreshToken, req, res) {
   const verified = await verifyToken(refreshToken);
-  if (!verified.ok) throw new Error(verified.error);
-  if (verified.payload.typ !== "refresh") throw new Error("Token turi noto‘g‘ri");
+  if (!verified.ok) throw invalidSession(verified.error);
+  if (verified.payload.typ !== "refresh") throw invalidSession("Token turi noto‘g‘ri");
   const tokenHash = hashToken(refreshToken);
   const row = await dbApi.get(`SELECT * FROM refresh_tokens WHERE token_hash = ?`, [tokenHash]);
-  if (!row) throw new Error("Yangilash tokeni topilmadi");
-  if (row.revoked) throw new Error("Yangilash tokeni bekor qilingan");
-  if (new Date(row.expires_at).getTime() <= Date.now()) throw new Error("Yangilash tokeni muddati tugagan");
+  if (!row) throw invalidSession("Yangilash tokeni topilmadi");
+  if (row.revoked) throw invalidSession("Yangilash tokeni bekor qilingan");
+  if (new Date(row.expires_at).getTime() <= Date.now()) throw invalidSession("Yangilash tokeni muddati tugagan");
   // Eski token darrov bekor qilinmaydi: yangi token qurilmaga yetib bormasa (tarmoq uzilishi, ilovaning yopilib
   // qolishi, ikkita parallel so'rov) foydalanuvchi tizimdan chiqib qolmasin. Chiqish (logout) va parolni
   // o'zgartirish esa baribir `revoked = TRUE` qiladi.
@@ -4815,8 +4820,13 @@ app.post("/api/auth/refresh", async (req, res) => {
     const { accessToken } = await rotateRefreshToken(token, req, res);
     res.json({ ok: true, accessToken });
   } catch (e) {
+    if (!e?.invalidSession) {
+      // Vaqtinchalik nosozlik: 401 va cookie o'chirish foydalanuvchini bekorga tizimdan chiqarib yuborar edi.
+      console.error("[auth] refresh failed:", e?.message);
+      return res.status(503).json({ error: "Server vaqtincha javob bermayapti. Birozdan keyin qayta urinib ko‘ring" });
+    }
     res.setHeader("Set-Cookie", [clearRefreshCookie(req)]);
-    res.status(401).json({ error: e?.message || "Token yangilash amalga oshmadi" });
+    res.status(401).json({ error: e.message || "Token yangilash amalga oshmadi" });
   }
 });
 

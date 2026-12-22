@@ -9,6 +9,18 @@ SOURCE_ENV="$ROOT_DIR/.env.production"
 ALT_SOURCE_ENV="$ROOT_DIR/.env"
 EXAMPLE_ENV="$ROOT_DIR/.env.example"
 
+# Oldingi deploy kalitlari: manba faylda kalit bo'lmasa shular qayta ishlatiladi. Aks holda har deployda
+# yangi kalit yaratilib, barcha foydalanuvchilar tizimdan chiqib ketadi.
+previous_env_value() {
+  if [ -f "$DEPLOY_ENV" ]; then
+    grep -E "^$1=" "$DEPLOY_ENV" | tail -n1 | cut -d= -f2- || true
+  fi
+}
+previous_auth_secret="$(previous_env_value AUTH_JWT_SECRET)"
+previous_session_secret="$(previous_env_value SESSION_SECRET)"
+if [ "$previous_auth_secret" = "change-this-to-random-string" ]; then previous_auth_secret=""; fi
+if [ "$previous_session_secret" = "change-this-to-random-string" ]; then previous_session_secret=""; fi
+
 if [ -f "$SOURCE_ENV" ]; then
   cp "$SOURCE_ENV" "$DEPLOY_ENV"
 elif [ -f "$ALT_SOURCE_ENV" ]; then
@@ -87,13 +99,13 @@ override_from_alt_env ADMIN_PASSWORD
 
 secret_value="$(get_env AUTH_JWT_SECRET)"
 if [ -z "$secret_value" ] || [ "$secret_value" = "change-this-to-random-string" ]; then
-  secret_value="$(generate_secret)"
+  secret_value="${previous_auth_secret:-$(generate_secret)}"
   set_env AUTH_JWT_SECRET "$secret_value"
 fi
 
 session_secret="$(get_env SESSION_SECRET)"
 if [ -z "$session_secret" ] || [ "$session_secret" = "change-this-to-random-string" ]; then
-  set_env SESSION_SECRET "$secret_value"
+  set_env SESSION_SECRET "${previous_session_secret:-$secret_value}"
 else
   set_env SESSION_SECRET "$session_secret"
 fi

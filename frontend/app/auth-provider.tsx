@@ -99,6 +99,8 @@ export function AuthProvider({ children }: { children: ReactNode }) {
   const [authReady, setAuthReady] = useState(false);
   const accessTokenRef = useRef<string | null>(null);
   const refreshInFlightRef = useRef<Promise<string | null> | null>(null);
+  // Server "sessiya yo'q" (401) degandagina true bo'ladi; vaqtinchalik xatoda login saqlanib qoladi.
+  const sessionGoneRef = useRef(false);
 
   const setToken = useCallback((t: string | null) => {
     accessTokenRef.current = t;
@@ -121,6 +123,7 @@ export function AuthProvider({ children }: { children: ReactNode }) {
     if (refreshInFlightRef.current) return refreshInFlightRef.current;
     refreshInFlightRef.current = (async () => {
       const res = await fetchWithTimeout("/api/auth/refresh", { method: "POST" }, 15000);
+      sessionGoneRef.current = res.status === 401;
       if (!res.ok) return null;
       const data: any = await tryJson(res);
       const token = data?.accessToken ? String(data.accessToken) : null;
@@ -170,8 +173,9 @@ export function AuthProvider({ children }: { children: ReactNode }) {
     }
 
     // On first load without a stored token, try to get a fresh access token from the refresh cookie.
+    // Mehmon profili faqat sessiya haqiqatan yo'q bo'lganda ochiladi: aks holda u login cookie'sini almashtirib yuboradi.
     refresh()
-      .then((token) => token || startGuestSession())
+      .then((token) => token || (sessionGoneRef.current ? startGuestSession() : null))
       .catch(() => {})
       .finally(() => setAuthReady(true));
   }, [cookies.accessToken, cookies.authUser, refresh, removeCookie, setAuthReady, startGuestSession]);
