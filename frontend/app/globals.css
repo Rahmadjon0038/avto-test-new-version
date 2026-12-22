@@ -86,23 +86,26 @@ body {
   align-items: baseline;
   gap: 10px;
   white-space: nowrap;
-  font-weight: 1000;
-  line-height: 1;
-  letter-spacing: -0.06em;
-  transform: skewX(-10deg);
-  transform-origin: left center;
+  font-weight: 800;
+  line-height: 1.15;
+  letter-spacing: -0.03em;
   user-select: none;
 }
 
 .textLogoRoad,
 .textLogoTest {
   display: inline-block;
-  font-size: clamp(1.8rem, 1.4vw + 1.15rem, 2.65rem);
-  text-transform: uppercase;
+  font-size: clamp(1.7rem, 1.2vw + 1.1rem, 2.3rem);
 }
 
+/* Yozuvli logotip: "Topshirdi" matn rangida, ".uz" ko‘k. */
 .textLogoRoad {
-  color: #1e88ff;
+  color: var(--text);
+}
+
+.textLogoRoad::after {
+  content: ".uz";
+  color: #1565ff;
 }
 
 .textLogoTest {
@@ -335,7 +338,6 @@ body {
 
   .textLogo {
     gap: 6px;
-    transform: skewX(-8deg);
   }
 
   .textLogoRoad,
@@ -4491,10 +4493,9 @@ a.authTelegramBtn {
   display: inline-flex;
   align-items: baseline;
   gap: 8px;
-  font-weight: 1000;
-  line-height: 1;
-  letter-spacing: -0.05em;
-  transform: skewX(-10deg);
+  font-weight: 800;
+  line-height: 1.15;
+  letter-spacing: -0.03em;
 }
 
 .siteFooterLinks {
