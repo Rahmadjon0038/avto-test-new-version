@@ -4,7 +4,7 @@ import { useEffect, useState } from "react";
 import Link from "next/link";
 import { Eye, EyeOff, KeyRound, X } from "lucide-react";
 import toast from "react-hot-toast";
-import { useMutation } from "@tanstack/react-query";
+import { useMutation, useQuery } from "@tanstack/react-query";
 import { useAuth } from "@/app/auth-provider";
 import { clearUserScopedCaches } from "@/lib/content-db";
 import { clearPersisted } from "@/lib/persisted-cache";
@@ -66,6 +66,16 @@ export default function PublicAuthModal({
       document.body.style.overflow = "";
     };
   }, [open]);
+
+  // Havola oldindan olinadi: bosilgandan keyin so'ralsa, brauzer yangi oynani bloklaydi.
+  const resetUrlQuery = useQuery({
+    queryKey: ["telegram-password-reset-url"],
+    enabled: open,
+    queryFn: async () => {
+      const data = await jsonOrError(await fetch("/api/auth/telegram/config"));
+      return data?.passwordResetUrl ? String(data.passwordResetUrl) : "";
+    }
+  });
 
   const close = () => {
     onClose();
@@ -133,6 +143,11 @@ export default function PublicAuthModal({
   });
 
   function openForgotTelegram() {
+    if (resetUrlQuery.data) {
+      toast.success(t("auth.forgotBot"), { duration: 8000 });
+      window.open(resetUrlQuery.data, "_blank", "noopener,noreferrer");
+      return;
+    }
     const phoneDigits = normalizeUzLocalDigits(phoneLoginLocal);
     const phone = phoneDigits.length === 9 ? `+998${phoneDigits}` : "";
     const text = `Salom, men Topshirdi ilovasida parolimni unutdim. Telefon raqamim: ${phone}`;

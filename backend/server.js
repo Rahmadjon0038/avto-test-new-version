@@ -4680,6 +4680,15 @@ async function handlePasswordChange(req, res) {
   }
 }
 
+// Vaqtinchalik parol qo'yadi: foydalanuvchi u bilan kirgach, yangi parol o'rnatishi shart.
+async function setTemporaryPassword(userId, temporaryPassword) {
+  const passwordHash = await bcrypt.hash(temporaryPassword, 10);
+  await dbApi.run("UPDATE users SET password_hash = ?, password_reset_required = TRUE, must_change_password = TRUE WHERE id = ?", [
+    passwordHash,
+    String(userId)
+  ]);
+}
+
 async function handleAdminResetPassword(req, res) {
   try {
     const admin = await getAdminFromAccess(req);
@@ -4694,11 +4703,7 @@ async function handleAdminResetPassword(req, res) {
     if (!target) return res.status(404).json({ error: "Foydalanuvchi topilmadi" });
 
     const temporaryPassword = generateAdminTemporaryPassword();
-    const passwordHash = await bcrypt.hash(temporaryPassword, 10);
-    await dbApi.run("UPDATE users SET password_hash = ?, password_reset_required = TRUE, must_change_password = TRUE WHERE id = ?", [
-      passwordHash,
-      String(target.id)
-    ]);
+    await setTemporaryPassword(target.id, temporaryPassword);
 
     const telegramMessage = `Salom. Topshirdi accountingiz uchun vaqtinchalik parol: ${temporaryPassword}. Iltimos, shu parol bilan kiring va darhol yangi parol qo‘ying.`;
     res.json({
@@ -4756,6 +4761,7 @@ const telegramAuth = createTelegramAuth({
   dbApi,
   normalizeUzPhone,
   respondWithAuthUser,
+  setTemporaryPassword,
   secret: process.env.AUTH_JWT_SECRET || process.env.SESSION_SECRET || ""
 });
 telegramAuth.registerRoutes(app);

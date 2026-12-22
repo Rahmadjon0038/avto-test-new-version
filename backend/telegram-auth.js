@@ -12,6 +12,9 @@
 //     bilan aniqlanadi, telefon raqam so'ralmaydi. Bot yangilanishlari webhook orqali keladi:
 //     POST /api/auth/telegram/bot/webhook.
 //
+//  4) Parolni tiklash (bot): t.me/<bot>?start=parol, foydalanuvchi o'z raqamini yuboradi,
+//     bot vaqtinchalik parolni shu chatga yozadi.
+//
 // .env:
 //   TELEGRAM_BOT_TOKEN            — BotFather bergan bot tokeni (bot orqali kirish uchun)
 //   TELEGRAM_BOT_USERNAME         — ixtiyoriy (bo'sh bo'lsa getMe orqali olinadi)
@@ -69,7 +72,7 @@ function resultPage(ok, message) {
 <body><div class="card"><div class="icon">${ok ? "✅" : "⚠️"}</div><h1>${ok ? "Tasdiqlandi" : "Kirish amalga oshmadi"}</h1><p>${escapeHtml(message)}</p></div></body></html>`;
 }
 
-function createTelegramAuth({ dbApi, normalizeUzPhone, respondWithAuthUser, secret, env = process.env }) {
+function createTelegramAuth({ dbApi, normalizeUzPhone, respondWithAuthUser, setTemporaryPassword, secret, env = process.env }) {
   const gatewayToken = String(env.TELEGRAM_GATEWAY_TOKEN || "").trim();
   const gatewayBase = String(env.TELEGRAM_GATEWAY_BASE || "https://gatewayapi.telegram.org").replace(/\/+$/, "");
   const oidcClientId = String(env.TELEGRAM_OIDC_CLIENT_ID || "").trim();
@@ -195,6 +198,13 @@ function createTelegramAuth({ dbApi, normalizeUzPhone, respondWithAuthUser, secr
     } catch {
       return null;
     }
+  }
+
+  // Telegram bergan raqam davlat kodi bilan keladi. 9 xonali chet el raqami o'zbek raqami deb
+  // o'qilib, birovning hisobiga kirib qolmasligi uchun faqat 998 bilan boshlanganini qabul qilamiz.
+  function telegramPhoneOrNull(value) {
+    const digits = String(value || "").replace(/\D/g, "");
+    return /^998\d{9}$/.test(digits) ? `+${digits}` : null;
   }
 
   // --- Kod bilan kirish ---------------------------------------------------------------------
@@ -350,7 +360,7 @@ function createTelegramAuth({ dbApi, normalizeUzPhone, respondWithAuthUser, secr
       console.error("[telegram] OIDC xatosi:", error?.message || error);
       return fail("Telegram javobini tekshirib bo‘lmadi. Qaytadan urinib ko‘ring.");
     }
-    const phone = normalizePhoneOrNull(claims.phone_number);
+    const phone = telegramPhoneOrNull(claims.phone_number);
     if (!phone) return fail("Telefon raqamingiz olinmadi. Telegramda raqamga ruxsat bering (faqat +998 raqamlar qabul qilinadi).");
 
     await dbApi.run("UPDATE telegram_oidc_states SET status = 'done', phone = ?, full_name = ? WHERE id = ? AND status = 'pending'", [
@@ -445,8 +455,74 @@ function createTelegramAuth({ dbApi, normalizeUzPhone, respondWithAuthUser, secr
   const NO_KEYBOARD = { remove_keyboard: true };
   const HELP_TEXT = "Topshirdi ilovasini oching va «Telegram orqali kirish» tugmasini bosing — shunda shu yerga qaytib kelasiz.";
 
+  // --- Parolni bot orqali tiklash -----------------------------------------------------------
+  // Foydalanuvchi botda o'z raqamini yuboradi (Telegram uni tasdiqlaydi), vaqtinchalik parol faqat
+  // shu chatga keladi. Ilova yoki sayt parolni hech qachon olmaydi, shuning uchun birovning
+  // yuborgan havolasi orqali hisobni egallab bo'lmaydi.
+  const RESET_PAYLOAD = "parol";
+  const RESET_TTL_MS = 10 * 60 * 1000;
+  const resetRequests = new Map(); // telegramId -> muddati
+  const SHARE_PHONE_KEYBOARD = {
+    keyboard: [[{ text: "📱 Raqamimni yuborish", request_contact: true }]],
+    resize_keyboard: true,
+    one_time_keyboard: true
+  };
+
+  function askForPhone(message, text) {
+    resetRequests.set(String(message.from.id), Date.now() + RESET_TTL_MS);
+    return botSend(message.chat.id, text, SHARE_PHONE_KEYBOARD);
+  }
+
+  async function handleBotContact(message) {
+    const chatId = message.chat.id;
+    const telegramId = String(message.from.id);
+    const contact = message.contact;
+    if (!((resetRequests.get(telegramId) || 0) > Date.now())) {
+      return askForPhone(message, "Parolni tiklash uchun «📱 Raqamimni yuborish» tugmasini yana bir marta bosing.");
+    }
+    // Faqat o'z raqami: boshqa odamning kontaktini yuborib parolini olib bo'lmaydi.
+    if (String(contact.user_id || "") !== telegramId || message.forward_origin || message.forward_date) {
+      return askForPhone(message, "Faqat o‘zingizning raqamingiz qabul qilinadi. Pastdagi «📱 Raqamimni yuborish» tugmasini bosing.");
+    }
+    resetRequests.delete(telegramId);
+
+    const phone = telegramPhoneOrNull(contact.phone_number);
+    if (!phone) return botSend(chatId, "Faqat +998 bilan boshlanadigan raqamlar qabul qilinadi.", NO_KEYBOARD);
+    const user = await dbApi.get("SELECT * FROM users WHERE phone = ?", [phone]);
+    if (!user) {
+      return botSend(
+        chatId,
+        `${phone} raqami bilan hisob topilmadi.\n\nIlovada «Telefon raqam orqali kirish» bo‘limiga shu raqam va yangi parol yozsangiz, hisob ochiladi.`,
+        NO_KEYBOARD
+      );
+    }
+    if (isAdminUser(user)) return botSend(chatId, "Admin akkaunt parolini bot orqali tiklab bo‘lmaydi.", NO_KEYBOARD);
+    if (!limiter.hit(`reset:${phone}`, 3, 60 * 60 * 1000)) {
+      return botSend(chatId, "Parol bir necha marta yangilandi. 1 soatdan keyin urinib ko‘ring.", NO_KEYBOARD);
+    }
+
+    const password = String(crypto.randomInt(0, 100000000)).padStart(8, "0");
+    await setTemporaryPassword(user.id, password);
+    await botSend(chatId, "✅ Raqam tasdiqlandi.", NO_KEYBOARD);
+    const intro = "Vaqtinchalik parolingiz: ";
+    try {
+      await botApi("sendMessage", {
+        chat_id: chatId,
+        text: `${intro}${password}\n\nIlovaga ${phone} raqami va shu parol bilan kiring, so‘ng yangi parol qo‘ying.\nParolni hech kimga bermang.`,
+        // Parol bosilganda nusxalanadi.
+        entities: [{ type: "code", offset: intro.length, length: password.length }],
+        reply_markup: { inline_keyboard: [[{ text: "📱 Ilovaga qaytish", url: `${siteUrl}/open` }]] }
+      });
+    } catch (error) {
+      console.error("[telegram] parol yuborilmadi:", error?.message || error);
+    }
+  }
+
   async function handleBotStartCommand(message, payload) {
     const chatId = message.chat.id;
+    if (payload === RESET_PAYLOAD) {
+      return askForPhone(message, "Parolni tiklash uchun pastdagi «📱 Raqamimni yuborish» tugmasini bosing.");
+    }
     if (!/^[a-f0-9]{48}$/.test(payload)) return botSend(chatId, HELP_TEXT, NO_KEYBOARD);
     const row = await dbApi.get("SELECT * FROM telegram_oidc_states WHERE state_hash = ? AND code_verifier = 'bot'", [sha(payload)]);
     if (!row || row.status !== "pending" || new Date(row.expires_at).getTime() < Date.now()) {
@@ -624,6 +700,7 @@ function createTelegramAuth({ dbApi, normalizeUzPhone, respondWithAuthUser, secr
     if (!message || message.chat?.type !== "private" || !message.from?.id) return;
     if (!limiter.hit(`bot-user:${message.from.id}`, 30, 10 * 60 * 1000)) return;
     if (isBotAdmin(message.from.id) && (await handleAdminMessage(message))) return;
+    if (message.contact) return handleBotContact(message);
     const match = /^\/start(?:@\w+)?(?:\s+(\S+))?$/.exec(String(message.text || "").trim());
     if (match) return handleBotStartCommand(message, match[1] || "");
     return botSend(message.chat.id, HELP_TEXT, NO_KEYBOARD);
@@ -650,7 +727,14 @@ function createTelegramAuth({ dbApi, normalizeUzPhone, respondWithAuthUser, secr
         console.error("[telegram] so'rov xatosi:", error?.message || error);
         if (!res.headersSent) res.status(500).json({ error: "Server xatosi" });
       });
-    app.get("/api/auth/telegram/config", (_req, res) => res.json({ codeEnabled, loginEnabled, botEnabled: isBotReady() }));
+    app.get("/api/auth/telegram/config", (_req, res) =>
+      res.json({
+        codeEnabled,
+        loginEnabled,
+        botEnabled: isBotReady(),
+        passwordResetUrl: isBotReady() ? `https://t.me/${botUsername}?start=${RESET_PAYLOAD}` : null
+      })
+    );
     app.post("/api/auth/telegram/request-code", wrap(handleRequestCode));
     app.post("/api/auth/telegram/verify-code", wrap(handleVerifyCode));
     app.post("/api/auth/telegram/oidc/start", wrap(handleOidcStart));
