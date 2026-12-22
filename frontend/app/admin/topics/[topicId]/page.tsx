@@ -989,7 +989,7 @@ export default function AdminTopicDetailPage() {
 
                 {isAdmin ? (
                   <div className="adminField adminFieldWide">
-                    <div className="adminFieldLabel">Audio izoh</div>
+                    <div className="adminFieldLabel">Ovozli izoh</div>
                     <div className="adminAudioStack">
                       <div className="adminAudioPreview">
                         {audioDrafts[question.id]?.recording ? (

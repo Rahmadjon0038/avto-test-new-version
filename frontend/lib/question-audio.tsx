@@ -22,7 +22,7 @@ export function QuestionAudio({ audio, className }: QuestionAudioProps) {
         <span className="questionAudioBadge" aria-hidden="true">
           <Volume2 className="lucide" />
         </span>
-        <div className="questionAudioTitle">Audio izoh</div>
+        <div className="questionAudioTitle">Ovozli izoh</div>
       </div>
       <div className="questionAudioPlayerWrap">
         <audio className="questionAudioPlayer" controls preload="metadata" src={src} controlsList="nodownload noplaybackrate" />
