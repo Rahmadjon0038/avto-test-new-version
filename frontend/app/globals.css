@@ -4109,6 +4109,19 @@ body {
   justify-self: end;
 }
 
+.authResetBack {
+  justify-self: center;
+}
+
+.authResetDone {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  color: #16a34a;
+  font-weight: 800;
+  font-size: 14px;
+}
+
 .authForgotOverlay {
   z-index: 60;
 }

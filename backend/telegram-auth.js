@@ -12,8 +12,8 @@
 //     bilan aniqlanadi, telefon raqam so'ralmaydi. Bot yangilanishlari webhook orqali keladi:
 //     POST /api/auth/telegram/bot/webhook.
 //
-//  4) Parolni tiklash (bot): t.me/<bot>?start=parol, foydalanuvchi o'z raqamini yuboradi,
-//     bot vaqtinchalik parolni shu chatga yozadi.
+//  4) Parolni tiklash (bot): ilova t.me/<bot>?start=r<state> ni ochadi, foydalanuvchi botda o'z
+//     raqamini yuboradi, keyin ilovaga qaytib yangi parolni o'zi qo'yadi va kirib ketadi.
 //
 // .env:
 //   TELEGRAM_BOT_TOKEN            — BotFather bergan bot tokeni (bot orqali kirish uchun)
@@ -72,7 +72,7 @@ function resultPage(ok, message) {
 <body><div class="card"><div class="icon">${ok ? "✅" : "⚠️"}</div><h1>${ok ? "Tasdiqlandi" : "Kirish amalga oshmadi"}</h1><p>${escapeHtml(message)}</p></div></body></html>`;
 }
 
-function createTelegramAuth({ dbApi, normalizeUzPhone, respondWithAuthUser, setTemporaryPassword, secret, env = process.env }) {
+function createTelegramAuth({ dbApi, normalizeUzPhone, respondWithAuthUser, setUserPassword, secret, env = process.env }) {
   const gatewayToken = String(env.TELEGRAM_GATEWAY_TOKEN || "").trim();
   const gatewayBase = String(env.TELEGRAM_GATEWAY_BASE || "https://gatewayapi.telegram.org").replace(/\/+$/, "");
   const oidcClientId = String(env.TELEGRAM_OIDC_CLIENT_ID || "").trim();
@@ -168,6 +168,25 @@ function createTelegramAuth({ dbApi, normalizeUzPhone, respondWithAuthUser, setT
     // Bot orqali kirgan foydalanuvchilar Telegram ID bilan aniqlanadi (telefon keyinroq, kerak bo'lsa, ulanadi).
     await dbApi.run(`ALTER TABLE users ADD COLUMN IF NOT EXISTS telegram_id BIGINT;`);
     await dbApi.run(`CREATE UNIQUE INDEX IF NOT EXISTS users_telegram_id_key ON users (telegram_id);`);
+    await ensureResetTable();
+  }
+
+  async function ensureResetTable() {
+    await dbApi.run(`
+      CREATE TABLE IF NOT EXISTS telegram_password_resets (
+        id BIGSERIAL PRIMARY KEY,
+        state_hash TEXT NOT NULL UNIQUE,
+        source TEXT NOT NULL DEFAULT 'app',
+        status TEXT NOT NULL DEFAULT 'pending',
+        tg_user_id BIGINT,
+        chat_id BIGINT,
+        user_id BIGINT REFERENCES users(id) ON DELETE CASCADE,
+        error TEXT,
+        expires_at TIMESTAMPTZ NOT NULL,
+        created_at TIMESTAMPTZ NOT NULL DEFAULT NOW()
+      );
+    `);
+    await dbApi.run(`CREATE INDEX IF NOT EXISTS telegram_password_resets_tg_idx ON telegram_password_resets (tg_user_id, id DESC);`);
   }
 
   async function findOrCreateUser(phone, fullName) {
@@ -456,73 +475,125 @@ function createTelegramAuth({ dbApi, normalizeUzPhone, respondWithAuthUser, setT
   const HELP_TEXT = "Topshirdi ilovasini oching va «Telegram orqali kirish» tugmasini bosing — shunda shu yerga qaytib kelasiz.";
 
   // --- Parolni bot orqali tiklash -----------------------------------------------------------
-  // Foydalanuvchi botda o'z raqamini yuboradi (Telegram uni tasdiqlaydi), vaqtinchalik parol faqat
-  // shu chatga keladi. Ilova yoki sayt parolni hech qachon olmaydi, shuning uchun birovning
-  // yuborgan havolasi orqali hisobni egallab bo'lmaydi.
-  const RESET_PAYLOAD = "parol";
+  // Ilova (yoki sayt) so'rov ochadi, foydalanuvchi botda o'z raqamini yuboradi (Telegram uni
+  // tasdiqlaydi), so'rovni ochgan qurilma yangi parolni qo'yadi.
   const RESET_TTL_MS = 10 * 60 * 1000;
-  const resetRequests = new Map(); // telegramId -> muddati
   const SHARE_PHONE_KEYBOARD = {
     keyboard: [[{ text: "📱 Raqamimni yuborish", request_contact: true }]],
     resize_keyboard: true,
     one_time_keyboard: true
   };
+  const RESET_STALE_TEXT = "So‘rov eskirgan. Ilovada «Parolni unutdingizmi?» tugmasini qaytadan bosing.";
+  const resetExpiry = () => new Date(Date.now() + RESET_TTL_MS).toISOString();
 
-  function askForPhone(message, text) {
-    resetRequests.set(String(message.from.id), Date.now() + RESET_TTL_MS);
-    return botSend(message.chat.id, text, SHARE_PHONE_KEYBOARD);
+  async function handleResetStart(req, res) {
+    if (!isBotReady()) return res.status(503).json({ error: "Parolni bot orqali tiklash hozircha sozlanmagan" });
+    if (!limiter.hit(`reset-ip:${clientIp(req)}`, 20, 60 * 60 * 1000)) {
+      return res.status(429).json({ error: "Juda ko‘p urinish. Keyinroq qayta urinib ko‘ring" });
+    }
+    const state = crypto.randomBytes(24).toString("hex");
+    const source = req.body?.source === "web" ? "web" : "app";
+    await dbApi.run("INSERT INTO telegram_password_resets (state_hash, source, expires_at) VALUES (?, ?, ?)", [
+      sha(state),
+      source,
+      resetExpiry()
+    ]);
+    res.json({ ok: true, state, authUrl: `https://t.me/${botUsername}?start=r${state}`, expiresIn: RESET_TTL_MS / 1000 });
+  }
+
+  async function findReset(state) {
+    if (!/^[a-f0-9]{48}$/.test(state)) return null;
+    const row = await dbApi.get("SELECT * FROM telegram_password_resets WHERE state_hash = ?", [sha(state)]);
+    return row && new Date(row.expires_at).getTime() > Date.now() ? row : null;
+  }
+
+  async function handleResetStatus(req, res) {
+    const state = String(req.query.state || "").trim();
+    if (!limiter.hit(`reset-status:${sha(state).slice(0, 16)}`, 400, 10 * 60 * 1000)) {
+      return res.status(429).json({ error: "Juda tez-tez so‘ralmoqda" });
+    }
+    const row = await findReset(state);
+    if (!row || row.status === "claimed") return res.status(410).json({ error: "So‘rov eskirgan. Qaytadan urinib ko‘ring" });
+    if (row.status === "failed") return res.status(410).json({ error: row.error || "Parolni tiklab bo‘lmadi" });
+    if (row.status !== "verified") return res.json({ ok: true, status: "pending" });
+    const user = await dbApi.get("SELECT phone FROM users WHERE id = ?", [String(row.user_id)]);
+    res.json({ ok: true, status: "verified", phone: user?.phone || null });
+  }
+
+  async function handleResetComplete(req, res) {
+    const password = String(req.body?.newPassword || "").trim();
+    if (password.length < 6) return res.status(400).json({ error: "Kamida 6 ta belgidan iborat parol kiriting" });
+    const found = await findReset(String(req.body?.state || "").trim());
+    // Atomik: bitta tasdiqlash bilan parol faqat bir marta qo'yiladi.
+    const row =
+      found &&
+      (await dbApi.get("UPDATE telegram_password_resets SET status = 'claimed' WHERE id = ? AND status = 'verified' RETURNING *", [
+        found.id
+      ]));
+    const user = row ? await dbApi.get("SELECT * FROM users WHERE id = ?", [String(row.user_id)]) : null;
+    if (!user || isAdminUser(user)) return res.status(410).json({ error: "So‘rov eskirgan. Qaytadan urinib ko‘ring" });
+    await setUserPassword(user.id, password);
+    if (row.chat_id) {
+      void botSend(
+        row.chat_id,
+        "🔐 Topshirdi parolingiz o‘zgartirildi.\n\nBu siz bo‘lmasangiz, ilovada «Parolni unutdingizmi?» orqali parolni qaytadan qo‘ying."
+      );
+    }
+    const fresh = await dbApi.get("SELECT * FROM users WHERE id = ?", [String(user.id)]);
+    await respondWithAuthUser(req, res, fresh);
+  }
+
+  async function handleResetStartCommand(message, state) {
+    const chatId = message.chat.id;
+    const row = await findReset(state);
+    if (!row || row.status !== "pending") return botSend(chatId, RESET_STALE_TEXT, NO_KEYBOARD);
+    await dbApi.run("UPDATE telegram_password_resets SET tg_user_id = ?, chat_id = ? WHERE id = ?", [message.from.id, chatId, row.id]);
+    return botSend(
+      chatId,
+      "🔐 Parolni tiklash\n\nPastdagi «📱 Raqamimni yuborish» tugmasini bosing.\n\n⚠️ Buni o‘zingiz boshlamagan bo‘lsangiz (havolani kimdir yuborgan bo‘lsa), raqamingizni yubormang.",
+      SHARE_PHONE_KEYBOARD
+    );
   }
 
   async function handleBotContact(message) {
     const chatId = message.chat.id;
-    const telegramId = String(message.from.id);
     const contact = message.contact;
-    if (!((resetRequests.get(telegramId) || 0) > Date.now())) {
-      return askForPhone(message, "Parolni tiklash uchun «📱 Raqamimni yuborish» tugmasini yana bir marta bosing.");
+    const row = await dbApi.get(
+      "SELECT * FROM telegram_password_resets WHERE tg_user_id = ? AND status = 'pending' AND expires_at > NOW() ORDER BY id DESC LIMIT 1",
+      [message.from.id]
+    );
+    if (!row) return botSend(chatId, RESET_STALE_TEXT, NO_KEYBOARD);
+    // Faqat o'z raqami: boshqa odamning kontaktini yuborib uning parolini o'zgartirib bo'lmaydi.
+    if (String(contact.user_id || "") !== String(message.from.id) || message.forward_origin || message.forward_date) {
+      return botSend(chatId, "Faqat o‘zingizning raqamingiz qabul qilinadi. Pastdagi «📱 Raqamimni yuborish» tugmasini bosing.", SHARE_PHONE_KEYBOARD);
     }
-    // Faqat o'z raqami: boshqa odamning kontaktini yuborib parolini olib bo'lmaydi.
-    if (String(contact.user_id || "") !== telegramId || message.forward_origin || message.forward_date) {
-      return askForPhone(message, "Faqat o‘zingizning raqamingiz qabul qilinadi. Pastdagi «📱 Raqamimni yuborish» tugmasini bosing.");
-    }
-    resetRequests.delete(telegramId);
 
+    const fail = async (error) => {
+      await dbApi.run("UPDATE telegram_password_resets SET status = 'failed', error = ? WHERE id = ?", [error, row.id]);
+      return botSend(chatId, error, NO_KEYBOARD);
+    };
     const phone = telegramPhoneOrNull(contact.phone_number);
-    if (!phone) return botSend(chatId, "Faqat +998 bilan boshlanadigan raqamlar qabul qilinadi.", NO_KEYBOARD);
+    if (!phone) return fail("Faqat +998 bilan boshlanadigan raqamlar qabul qilinadi.");
     const user = await dbApi.get("SELECT * FROM users WHERE phone = ?", [phone]);
-    if (!user) {
-      return botSend(
-        chatId,
-        `${phone} raqami bilan hisob topilmadi.\n\nIlovada «Telefon raqam orqali kirish» bo‘limiga shu raqam va yangi parol yozsangiz, hisob ochiladi.`,
-        NO_KEYBOARD
-      );
-    }
-    if (isAdminUser(user)) return botSend(chatId, "Admin akkaunt parolini bot orqali tiklab bo‘lmaydi.", NO_KEYBOARD);
-    if (!limiter.hit(`reset:${phone}`, 3, 60 * 60 * 1000)) {
-      return botSend(chatId, "Parol bir necha marta yangilandi. 1 soatdan keyin urinib ko‘ring.", NO_KEYBOARD);
-    }
+    if (!user) return fail(`${phone} raqami bilan hisob topilmadi. Ilovada shu raqam va yangi parol yozsangiz, hisob ochiladi.`);
+    if (isAdminUser(user)) return fail("Admin akkaunt parolini bot orqali tiklab bo‘lmaydi.");
+    if (!limiter.hit(`reset:${phone}`, 5, 60 * 60 * 1000)) return fail("Parol juda ko‘p tiklandi. 1 soatdan keyin urinib ko‘ring.");
 
-    const password = String(crypto.randomInt(0, 100000000)).padStart(8, "0");
-    await setTemporaryPassword(user.id, password);
+    await dbApi.run(
+      "UPDATE telegram_password_resets SET status = 'verified', user_id = ?, expires_at = ? WHERE id = ? AND status = 'pending'",
+      [user.id, resetExpiry(), row.id]
+    );
     await botSend(chatId, "✅ Raqam tasdiqlandi.", NO_KEYBOARD);
-    const intro = "Vaqtinchalik parolingiz: ";
-    try {
-      await botApi("sendMessage", {
-        chat_id: chatId,
-        text: `${intro}${password}\n\nIlovaga ${phone} raqami va shu parol bilan kiring, so‘ng yangi parol qo‘ying.\nParolni hech kimga bermang.`,
-        // Parol bosilganda nusxalanadi.
-        entities: [{ type: "code", offset: intro.length, length: password.length }],
-        reply_markup: { inline_keyboard: [[{ text: "📱 Ilovaga qaytish", url: `${siteUrl}/open` }]] }
-      });
-    } catch (error) {
-      console.error("[telegram] parol yuborilmadi:", error?.message || error);
-    }
+    const isWeb = row.source === "web";
+    await botSend(chatId, isWeb ? "Saytga qayting va yangi parol qo‘ying." : "Ilovaga qayting va yangi parol qo‘ying.", {
+      inline_keyboard: [[{ text: isWeb ? "🌐 Saytga qaytish" : "📱 Ilovaga qaytish", url: isWeb ? `${siteUrl}/app` : `${siteUrl}/open` }]]
+    });
   }
 
   async function handleBotStartCommand(message, payload) {
     const chatId = message.chat.id;
-    if (payload === RESET_PAYLOAD) {
-      return askForPhone(message, "Parolni tiklash uchun pastdagi «📱 Raqamimni yuborish» tugmasini bosing.");
-    }
+    const reset = /^r([a-f0-9]{48})$/.exec(payload);
+    if (reset) return handleResetStartCommand(message, reset[1]);
     if (!/^[a-f0-9]{48}$/.test(payload)) return botSend(chatId, HELP_TEXT, NO_KEYBOARD);
     const row = await dbApi.get("SELECT * FROM telegram_oidc_states WHERE state_hash = ? AND code_verifier = 'bot'", [sha(payload)]);
     if (!row || row.status !== "pending" || new Date(row.expires_at).getTime() < Date.now()) {
@@ -732,7 +803,7 @@ function createTelegramAuth({ dbApi, normalizeUzPhone, respondWithAuthUser, setT
         codeEnabled,
         loginEnabled,
         botEnabled: isBotReady(),
-        passwordResetUrl: isBotReady() ? `https://t.me/${botUsername}?start=${RESET_PAYLOAD}` : null
+        passwordResetEnabled: isBotReady()
       })
     );
     app.post("/api/auth/telegram/request-code", wrap(handleRequestCode));
@@ -743,6 +814,9 @@ function createTelegramAuth({ dbApi, normalizeUzPhone, respondWithAuthUser, setT
     app.post("/api/auth/telegram/bot/start", wrap(handleBotStart));
     app.get("/api/auth/telegram/bot/status", wrap(handleOidcStatus));
     app.post("/api/auth/telegram/bot/webhook", wrap(handleBotWebhook));
+    app.post("/api/auth/password-reset/telegram/start", wrap(handleResetStart));
+    app.get("/api/auth/password-reset/telegram/status", wrap(handleResetStatus));
+    app.post("/api/auth/password-reset/telegram/complete", wrap(handleResetComplete));
   }
 
   return { codeEnabled, loginEnabled, ensureTables, registerRoutes, startBot };

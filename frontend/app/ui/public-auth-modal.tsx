@@ -12,6 +12,7 @@ import { useSiteLanguage } from "@/app/site-language-provider";
 import { jsonOrError } from "@/lib/api-authed";
 import GoogleLoginButton from "./google-login-button";
 import TelegramLoginButton from "./telegram-login-button";
+import PasswordResetForm from "./password-reset-form";
 
 type Tab = "register" | "login";
 
@@ -67,15 +68,20 @@ export default function PublicAuthModal({
     };
   }, [open]);
 
-  // Havola oldindan olinadi: bosilgandan keyin so'ralsa, brauzer yangi oynani bloklaydi.
-  const resetUrlQuery = useQuery({
-    queryKey: ["telegram-password-reset-url"],
+  // Bot orqali parol tiklash serverda yoqilganmi. Yo'q bo'lsa adminga yozish qoladi.
+  const resetQuery = useQuery({
+    queryKey: ["telegram-password-reset"],
     enabled: open,
     queryFn: async () => {
       const data = await jsonOrError(await fetch("/api/auth/telegram/config"));
-      return data?.passwordResetUrl ? String(data.passwordResetUrl) : "";
+      return data?.passwordResetEnabled === true;
     }
   });
+  const [resetMode, setResetMode] = useState(false);
+
+  useEffect(() => {
+    if (!open) setResetMode(false);
+  }, [open]);
 
   const close = () => {
     onClose();
@@ -142,12 +148,12 @@ export default function PublicAuthModal({
     onError: (e: any) => toast.error(e?.message || t("common.error"))
   });
 
+  function openForgotPassword() {
+    if (resetQuery.data) setResetMode(true);
+    else openForgotTelegram();
+  }
+
   function openForgotTelegram() {
-    if (resetUrlQuery.data) {
-      toast.success(t("auth.forgotBot"), { duration: 8000 });
-      window.open(resetUrlQuery.data, "_blank", "noopener,noreferrer");
-      return;
-    }
     const phoneDigits = normalizeUzLocalDigits(phoneLoginLocal);
     const phone = phoneDigits.length === 9 ? `+998${phoneDigits}` : "";
     const text = `Salom, men Topshirdi ilovasida parolimni unutdim. Telefon raqamim: ${phone}`;
@@ -194,7 +200,7 @@ export default function PublicAuthModal({
         <div className="authModalHeader">
           <div className="authModalTitleWrap">
             <div className="authModalTitle" id="auth-modal-title">
-              {tab === "login" ? t("auth.loginTitle") : t("auth.registerTitle")}
+              {resetMode ? t("auth.forgotTitle") : tab === "login" ? t("auth.loginTitle") : t("auth.registerTitle")}
             </div>
           </div>
           <button className="btn btn-ghost" type="button" onClick={close} aria-label={t("common.close")}>
@@ -202,129 +208,139 @@ export default function PublicAuthModal({
           </button>
         </div>
 
-        <div className="authTabs" role="tablist" aria-label="Auth tabs">
-          <button type="button" className={`authTab ${tab === "login" ? "active" : ""}`} onClick={() => switchTab("login")} aria-pressed={tab === "login"}>
-            {t("auth.loginTitle")}
-          </button>
-          <button type="button" className={`authTab ${tab === "register" ? "active" : ""}`} onClick={() => switchTab("register")} aria-pressed={tab === "register"}>
-            {t("auth.registerTitle")}
-          </button>
-        </div>
-
-        {tab === "login" ? <p className="authLoginHint">{t("auth.loginRegisterHint")}</p> : null}
-
-        {tab === "register" ? (
-          <form className="formGrid authForm" onSubmit={onRegister}>
-            <div>
-              <div className="fieldLabel">{t("auth.phone")}</div>
-              <div className="inputGroup authInputGroup inputPhone noRight">
-                <span className="inputAddon inputAddonText">+998</span>
-                <input
-                  name="phone"
-                  className="input inputField"
-                  placeholder="90-123-45-67"
-                  autoComplete="tel"
-                  inputMode="tel"
-                  value={formatUzLocalPhone(phoneRegisterLocal)}
-                  onChange={(e) => setPhoneRegisterLocal(normalizeUzLocalDigits(e.target.value))}
-                />
-              </div>
-            </div>
-
-            <div>
-              <div className="fieldLabel">{t("auth.password")}</div>
-              <div className="inputGroup authInputGroup">
-                <span className="inputAddon">
-                  <KeyRound className="lucide" aria-hidden="true" />
-                </span>
-                <input
-                  name="password"
-                  className="input inputField"
-                  type={showPass ? "text" : "password"}
-                  placeholder={t("auth.passwordTooShort")}
-                  autoComplete="new-password"
-                  value={passwordRegister}
-                  onChange={(e) => setPasswordRegister(e.target.value)}
-                />
-                <button className="inputIconBtn" type="button" onClick={() => setShowPass((v) => !v)} aria-label={showPass ? t("profile.hidePassword") : t("profile.showPassword")}>
-                  {showPass ? <EyeOff className="lucide" aria-hidden="true" /> : <Eye className="lucide" aria-hidden="true" />}
-                </button>
-              </div>
-            </div>
-            <button className="btn btn-primary authSubmitBtn" type="submit" disabled={registerMutation.isPending}>
-              {t("auth.registerTitle")}
-            </button>
-            <p className="authPrivacyNote">
-              {t("auth.registerAgreementPrefix")}
-              <Link href="/privacy" className="authPrivacyLink">
-                {t("footer.privacy")}
-              </Link>{" "}
-              {t("auth.registerAgreementSuffix")}
-            </p>
-          </form>
+        {resetMode ? (
+          <PasswordResetForm
+            onSuccess={(data) => void finishLogin(data)}
+            onBack={() => setResetMode(false)}
+            onContactAdmin={openForgotTelegram}
+          />
         ) : (
-          <form className="formGrid authForm" onSubmit={onLogin}>
-            <div>
-              <div className="fieldLabel">{t("auth.phone")}</div>
-              <div className="inputGroup authInputGroup inputPhone noRight">
-                <span className="inputAddon inputAddonText">+998</span>
-                <input
-                  name="phone"
-                  className="input inputField"
-                  placeholder="91-234-56-78"
-                  autoComplete="tel"
-                  inputMode="tel"
-                  value={formatUzLocalPhone(phoneLoginLocal)}
-                  onChange={(e) => setPhoneLoginLocal(normalizeUzLocalDigits(e.target.value))}
-                />
-              </div>
+          <>
+            <div className="authTabs" role="tablist" aria-label="Auth tabs">
+              <button type="button" className={`authTab ${tab === "login" ? "active" : ""}`} onClick={() => switchTab("login")} aria-pressed={tab === "login"}>
+                {t("auth.loginTitle")}
+              </button>
+              <button type="button" className={`authTab ${tab === "register" ? "active" : ""}`} onClick={() => switchTab("register")} aria-pressed={tab === "register"}>
+                {t("auth.registerTitle")}
+              </button>
             </div>
 
-            <div>
-              <div className="fieldLabel">{t("auth.password")}</div>
-              <div className="inputGroup authInputGroup">
-                <span className="inputAddon">
-                  <KeyRound className="lucide" aria-hidden="true" />
-                </span>
-                <input
-                  name="password"
-                  className="input inputField"
-                  type={showPass ? "text" : "password"}
-                  placeholder={t("auth.password")}
-                  autoComplete="current-password"
-                  value={passwordLogin}
-                  onChange={(e) => setPasswordLogin(e.target.value)}
-                />
-                <button className="inputIconBtn" type="button" onClick={() => setShowPass((v) => !v)} aria-label={showPass ? t("profile.hidePassword") : t("profile.showPassword")}>
-                  {showPass ? <EyeOff className="lucide" aria-hidden="true" /> : <Eye className="lucide" aria-hidden="true" />}
+            {tab === "login" ? <p className="authLoginHint">{t("auth.loginRegisterHint")}</p> : null}
+
+            {tab === "register" ? (
+              <form className="formGrid authForm" onSubmit={onRegister}>
+                <div>
+                  <div className="fieldLabel">{t("auth.phone")}</div>
+                  <div className="inputGroup authInputGroup inputPhone noRight">
+                    <span className="inputAddon inputAddonText">+998</span>
+                    <input
+                      name="phone"
+                      className="input inputField"
+                      placeholder="90-123-45-67"
+                      autoComplete="tel"
+                      inputMode="tel"
+                      value={formatUzLocalPhone(phoneRegisterLocal)}
+                      onChange={(e) => setPhoneRegisterLocal(normalizeUzLocalDigits(e.target.value))}
+                    />
+                  </div>
+                </div>
+
+                <div>
+                  <div className="fieldLabel">{t("auth.password")}</div>
+                  <div className="inputGroup authInputGroup">
+                    <span className="inputAddon">
+                      <KeyRound className="lucide" aria-hidden="true" />
+                    </span>
+                    <input
+                      name="password"
+                      className="input inputField"
+                      type={showPass ? "text" : "password"}
+                      placeholder={t("auth.passwordTooShort")}
+                      autoComplete="new-password"
+                      value={passwordRegister}
+                      onChange={(e) => setPasswordRegister(e.target.value)}
+                    />
+                    <button className="inputIconBtn" type="button" onClick={() => setShowPass((v) => !v)} aria-label={showPass ? t("profile.hidePassword") : t("profile.showPassword")}>
+                      {showPass ? <EyeOff className="lucide" aria-hidden="true" /> : <Eye className="lucide" aria-hidden="true" />}
+                    </button>
+                  </div>
+                </div>
+                <button className="btn btn-primary authSubmitBtn" type="submit" disabled={registerMutation.isPending}>
+                  {t("auth.registerTitle")}
                 </button>
-              </div>
-            </div>
-            <button className="btn btn-primary authSubmitBtn" type="submit" disabled={loginMutation.isPending}>
-              {t("auth.loginButton")}
-            </button>
-            <button className="authForgotBtn" type="button" onClick={openForgotTelegram}>
-              {t("auth.forgotPassword")}
-            </button>
-          </form>
-        )}
+                <p className="authPrivacyNote">
+                  {t("auth.registerAgreementPrefix")}
+                  <Link href="/privacy" className="authPrivacyLink">
+                    {t("footer.privacy")}
+                  </Link>{" "}
+                  {t("auth.registerAgreementSuffix")}
+                </p>
+              </form>
+            ) : (
+              <form className="formGrid authForm" onSubmit={onLogin}>
+                <div>
+                  <div className="fieldLabel">{t("auth.phone")}</div>
+                  <div className="inputGroup authInputGroup inputPhone noRight">
+                    <span className="inputAddon inputAddonText">+998</span>
+                    <input
+                      name="phone"
+                      className="input inputField"
+                      placeholder="91-234-56-78"
+                      autoComplete="tel"
+                      inputMode="tel"
+                      value={formatUzLocalPhone(phoneLoginLocal)}
+                      onChange={(e) => setPhoneLoginLocal(normalizeUzLocalDigits(e.target.value))}
+                    />
+                  </div>
+                </div>
 
-        <div className="authSocialBlock">
-          <div className="authDivider">
-            <span>{t("auth.orSocial")}</span>
-          </div>
-          <GoogleLoginButton
-            onSuccess={(data) => {
-              void finishLogin(data);
-            }}
-          />
-          <TelegramLoginButton
-            showDivider={false}
-            onSuccess={(data) => {
-              void finishLogin(data);
-            }}
-          />
-        </div>
+                <div>
+                  <div className="fieldLabel">{t("auth.password")}</div>
+                  <div className="inputGroup authInputGroup">
+                    <span className="inputAddon">
+                      <KeyRound className="lucide" aria-hidden="true" />
+                    </span>
+                    <input
+                      name="password"
+                      className="input inputField"
+                      type={showPass ? "text" : "password"}
+                      placeholder={t("auth.password")}
+                      autoComplete="current-password"
+                      value={passwordLogin}
+                      onChange={(e) => setPasswordLogin(e.target.value)}
+                    />
+                    <button className="inputIconBtn" type="button" onClick={() => setShowPass((v) => !v)} aria-label={showPass ? t("profile.hidePassword") : t("profile.showPassword")}>
+                      {showPass ? <EyeOff className="lucide" aria-hidden="true" /> : <Eye className="lucide" aria-hidden="true" />}
+                    </button>
+                  </div>
+                </div>
+                <button className="btn btn-primary authSubmitBtn" type="submit" disabled={loginMutation.isPending}>
+                  {t("auth.loginButton")}
+                </button>
+                <button className="authForgotBtn" type="button" onClick={openForgotPassword}>
+                  {t("auth.forgotPassword")}
+                </button>
+              </form>
+            )}
+
+            <div className="authSocialBlock">
+              <div className="authDivider">
+                <span>{t("auth.orSocial")}</span>
+              </div>
+              <GoogleLoginButton
+                onSuccess={(data) => {
+                  void finishLogin(data);
+                }}
+              />
+              <TelegramLoginButton
+                showDivider={false}
+                onSuccess={(data) => {
+                  void finishLogin(data);
+                }}
+              />
+            </div>
+          </>
+        )}
       </div>
     </div>
   );

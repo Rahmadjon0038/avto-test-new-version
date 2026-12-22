@@ -4689,6 +4689,16 @@ async function setTemporaryPassword(userId, temporaryPassword) {
   ]);
 }
 
+// Foydalanuvchi o'zi qo'ygan yangi parol (bot orqali tasdiqlangandan keyin). Eski sessiyalar bekor bo'ladi.
+async function setUserPassword(userId, password) {
+  const passwordHash = await bcrypt.hash(password, 10);
+  await dbApi.run("UPDATE users SET password_hash = ?, password_reset_required = FALSE, must_change_password = FALSE WHERE id = ?", [
+    passwordHash,
+    String(userId)
+  ]);
+  await dbApi.run("UPDATE refresh_tokens SET revoked = TRUE WHERE user_id = ?", [String(userId)]);
+}
+
 async function handleAdminResetPassword(req, res) {
   try {
     const admin = await getAdminFromAccess(req);
@@ -4761,7 +4771,7 @@ const telegramAuth = createTelegramAuth({
   dbApi,
   normalizeUzPhone,
   respondWithAuthUser,
-  setTemporaryPassword,
+  setUserPassword,
   secret: process.env.AUTH_JWT_SECRET || process.env.SESSION_SECRET || ""
 });
 telegramAuth.registerRoutes(app);
