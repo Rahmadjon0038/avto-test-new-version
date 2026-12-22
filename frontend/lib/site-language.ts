@@ -419,7 +419,13 @@ const translations: Record<LanguageCode, TranslationTree> = {
       correctAnswer: "To‘g‘ri javob",
       explanation: "Izoh",
       explanationText: "Matnli izoh",
-      explanationAudio: "Ovozli izoh"
+      explanationAudio: "Ovozli izoh",
+      audioPlay: "Eshitish",
+      audioPause: "To‘xtatib turish",
+      audioBack: "5 soniya orqaga",
+      audioForward: "5 soniya oldinga",
+      audioPosition: "Ovoz o‘rni",
+      audioError: "Ovozni yuklab bo‘lmadi. Play tugmasini qayta bosing."
     }
   },
   uz_cyrl: {
@@ -823,7 +829,13 @@ const translations: Record<LanguageCode, TranslationTree> = {
       correctAnswer: "Тўғри жавоб",
       explanation: "Изоҳ",
       explanationText: "Матнли изоҳ",
-      explanationAudio: "Овозли изоҳ"
+      explanationAudio: "Овозли изоҳ",
+      audioPlay: "Эшитиш",
+      audioPause: "Тўхтатиб туриш",
+      audioBack: "5 сония орқага",
+      audioForward: "5 сония олдинга",
+      audioPosition: "Овоз ўрни",
+      audioError: "Овозни юклаб бўлмади. Play тугмасини қайта босинг."
     }
   },
   ru: {
@@ -1231,7 +1243,13 @@ const translations: Record<LanguageCode, TranslationTree> = {
       correctAnswer: "Правильный ответ",
       explanation: "Пояснение",
       explanationText: "Текстовое пояснение",
-      explanationAudio: "Голосовое пояснение"
+      explanationAudio: "Голосовое пояснение",
+      audioPlay: "Слушать",
+      audioPause: "Пауза",
+      audioBack: "Назад на 5 секунд",
+      audioForward: "Вперёд на 5 секунд",
+      audioPosition: "Позиция записи",
+      audioError: "Не удалось загрузить запись. Нажмите play ещё раз."
     }
   }
 };

@@ -3,6 +3,7 @@
 import { useEffect, useState } from "react";
 import { FileText, Volume2, X } from "lucide-react";
 import { useSiteLanguage } from "@/app/site-language-provider";
+import { ExplanationPlayer } from "@/app/ui/explanation-player";
 import { MarkdownText } from "@/lib/markdown-text";
 import { resolveQuestionAudio } from "@/lib/question-audio";
 
@@ -12,6 +13,11 @@ type ExplanationActionsProps = {
   // Modal ochilganda chaqiriladi: masalan, keyingi savolga avtomatik o‘tishni to‘xtatish uchun.
   onOpen?: () => void;
 };
+
+// "📌 Qoida: …" kabi belgi bilan boshlangan qatorning sarlavhasi qalin chiqadi: ko‘z tez topadi.
+function boldLabels(text: string) {
+  return text.replace(/^((?:\p{Extended_Pictographic}\uFE0F?)\s*[^:*\n]{2,40}:)/gmu, "**$1**");
+}
 
 // Javob variantlari ostidagi "Matnli izoh" va "Ovozli izoh" tugmalari. Izoh uzun bo‘lsa ham
 // sahifa cho‘zilib ketmasligi uchun u modalda ochiladi.
@@ -69,15 +75,15 @@ export function ExplanationActions({ explanation, audio, onOpen }: ExplanationAc
           <div className={`izohModal ${open === "text" ? "izohModalText" : ""}`} role="dialog" aria-modal="true" aria-label={title}>
             <div className="modalHeader">
               <div className="modalTitle">{title}</div>
-              <button className="izohClose" type="button" onClick={() => setOpen(null)} aria-label={t("common.close")} autoFocus>
+              <button className="izohClose" type="button" onClick={() => setOpen(null)} aria-label={t("common.close")} autoFocus={open === "text"}>
                 <X className="lucide" aria-hidden="true" />
               </button>
             </div>
             <div className="izohModalBody">
               {open === "text" ? (
-                <MarkdownText text={text} />
+                <MarkdownText text={boldLabels(text)} />
               ) : (
-                <audio className="izohPlayer" controls autoPlay preload="metadata" src={audioSrc} controlsList="nodownload noplaybackrate" />
+                <ExplanationPlayer src={audioSrc} />
               )}
             </div>
           </div>

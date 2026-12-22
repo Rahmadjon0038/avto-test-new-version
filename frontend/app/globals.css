@@ -8936,13 +8936,14 @@ a.authTelegramBtn {
   padding: 16px 20px 20px;
   border: 1px solid var(--border);
   border-radius: 16px;
-  background: var(--bg);
+  background: var(--panel);
   color: var(--text);
   box-shadow: 0 24px 64px rgba(0, 0, 0, 0.35);
 }
 
 .izohModalText {
-  width: min(94vw, 860px);
+  width: min(94vw, 720px);
+  padding: 20px 28px 28px;
 }
 
 .izohClose {
@@ -8967,13 +8968,164 @@ a.authTelegramBtn {
   overflow-wrap: anywhere;
 }
 
+/* Uzun matn ko‘zni toliqtirmasin: ingichkaroq yozuv, yumshoq rang, kengroq qator oralig‘i. */
 .izohModalBody .markdownContent {
+  gap: 18px;
+  max-width: 68ch;
   font-size: 17px;
+  font-weight: 400;
+  line-height: 1.8;
+  letter-spacing: 0.005em;
+  color: color-mix(in srgb, var(--text) 84%, var(--panel));
 }
 
-.izohPlayer {
+.izohModalBody .markdownContent strong {
+  font-weight: 700;
+  color: var(--text);
+}
+
+.izohWave {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 4px;
+  height: 64px;
+  margin: 6px 0 18px;
+}
+
+.izohWave span {
+  flex: 1;
+  max-width: 8px;
+  border-radius: 999px;
+  background: var(--border);
+}
+
+.izohWave span.isPlayed {
+  background: #2563eb;
+}
+
+.izohPlayer.isPlaying .izohWave span {
+  animation: izohWave 0.9s ease-in-out infinite;
+}
+
+@keyframes izohWave {
+  50% {
+    transform: scaleY(0.55);
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .izohPlayer.isPlaying .izohWave span {
+    animation: none;
+  }
+}
+
+.izohSeek {
   display: block;
   width: 100%;
+  height: 8px;
+  margin: 0;
+  border-radius: 999px;
+  appearance: none;
+  cursor: pointer;
+}
+
+.izohSeek::-webkit-slider-thumb {
+  appearance: none;
+  width: 18px;
+  height: 18px;
+  border: 3px solid #fff;
+  border-radius: 999px;
+  background: #2563eb;
+  box-shadow: 0 1px 6px rgba(0, 0, 0, 0.35);
+}
+
+.izohSeek::-moz-range-thumb {
+  width: 12px;
+  height: 12px;
+  border: 3px solid #fff;
+  border-radius: 999px;
+  background: #2563eb;
+}
+
+.izohTimes {
+  display: flex;
+  justify-content: space-between;
+  margin-top: 8px;
+  color: var(--muted);
+  font-size: 13px;
+  font-variant-numeric: tabular-nums;
+}
+
+.izohControls {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 28px;
+  margin-top: 10px;
+}
+
+.izohPlay,
+.izohSkip {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  border: 0;
+  border-radius: 999px;
+  cursor: pointer;
+}
+
+.izohPlay {
+  width: 80px;
+  height: 80px;
+  background: #2563eb;
+  color: #fff;
+  box-shadow: 0 10px 26px rgba(37, 99, 235, 0.4);
+}
+
+.izohPlay .lucide {
+  width: 34px;
+  height: 34px;
+  fill: currentColor;
+}
+
+/* Uchburchak ko‘zga markazda ko‘rinishi uchun. */
+.izohPlay .izohPlayIcon {
+  margin-left: 4px;
+}
+
+.izohSkip {
+  position: relative;
+  width: 56px;
+  height: 56px;
+  background: var(--panel2);
+  color: var(--text);
+}
+
+.izohSkip .lucide {
+  width: 30px;
+  height: 30px;
+}
+
+.izohSkip span {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -45%);
+  font-size: 11px;
+  font-weight: 800;
+}
+
+.izohPlay:active,
+.izohSkip:active {
+  transform: scale(0.95);
+}
+
+.izohError {
+  margin-top: 14px;
+  color: var(--bad);
+  text-align: center;
+  font-size: 14px;
 }
 
 @media (max-width: 640px) {
