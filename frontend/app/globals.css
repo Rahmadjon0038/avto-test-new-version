@@ -8881,3 +8881,111 @@ a.authTelegramBtn {
   .centersToolbar { grid-template-columns: 1fr; }
   .centersNear { justify-content: center; padding: 10px 16px; }
 }
+
+/* Javob variantlari ostidagi izoh tugmalari va ularning modali */
+.izohActions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  padding: 0 16px 14px;
+}
+
+/* Ro‘yxat ko‘rinishlarida (javoblar, xatolar) kartaning o‘z bo‘shlig‘i bor. */
+.answersQuestionCard .izohActions {
+  padding: 0;
+  margin-top: 10px;
+}
+
+/* Testdan chalg‘itmasligi uchun tugmalar kichik va neytral. */
+.izohButton {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  min-height: 34px;
+  padding: 6px 12px;
+  border: 1px solid var(--border);
+  border-radius: 8px;
+  background: transparent;
+  color: var(--muted);
+  font: inherit;
+  font-size: 13px;
+  font-weight: 700;
+  cursor: pointer;
+}
+
+.izohButton .lucide {
+  width: 15px;
+  height: 15px;
+}
+
+.izohButton:hover {
+  background: var(--panel2);
+  color: var(--text);
+}
+
+.izohModal {
+  position: fixed;
+  left: 50%;
+  top: 50%;
+  transform: translate(-50%, -50%);
+  z-index: 60;
+  display: flex;
+  flex-direction: column;
+  width: min(92vw, 480px);
+  max-height: 88dvh;
+  padding: 16px 20px 20px;
+  border: 1px solid var(--border);
+  border-radius: 16px;
+  background: var(--bg);
+  color: var(--text);
+  box-shadow: 0 24px 64px rgba(0, 0, 0, 0.35);
+}
+
+.izohModalText {
+  width: min(94vw, 860px);
+}
+
+.izohClose {
+  flex: none;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 40px;
+  height: 40px;
+  border: 1px solid var(--border);
+  border-radius: 999px;
+  background: var(--panel2);
+  color: var(--text);
+  cursor: pointer;
+}
+
+.izohModalBody {
+  min-height: 0;
+  margin-top: 14px;
+  overflow-y: auto;
+  overscroll-behavior: contain;
+  overflow-wrap: anywhere;
+}
+
+.izohModalBody .markdownContent {
+  font-size: 17px;
+}
+
+.izohPlayer {
+  display: block;
+  width: 100%;
+}
+
+@media (max-width: 640px) {
+  .izohModal,
+  .izohModalText {
+    left: 0;
+    top: auto;
+    bottom: 0;
+    transform: none;
+    width: 100%;
+    max-height: 88dvh;
+    border-radius: 18px 18px 0 0;
+    padding: 14px 16px calc(18px + env(safe-area-inset-bottom));
+  }
+}

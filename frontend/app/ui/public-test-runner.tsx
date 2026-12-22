@@ -5,7 +5,7 @@ import Link from "next/link";
 import { ArrowLeft, ChevronLeft, ChevronRight, Flag, RotateCcw } from "lucide-react";
 import DonutChart from "@/app/ui/donut-chart";
 import type { PublicQuestion } from "@/lib/server-api";
-import { QuestionAudio } from "@/lib/question-audio";
+import { ExplanationActions } from "@/app/ui/explanation-actions";
 import { useSiteLanguage } from "@/app/site-language-provider";
 import ResponsiveImage from "@/app/ui/responsive-image";
 
@@ -143,13 +143,9 @@ export default function PublicTestRunner({
               )}
             </div>
 
-            {q && answers[q.id] !== undefined && q.explanation ? (
-              <div className="explanation">
-                <div className="explanationLabel">{t("public.explanation")}</div>
-                <div className="publicExplanationText">{q.explanation}</div>
-              </div>
+            {q && answers[q.id] !== undefined ? (
+              <ExplanationActions key={q.id} explanation={q.explanation} audio={q.audio} onOpen={() => { if (autoNextTimerRef.current) window.clearTimeout(autoNextTimerRef.current); }} />
             ) : null}
-            {q && answers[q.id] !== undefined && q.audio ? <QuestionAudio audio={q.audio} /> : null}
           </div>
           <div className="qLeft">
             {/* eslint-disable-next-line @next/next/no-img-element */}

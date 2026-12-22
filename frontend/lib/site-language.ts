@@ -417,7 +417,9 @@ const translations: Record<LanguageCode, TranslationTree> = {
       registerCtaText: "Barcha biletlar, mavzular va imtihon rejimi bilan to‘liq mashq qilish uchun ro‘yxatdan o‘ting.",
       registerCtaButton: "Ro‘yxatdan o‘tish",
       correctAnswer: "To‘g‘ri javob",
-      explanation: "Izoh"
+      explanation: "Izoh",
+      explanationText: "Matnli izoh",
+      explanationAudio: "Ovozli izoh"
     }
   },
   uz_cyrl: {
@@ -819,7 +821,9 @@ const translations: Record<LanguageCode, TranslationTree> = {
       registerCtaText: "Барча билетлар, мавзулар ва имтиҳон режими билан тўлиқ машқ қилиш учун рўйхатдан ўтинг.",
       registerCtaButton: "Рўйхатдан ўтиш",
       correctAnswer: "Тўғри жавоб",
-      explanation: "Изоҳ"
+      explanation: "Изоҳ",
+      explanationText: "Матнли изоҳ",
+      explanationAudio: "Овозли изоҳ"
     }
   },
   ru: {
@@ -1225,7 +1229,9 @@ const translations: Record<LanguageCode, TranslationTree> = {
       registerCtaText: "Зарегистрируйтесь, чтобы полноценно тренироваться по билетам, темам и экзамену.",
       registerCtaButton: "Регистрация",
       correctAnswer: "Правильный ответ",
-      explanation: "Пояснение"
+      explanation: "Пояснение",
+      explanationText: "Текстовое пояснение",
+      explanationAudio: "Голосовое пояснение"
     }
   }
 };

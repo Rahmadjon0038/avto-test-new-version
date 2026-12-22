@@ -4,7 +4,7 @@ import { useEffect, useMemo, useRef, useState } from "react";
 import { ArrowLeft, BookOpen, ChevronDown, Check, Filter, Image, ImageOff, Search } from "lucide-react";
 import { useAuth } from "@/app/auth-provider";
 import { useSiteLanguage } from "@/app/site-language-provider";
-import { QuestionAudio } from "@/lib/question-audio";
+import { ExplanationActions } from "@/app/ui/explanation-actions";
 import { resolveQuestionImage as resolveQuestionImageBase } from "@/lib/question-image";
 import { useQuery } from "@tanstack/react-query";
 import type { AnswerQuestion } from "@/lib/answer-bank";
@@ -279,8 +279,7 @@ export default function AnswersPage() {
               })}
             </div>
 
-            {question.explanation ? <div className="answersExplanation">{question.explanation}</div> : null}
-            {question.audio ? <QuestionAudio audio={question.audio} /> : null}
+            <ExplanationActions explanation={question.explanation} audio={question.audio} />
           </article>
         ))}
       </div>
