@@ -1249,6 +1249,8 @@ async function updateTicket(id, input) {
   const title =
     input.title !== undefined ? String(input.title || "").trim() : String(titleI18n[DEFAULT_LANGUAGE] || ticket.title || "").trim();
   if (!title) throw new Error("Bilet nomi kiritilishi kerak");
+  // Admin panel faqat `title` yuboradi: nom o'zgarsa, eski lotin tarjima uni bosib qolmasin.
+  if (!input.titleI18n && !input.title_i18n && title !== ticket.title) titleI18n[DEFAULT_LANGUAGE] = title;
 
   const status = input.status !== undefined ? normalizeTicketStatus(input.status) : normalizeTicketStatus(ticket.status);
   const sourceQuestions =
@@ -1367,6 +1369,8 @@ function normalizeTopicInput(input = {}, fallbackTitle = "", current = null) {
     source.title !== undefined ? source.title : titleI18n[DEFAULT_LANGUAGE] || current?.title || fallbackTitle;
   const title = String(titleSource || "").trim();
   if (!title) throw new Error("Mavzu nomi kiritilishi kerak");
+  // Admin panel faqat `title` yuboradi: nom o'zgarsa, eski lotin tarjima uni bosib qolmasin.
+  if (current && !source.titleI18n && !source.title_i18n && title !== current.title) titleI18n[DEFAULT_LANGUAGE] = title;
   return {
     title,
     titleI18n,
