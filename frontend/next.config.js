@@ -33,6 +33,8 @@ const nextConfig = {
   },
   async rewrites() {
     return [
+      // Reklama uchun yuklab olish sahifasi: React'siz statik HTML, telefonda tez ochiladi.
+      { source: "/download", destination: "/download.html" },
       {
         source: "/api/:path*",
         destination: `${backendUrl}/api/:path*`
