@@ -9,31 +9,31 @@
 <link rel="canonical" href="https://topshirdi.uz/download">
 <meta property="og:type" content="website">
 <meta property="og:url" content="https://topshirdi.uz/download">
-<meta property="og:image" content="https://topshirdi.uz/download/logo.png">
+<meta property="og:image" content="https://topshirdi.uz/download/icon.png">
 <meta property="og:title" content="Topshirdi — haydovchilik imtihoniga tayyorlaning">
 <meta property="og:description" content="iPhone va Android uchun yuklab oling.">
 <link rel="icon" href="/download/favicon.png">
-<link rel="apple-touch-icon" href="/download/logo.png">
+<link rel="apple-touch-icon" href="/download/icon.png">
 <style>
   *{box-sizing:border-box;margin:0;padding:0}
   :root{--bg:#ffffff;--card:#f5f7fc;--line:#e2e8f4;--text:#0b1220;--muted:#55627d;--primary:#1d5ce8;--accent:#1d5ce8}
   body{background:var(--bg);color:var(--text);font:16px/1.5 -apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Arial,sans-serif;-webkit-font-smoothing:antialiased;overflow-x:hidden}
   body::before{content:"";position:fixed;inset:0;background:radial-gradient(600px 420px at 50% -80px,rgba(47,109,255,.12),transparent 70%);pointer-events:none}
   main{position:relative;max-width:460px;margin:0 auto;padding:28px 20px calc(32px + env(safe-area-inset-bottom));text-align:center}
-  .logo{width:112px;height:112px;filter:drop-shadow(0 14px 24px rgba(47,109,255,.28))}
-  .brand{font-weight:800;letter-spacing:.02em;font-size:18px;margin-top:6px}
+  .logo{width:112px;height:112px;border-radius:25px;background:#fff;border:1px solid var(--line);box-shadow:0 14px 30px -10px rgba(29,92,232,.35),0 2px 8px rgba(11,18,32,.08)}
+  .brand{font-weight:800;letter-spacing:.02em;font-size:18px;margin-top:10px}
   h1{font-size:31px;line-height:1.15;letter-spacing:-.02em;margin:14px 0 10px}
   h1 span{color:var(--accent)}
   .lead{color:var(--muted);margin:0 auto 22px;max-width:360px}
   .stores{display:grid;gap:12px}
-  .btn{display:flex;align-items:center;justify-content:center;gap:14px;min-height:66px;border-radius:18px;text-decoration:none;color:var(--text);background:var(--card);border:1px solid var(--line);text-align:left;transition:transform .12s}
+  .btn{display:flex;align-items:center;justify-content:center;gap:14px;min-height:66px;border-radius:18px;text-decoration:none;color:#fff;background:#0b1220;border:1px solid #0b1220;text-align:left;transition:transform .12s}
   .btn:active{transform:scale(.97)}
-  .btn:focus-visible{outline:3px solid #0b1220;outline-offset:2px}
+  .btn:focus-visible{outline:3px solid var(--primary);outline-offset:2px}
   .btn svg{width:30px;height:30px;flex:none}
   .btn span{min-width:172px}
-  .btn small{display:block;font-size:12px;opacity:.75;line-height:1.2}
+  .btn small{display:block;font-size:12px;opacity:.85;line-height:1.2}
   .btn b{display:block;font-size:19px;line-height:1.3}
-  .btn.main{color:#fff;background:var(--primary);border-color:var(--primary);box-shadow:0 12px 30px -8px rgba(29,92,232,.55);order:-1}
+  .btn.main{color:#fff;background:var(--primary);border-color:var(--primary);box-shadow:0 12px 30px -8px rgba(29,92,232,.55)}
   .note{font-size:13px;color:var(--muted);margin-top:12px}
   .shots{display:flex;gap:12px;overflow-x:auto;scroll-snap-type:x mandatory;margin:30px -20px 0;padding:0 20px 8px;scrollbar-width:none}
   .shots::-webkit-scrollbar{display:none}
@@ -45,19 +45,19 @@
 </head>
 <body>
 <main>
-  <img class="logo" src="/download/logo.png" alt="" width="112" height="112">
+  <img class="logo" src="/download/icon.png" alt="" width="112" height="112">
   <div class="brand">Topshirdi</div>
   <h1>Haydovchilik imtihonini <span>ishonch bilan</span> topshiring</h1>
   <p class="lead">Biletlar, mavzular, video darslar va imtihon rejimi bitta ilovada.</p>
 
   <div class="stores">
+    <a class="btn main" data-store="android" href="https://play.google.com/store/apps/details?id=uz.roadtest.app">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><path fill="#00d3ff" d="M3.6 2.3c-.2.2-.35.55-.35 1v17.4c0 .45.13.8.36 1L13.3 12z"/><path fill="#00e676" d="M16.6 8.7 13.3 12 3.6 2.3c.36-.34.9-.4 1.55-.04z"/><path fill="#ffc400" d="m16.6 8.7 3.6 2.05c1.07.6 1.07 1.9 0 2.5l-3.6 2.05L13.3 12z"/><path fill="#ff3d47" d="m3.6 21.7 9.7-9.7 3.3 3.3-11.45 6.44c-.65.36-1.19.3-1.55-.04z"/></svg>
+      <span><small>Android uchun yuklab olish</small><b>Google Play</b></span>
+    </a>
     <a class="btn" data-store="ios" href="https://apps.apple.com/us/app/topshirdi/id6781198005">
       <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M16.37 12.62c.02 2.6 2.28 3.46 2.3 3.47-.02.06-.36 1.24-1.19 2.45-.72 1.05-1.46 2.09-2.64 2.11-1.15.02-1.52-.68-2.84-.68s-1.73.66-2.82.7c-1.13.04-2-1.13-2.72-2.17-1.48-2.14-2.61-6.05-1.09-8.69a4.22 4.22 0 0 1 3.57-2.16c1.11-.02 2.17.75 2.85.75.68 0 1.96-.93 3.3-.79.56.02 2.14.23 3.16 1.71-.08.05-1.89 1.1-1.88 3.3zM14.2 6.24c.6-.73 1.01-1.74.9-2.74-.87.03-1.92.58-2.54 1.3-.56.65-1.05 1.68-.91 2.67.97.07 1.95-.49 2.55-1.23z"/></svg>
       <span><small>iPhone uchun yuklab olish</small><b>App Store</b></span>
-    </a>
-    <a class="btn" data-store="android" href="https://play.google.com/store/apps/details?id=uz.roadtest.app">
-      <svg viewBox="0 0 24 24" aria-hidden="true"><path fill="#00d3ff" d="M3.6 2.3c-.2.2-.35.55-.35 1v17.4c0 .45.13.8.36 1L13.3 12z"/><path fill="#00e676" d="M16.6 8.7 13.3 12 3.6 2.3c.36-.34.9-.4 1.55-.04z"/><path fill="#ffc400" d="m16.6 8.7 3.6 2.05c1.07.6 1.07 1.9 0 2.5l-3.6 2.05L13.3 12z"/><path fill="#ff3d47" d="m3.6 21.7 9.7-9.7 3.3 3.3-11.45 6.44c-.65.36-1.19.3-1.55-.04z"/></svg>
-      <span><small>Android uchun yuklab olish</small><b>Google Play</b></span>
     </a>
   </div>
   <p class="note">Yuklab olish bepul · O‘zbekcha, Ўзбекча, Русский</p>
@@ -80,7 +80,6 @@
   var os = /android/i.test(ua) ? 'android'
     : (/iphone|ipad|ipod/i.test(ua) || (/macintosh/i.test(ua) && navigator.maxTouchPoints > 1)) ? 'ios'
     : null;
-  var ios = document.querySelector('[data-store="ios"]');
   var android = document.querySelector('[data-store="android"]');
 
   // Instagram ichki brauzerida oddiy Play havolasi veb-sahifa bo'lib ochilishi mumkin,
@@ -89,10 +88,6 @@
     android.href = 'intent://details?id=uz.roadtest.app#Intent;scheme=market;package=com.android.vending;S.browser_fallback_url=' +
       encodeURIComponent(android.href) + ';end';
   }
-
-  // Telefonga mos tugma birinchi va ko'k rangda turadi
-  var mine = os === 'ios' ? ios : os === 'android' ? android : null;
-  if (mine) mine.classList.add('main');
 })();
 </script>
 </body>

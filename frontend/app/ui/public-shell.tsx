@@ -6,6 +6,7 @@ import { usePathname, useRouter, useSearchParams } from "next/navigation";
 import { Globe, LogIn } from "lucide-react";
 import { useSiteLanguage } from "@/app/site-language-provider";
 import PublicAuthModal from "@/app/ui/public-auth-modal";
+import StoreBadges from "@/app/ui/store-badges";
 
 export default function PublicShell({ children }: { children: ReactNode }) {
   const { language, setLanguage, options, t } = useSiteLanguage();
@@ -78,6 +79,7 @@ export default function PublicShell({ children }: { children: ReactNode }) {
           <div className="siteFooterLogo">
             <span className="textLogoRoad">Topshirdi</span>
           </div>
+          <StoreBadges />
           <div className="siteFooterLinks">
             <Link href="/biletlar" className="siteSocialLink sitePrivacyLink">
               {t("footer.tickets")}
@@ -85,7 +87,7 @@ export default function PublicShell({ children }: { children: ReactNode }) {
             <Link href="/mavzular" className="siteSocialLink sitePrivacyLink">
               {t("footer.topics")}
             </Link>
-            <a className="siteSocialLink sitePrivacyLink" href="/privacy">
+            <a className="footerPrivacy" href="/privacy">
               {t("footer.privacy")}
             </a>
           </div>

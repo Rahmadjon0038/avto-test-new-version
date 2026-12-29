@@ -24,6 +24,7 @@ import { useSiteLanguage } from "@/app/site-language-provider";
 import { jsonOrError } from "@/lib/api-authed";
 import { useMe } from "@/lib/use-me";
 import PublicAuthModal from "@/app/ui/public-auth-modal";
+import StoreBadges from "@/app/ui/store-badges";
 
 type SubPlan = "1w" | "2w" | "1m";
 type PayProvider = "click" | "payme";
@@ -295,9 +296,10 @@ export default function AppShell({ children }: { children: ReactNode }) {
           <div className="siteFooterLogo">
             <span className="textLogoRoad">Topshirdi</span>
           </div>
+          <StoreBadges />
           <div className="siteFooterLinks" aria-label="Social links">
             <a
-              className="siteSocialLink"
+              className="siteSocialLink siteSocialIcon"
               href="https://www.instagram.com/reel/DZZ3X7agYDW/"
               target="_blank"
               rel="noreferrer"
@@ -309,10 +311,9 @@ export default function AppShell({ children }: { children: ReactNode }) {
                 <circle cx="12" cy="12" r="4" fill="none" stroke="currentColor" strokeWidth="1.8" />
                 <circle cx="17.1" cy="6.9" r="1.2" fill="currentColor" />
               </svg>
-              <span className="siteSocialLinkText">{t("social.instagram")}</span>
             </a>
             <a
-              className="siteSocialLink"
+              className="siteSocialLink siteSocialIcon"
               href="https://t.me/JURABEK_AUTOTEACHER"
               target="_blank"
               rel="noreferrer"
@@ -320,10 +321,9 @@ export default function AppShell({ children }: { children: ReactNode }) {
               title={t("social.telegram")}
             >
               <Send className="lucide" aria-hidden="true" />
-              <span className="siteSocialLinkText">{t("social.telegram")}</span>
             </a>
-            <a className="siteSocialLink sitePrivacyLink" href="/privacy" aria-label={t("footer.privacy")} title={t("footer.privacy")}>
-              <span className="siteSocialLinkText">{t("footer.privacy")}</span>
+            <a className="footerPrivacy" href="/privacy">
+              {t("footer.privacy")}
             </a>
           </div>
         </div>

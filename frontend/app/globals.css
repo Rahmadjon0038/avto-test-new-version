@@ -4541,8 +4541,59 @@ a.authTelegramBtn {
   display: flex;
   align-items: center;
   justify-content: space-between;
+  flex-wrap: wrap;
   gap: 16px;
   padding: 8px 16px 10px;
+}
+
+/* Futerdagi Instagram va Telegram: matnsiz, kvadrat tugma. */
+.siteFooter .siteSocialIcon {
+  width: 40px;
+  min-height: 40px;
+  padding: 0;
+  justify-content: center;
+}
+
+.footerPrivacy {
+  padding: 8px 2px;
+  font-size: 12px;
+  color: var(--muted);
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+
+.storeBadges {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 10px;
+}
+
+.storeBadge {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  min-height: 40px;
+  padding: 0 14px;
+  border: 1px solid var(--border);
+  border-radius: 10px;
+  background: var(--panel);
+  color: var(--text);
+  font-weight: 700;
+  font-size: 14px;
+  text-decoration: none;
+  white-space: nowrap;
+}
+
+.storeBadge:hover,
+.storeBadge:focus-visible {
+  border-color: var(--primary);
+}
+
+.storeBadge svg {
+  width: 18px;
+  height: 18px;
+  flex: none;
 }
 
 .siteFooterLogo {
