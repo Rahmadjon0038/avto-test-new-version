@@ -75,19 +75,16 @@
   </footer>
 </main>
 <script>
+// Bu sahifani asosan Android'dagi Instagram/Facebook ichki brauzeri ko'radi (qolganlarni server
+// to'g'ridan-to'g'ri yo'naltiradi — next.config.js). Play Market ilovasi o'zi ochiladi; ochilmasa,
+// tugma qoladi.
 (function () {
   var ua = navigator.userAgent;
-  var os = /android/i.test(ua) ? 'android'
-    : (/iphone|ipad|ipod/i.test(ua) || (/macintosh/i.test(ua) && navigator.maxTouchPoints > 1)) ? 'ios'
-    : null;
+  if (!/android/i.test(ua) || !/instagram|fban|fbav/i.test(ua)) return;
   var android = document.querySelector('[data-store="android"]');
-
-  // Instagram ichki brauzerida oddiy Play havolasi veb-sahifa bo'lib ochilishi mumkin,
-  // shuning uchun Play Market ilovasini to'g'ridan-to'g'ri chaqiramiz.
-  if (os === 'android' && /instagram|fban|fbav/i.test(ua)) {
-    android.href = 'intent://details?id=uz.roadtest.app#Intent;scheme=market;package=com.android.vending;S.browser_fallback_url=' +
-      encodeURIComponent(android.href) + ';end';
-  }
+  android.href = 'intent://details?id=uz.roadtest.app#Intent;scheme=market;package=com.android.vending;S.browser_fallback_url=' +
+    encodeURIComponent(android.href) + ';end';
+  location.href = android.href;
 })();
 </script>
 </body>
