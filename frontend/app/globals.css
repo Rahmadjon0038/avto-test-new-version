@@ -9249,3 +9249,9 @@ a.authTelegramBtn {
     padding: 14px 16px calc(18px + env(safe-area-inset-bottom));
   }
 }
+
+/* Toq qolgan oxirgi karta (masalan, video darslar admin panelda o'chirilsa — Marafon)
+   butun qatorni egallaydi, yonida bo'sh joy qolmaydi. */
+.homeMenu > .menuItem:last-child:nth-child(odd) {
+  grid-column: 1 / -1;
+}
