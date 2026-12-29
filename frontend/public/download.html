@@ -38,12 +38,6 @@
   .shots{display:flex;gap:12px;overflow-x:auto;scroll-snap-type:x mandatory;margin:30px -20px 0;padding:0 20px 8px;scrollbar-width:none}
   .shots::-webkit-scrollbar{display:none}
   .shots img{width:62%;max-width:250px;height:auto;aspect-ratio:1206/2622;object-fit:cover;flex:none;border-radius:28px;border:5px solid #0b1220;scroll-snap-align:center;background:var(--card)}
-  h2{font-size:21px;margin:34px 0 14px}
-  ul{list-style:none;display:grid;grid-template-columns:1fr 1fr;gap:10px;text-align:left}
-  li{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:14px}
-  li b{display:block;font-size:15px}
-  li small{display:block;color:var(--muted);font-size:13px;line-height:1.35;margin-top:2px}
-  .bottom{margin-top:34px}
   footer{margin-top:30px;font-size:13px;color:var(--muted)}
   footer a{color:var(--muted)}
   @media (prefers-reduced-motion:reduce){.btn{transition:none}}
@@ -75,21 +69,6 @@
     <img alt="Mavzular ro‘yxati" loading="lazy" width="600" height="1304" src="/download/topics.jpg">
   </div>
 
-  <h2>Ilovada nimalar bor?</h2>
-  <ul>
-    <li><b>Biletlar</b><small>Biletma-bilet mashq qiling</small></li>
-    <li><b>Mavzular</b><small>Savollar bo‘limlarga ajratilgan</small></li>
-    <li><b>Imtihon rejimi</b><small>Imtihon uslubida o‘zingizni sinang</small></li>
-    <li><b>Xatolarim</b><small>Xato qilgan savollarni qayta ishlang</small></li>
-    <li><b>Video darslar</b><small>Mavzularni ko‘rib o‘rganing</small></li>
-    <li><b>Marafon</b><small>Savollarni ketma-ket yeching</small></li>
-  </ul>
-
-  <div class="bottom stores">
-    <a class="btn main" data-store="auto" href="#">
-      <span style="text-align:center"><b>Ilovani yuklab olish</b></span>
-    </a>
-  </div>
 
   <footer>
     <a href="https://topshirdi.uz">topshirdi.uz</a> · <a href="/privacy">Maxfiylik siyosati</a>
@@ -103,7 +82,6 @@
     : null;
   var ios = document.querySelector('[data-store="ios"]');
   var android = document.querySelector('[data-store="android"]');
-  var auto = document.querySelector('[data-store="auto"]');
 
   // Instagram ichki brauzerida oddiy Play havolasi veb-sahifa bo'lib ochilishi mumkin,
   // shuning uchun Play Market ilovasini to'g'ridan-to'g'ri chaqiramiz.
@@ -114,12 +92,7 @@
 
   // Telefonga mos tugma birinchi va ko'k rangda turadi
   var mine = os === 'ios' ? ios : os === 'android' ? android : null;
-  if (mine) {
-    mine.classList.add('main');
-    auto.href = mine.href;
-  } else {
-    auto.parentNode.remove();
-  }
+  if (mine) mine.classList.add('main');
 })();
 </script>
 </body>
